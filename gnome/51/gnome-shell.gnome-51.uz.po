@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gnome-shell main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-shell/issues/\n"
-"POT-Creation-Date: 2026-10-20 08:21+0000\n"
+"POT-Creation-Date: 2026-11-24 13:32+0000\n"
 "PO-Revision-Date: 2025-12-24 19:40+0500\n"
 "Last-Translator: Baxrom Raxmatov\n"
 "Language-Team: uzbek-net\n"
@@ -120,7 +120,7 @@ msgid "Record a screencast interactively"
 msgstr "Skrinshotni interaktiv tarzda yozib oling"
 
 #: data/50-gnome-shell-system.xml:6
-#: data/X-GNOME-Shell-System.directory.desktop.in:2 js/ui/messageTray.js:1328
+#: data/X-GNOME-Shell-System.directory.desktop.in:2 js/ui/messageTray.js:1332
 msgid "System"
 msgstr "Tizim"
 
@@ -638,7 +638,7 @@ msgstr ""
 msgid "Submit"
 msgstr ""
 
-#: js/gdm/authPrompt.js:534 js/gdm/authServicesLegacy.js:25
+#: js/gdm/authPrompt.js:526 js/gdm/authServicesLegacy.js:25
 #: js/ui/components/networkAgent.js:214 js/ui/components/networkAgent.js:234
 #: js/ui/components/networkAgent.js:266 js/ui/components/networkAgent.js:299
 #: js/ui/components/networkAgent.js:338 js/ui/components/networkAgent.js:351
@@ -1290,17 +1290,17 @@ msgstr "Ruxsat bering"
 msgid "App grid"
 msgstr "Ilova aniqlandi"
 
-#: js/ui/appDisplay.js:1736
+#: js/ui/appDisplay.js:1735
 msgid "Unnamed Folder"
 msgstr "Nomsiz jild"
 
-#: js/ui/appDisplay.js:2563
+#: js/ui/appDisplay.js:2562
 #, fuzzy
 #| msgid "Username"
 msgid "Folder name"
 msgstr "Foydalanuvchi nomi"
 
-#: js/ui/appDisplay.js:2586
+#: js/ui/appDisplay.js:2585
 msgid "Edit folder name"
 msgstr ""
 
@@ -1707,31 +1707,31 @@ msgstr "%m/%d"
 msgid "No Events"
 msgstr "Tadbir yoʻq"
 
-#: js/ui/dateMenu.js:412
+#: js/ui/dateMenu.js:411
 msgid "Add World Clocks…"
 msgstr "Jahon soatlarini qoʻshish…"
 
-#: js/ui/dateMenu.js:413
+#: js/ui/dateMenu.js:412
 msgid "World Clocks"
 msgstr "Jahon soatlari"
 
-#: js/ui/dateMenu.js:704
+#: js/ui/dateMenu.js:703
 msgid "Loading…"
 msgstr "Yuklanmoqda…"
 
-#: js/ui/dateMenu.js:714
+#: js/ui/dateMenu.js:713
 msgid "Go Online for Weather Information"
 msgstr "Ob-havo ma'lumotlarini olish uchun Internetga kiring"
 
-#: js/ui/dateMenu.js:716
+#: js/ui/dateMenu.js:715
 msgid "Weather Information Unavailable"
 msgstr "Ob-havo ma'lumoti mavjud emas"
 
-#: js/ui/dateMenu.js:726
+#: js/ui/dateMenu.js:725
 msgid "Weather"
 msgstr "Ob-havo"
 
-#: js/ui/dateMenu.js:728
+#: js/ui/dateMenu.js:727
 msgid "Select Weather Location…"
 msgstr "Ob-havo joylashuvini tanlang…"
 
@@ -2297,15 +2297,15 @@ msgstr "Rasmni buferdan joylashtirishingiz mumkin"
 msgid "Screenshot taken"
 msgstr "Skrinshot olingan"
 
-#: js/ui/search.js:872
+#: js/ui/search.js:874
 msgid "Searching"
 msgstr "Qidirilmoqda"
 
-#: js/ui/search.js:875
+#: js/ui/search.js:877
 msgid "No results"
 msgstr "Natija yoʻq"
 
-#: js/ui/search.js:1011
+#: js/ui/search.js:1013
 #, javascript-format
 msgid "%d more"
 msgid_plural "%d more"
@@ -2505,7 +2505,7 @@ msgstr "Bluetooth"
 msgid "Open Bluetooth menu"
 msgstr "Bluetooth menyusini ochish"
 
-#: js/ui/status/bluetooth.js:303 js/ui/status/network.js:1942
+#: js/ui/status/bluetooth.js:303 js/ui/status/network.js:1949
 msgid "Bluetooth Settings"
 msgstr "Bluetooth sozlamalari"
 
@@ -2615,87 +2615,87 @@ msgstr "%s,%s,%s"
 msgid "%s Hotspot"
 msgstr "%s Hotspot"
 
-#: js/ui/status/network.js:1450
+#: js/ui/status/network.js:1457
 #, javascript-format
 msgid "%d connected"
 msgid_plural "%d connected"
 msgstr[0] "%d ulandi"
 
-#: js/ui/status/network.js:1548 js/ui/status/network.js:1565
+#: js/ui/status/network.js:1555 js/ui/status/network.js:1572
 msgid "VPN"
 msgstr "VPN"
 
-#: js/ui/status/network.js:1549
+#: js/ui/status/network.js:1556
 msgid "Open VPN menu"
 msgstr "VPN menyusini ochish"
 
-#: js/ui/status/network.js:1550
+#: js/ui/status/network.js:1557
 msgid "VPN Settings"
 msgstr "VPN sozlamalari"
 
-#: js/ui/status/network.js:1811
+#: js/ui/status/network.js:1818
 msgid "Wi–Fi"
 msgstr "Wi-Fi"
 
-#: js/ui/status/network.js:1812
+#: js/ui/status/network.js:1819
 msgid "Open Wi–Fi menu"
 msgstr "Wi-Fi menyusini ochish"
 
-#: js/ui/status/network.js:1814
+#: js/ui/status/network.js:1821
 msgid "All Networks"
 msgstr "Barcha tarmoqlar"
 
-#: js/ui/status/network.js:1924
+#: js/ui/status/network.js:1931
 msgid "Wired Connections"
 msgstr "Simli ulanishlar"
 
-#: js/ui/status/network.js:1925
+#: js/ui/status/network.js:1932
 msgid "Open wired connections menu"
 msgstr "Simli ulanishlar menyusini ochish"
 
-#: js/ui/status/network.js:1926
+#: js/ui/status/network.js:1933
 msgid "Wired Settings"
 msgstr "Simli sozlamalar"
 
-#: js/ui/status/network.js:1940
+#: js/ui/status/network.js:1947
 msgid "Bluetooth Tethers"
 msgstr "Bluetooth tethers"
 
-#: js/ui/status/network.js:1941
+#: js/ui/status/network.js:1948
 msgid "Open Bluetooth tethers menu"
 msgstr "Bluetooth tethers menyusini ochish"
 
 #. Translators: "Tether" from "Bluetooth Tether"
-#: js/ui/status/network.js:1948
+#: js/ui/status/network.js:1955
 msgid "Tether"
 msgstr "Tether"
 
-#: js/ui/status/network.js:1961
+#: js/ui/status/network.js:1968
 msgid "Mobile Connections"
 msgstr "Mobil ulanishlar"
 
-#: js/ui/status/network.js:1962
+#: js/ui/status/network.js:1969
 msgid "Open mobile connections menu"
 msgstr "Mobil ulanishlar menyusini ochish"
 
-#: js/ui/status/network.js:1964
+#: js/ui/status/network.js:1971
 msgid "Mobile Broadband Settings"
 msgstr "Keng polosali mobil moslamalar"
 
 #. Translators: "Mobile" from "Mobile Broadband"
-#: js/ui/status/network.js:1973
+#: js/ui/status/network.js:1980
 msgid "Mobile"
 msgstr "Mobil"
 
-#: js/ui/status/network.js:2007
+#: js/ui/status/network.js:2014
 msgid "Sign in to Network"
 msgstr "Wi-Fi tarmogʻiga kiring"
 
-#: js/ui/status/network.js:2194
+#: js/ui/status/network.js:2201
 msgid "Connection failed"
 msgstr "Ulanish amalga oshmadi"
 
-#: js/ui/status/network.js:2195
+#: js/ui/status/network.js:2202
 msgid "Activation of network connection failed"
 msgstr "Tarmoq ulanishini faollashtirish amalga oshmadi"
 

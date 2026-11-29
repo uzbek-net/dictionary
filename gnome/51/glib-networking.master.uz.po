@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: glib-networking master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/glib-networking/issues\n"
-"POT-Creation-Date: 2026-11-04 06:54+0000\n"
+"POT-Creation-Date: 2026-11-24 15:35+0000\n"
 "PO-Revision-Date: 2025-04-13 09:39+0500\n"
 "Last-Translator: \n"
 "Language-Team: Uzbek (Latin) <uz@li.org>\n"
@@ -121,7 +121,7 @@ msgstr "TLS ulanishini yaratish mumkin emas:"
 
 #: tls/gnutls/gtlsconnection-gnutls.c:244
 #: tls/openssl/gtlsclientconnection-openssl.c:545
-#: tls/openssl/gtlsserverconnection-openssl.c:418
+#: tls/openssl/gtlsserverconnection-openssl.c:431
 #, c-format
 msgid "Could not create TLS connection: %s"
 msgstr "TLS ulanishini yaratish mumkin emas: %s"
@@ -262,31 +262,32 @@ msgid "Failed to populate trust list from %s: %s"
 msgstr "Toʻgʻri roʻyxatni %s dan toʻldirish muvaffaqiyatsiz boʻldi: %s"
 
 #: tls/gnutls/gtlsserverconnection-gnutls.c:120
-#: tls/openssl/gtlsserverconnection-openssl.c:172
+#: tls/openssl/gtlsserverconnection-openssl.c:174
 msgid "Certificate has no private key"
 msgstr "Sertifikatda maxfiy kalit mavjud emas"
 
 #: tls/openssl/gtlsclientconnection-openssl.c:376
-#: tls/openssl/gtlsserverconnection-openssl.c:292
+#: tls/openssl/gtlsserverconnection-openssl.c:294
 #, c-format
 msgid "Could not set TLS cipher list: %s"
 msgstr "TLS shifrlashlar roʻyxatini oʻrnatib boʻlmadi: %s"
 
 #: tls/openssl/gtlsclientconnection-openssl.c:404
-#: tls/openssl/gtlsserverconnection-openssl.c:320
+#: tls/openssl/gtlsserverconnection-openssl.c:322
 #, c-format
 msgid "Could not set MAX protocol to %d: %s"
 msgstr "Maksimal protokolni %d ga oʻrnatib boʻlmadi: %s"
 
 #: tls/openssl/gtlsclientconnection-openssl.c:479
-#: tls/openssl/gtlsserverconnection-openssl.c:371
+#: tls/openssl/gtlsserverconnection-openssl.c:373
 #, fuzzy, c-format
 #| msgid "Could not create TLS connection: %s"
 msgid "Could not create TLS session: %s"
 msgstr "TLS ulanishini yaratish mumkin emas: %s"
 
 #: tls/openssl/gtlsclientconnection-openssl.c:496
-#: tls/openssl/gtlsserverconnection-openssl.c:383
+#: tls/openssl/gtlsserverconnection-openssl.c:385
+#: tls/openssl/gtlsserverconnection-openssl.c:413
 #, c-format
 msgid "Could not create TLS context: %s"
 msgstr "TLS kontekstini yaratib boʻlmadi: %s"
@@ -363,23 +364,23 @@ msgstr "CA sertifikatlar omborini olishning iloji yoʻq"
 msgid "Could not create CA store"
 msgstr "CA omborini yaratib boʻlmadi"
 
-#: tls/openssl/gtlsserverconnection-openssl.c:186
+#: tls/openssl/gtlsserverconnection-openssl.c:188
 #, c-format
 msgid "There is a problem with the certificate: %s"
 msgstr "Sertifikatda muammo bor: %s"
 
-#: tls/openssl/gtlsserverconnection-openssl.c:195
+#: tls/openssl/gtlsserverconnection-openssl.c:197
 #, c-format
 msgid "There is a problem with the certificate private key: %s"
 msgstr "Sertifikatning maxfiy kaliti bilan muammo bor: %s"
 
-#: tls/openssl/gtlsserverconnection-openssl.c:204
+#: tls/openssl/gtlsserverconnection-openssl.c:206
 #, fuzzy, c-format
 #| msgid "There is a problem with the certificate: %s"
 msgid "There was a problem clearing the chain certificates: %s"
 msgstr "Sertifikatda muammo bor: %s"
 
-#: tls/openssl/gtlsserverconnection-openssl.c:225
+#: tls/openssl/gtlsserverconnection-openssl.c:227
 #, fuzzy, c-format
 #| msgid "There is a problem with the certificate: %s"
 msgid "There was a problem adding the chain certificate: %s"

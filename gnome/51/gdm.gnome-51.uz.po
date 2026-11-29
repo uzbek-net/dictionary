@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gdm/issues/\n"
-"POT-Creation-Date: 2026-10-17 04:56+0000\n"
+"POT-Creation-Date: 2026-11-24 18:08+0000\n"
 "PO-Revision-Date: 2025-12-26 17:45+0500\n"
 "Last-Translator: Baxrom Raxmatov\n"
 "Language-Team: Uzbek\n"
@@ -37,27 +37,27 @@ msgstr "Joriy seansni aniqlab boʻlmadi: "
 msgid "Could not identify the current seat."
 msgstr "Joriy joyni aniqlab boʻlmadi."
 
-#: daemon/gdm-manager.c:699 daemon/gdm-manager.c:735
+#: daemon/gdm-manager.c:740 daemon/gdm-manager.c:776
 msgid "No display available"
 msgstr "Displey mavjud emas"
 
-#: daemon/gdm-manager.c:802 daemon/gdm-manager.c:1109
+#: daemon/gdm-manager.c:843 daemon/gdm-manager.c:1150
 msgid "No session available"
 msgstr "Seans mavjud emas"
 
-#: daemon/gdm-manager.c:818
+#: daemon/gdm-manager.c:859
 msgid "Can only be called before user is logged in"
 msgstr "Faqat foydalanuvchi kirishidan oldin chaqirilishi mumkin"
 
-#: daemon/gdm-manager.c:830
+#: daemon/gdm-manager.c:871
 msgid "Caller not GDM"
 msgstr "Chaqiruvchi GDM emas"
 
-#: daemon/gdm-manager.c:840
+#: daemon/gdm-manager.c:881
 msgid "Unable to open private communication channel"
 msgstr "Shaxsiy aloqa kanalini ochib boʻlmadi"
 
-#: daemon/gdm-session.c:1501
+#: daemon/gdm-session.c:1508
 msgid "Could not create authentication helper process"
 msgstr "Autentifikatsiya yordamchi jarayoni yaratilmadi"
 
