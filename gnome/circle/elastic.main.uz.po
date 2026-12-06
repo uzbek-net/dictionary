@@ -6,8 +6,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: elastic main\n"
-"Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/elastic/-/issues\n"
-"POT-Creation-Date: 2026-09-26 00:46+0000\n"
+"Report-Msgid-Bugs-To: https://codeberg.org/alice-m/elastic/issues\n"
+"POT-Creation-Date: 2026-12-01 10:21+0000\n"
 "PO-Revision-Date: 2025-10-17 17:12+0500\n"
 "Last-Translator: Baxrom Raxmatov <https://t.me/bahrom04>\n"
 "Language-Team: Uzbek (Latin) <Uzbek>\n"
@@ -139,15 +139,15 @@ msgstr "Animatsiyani ishga tushirish"
 msgid "_Copy Snippet"
 msgstr "Parchani nusxalash"
 
-#: src/graph-view.vala:87
+#: src/graph-view.vala:91
 msgid "Min: %.2lf"
 msgstr "Minimum: %.2lf"
 
-#: src/graph-view.vala:92
+#: src/graph-view.vala:96
 msgid "Max: %.2lf"
 msgstr "Maksimum: %.2lf"
 
-#: src/graph-view.vala:115
+#: src/graph-view.vala:119
 msgid "Duration: %.0lf ms"
 msgstr "Davomiyligi: %.0lf ms"
 
@@ -325,6 +325,6 @@ msgstr "Klaviatura yorliqlari"
 msgid "_About Elastic"
 msgstr "Elastik haqida"
 
-#: src/window.vala:70
+#: src/window.vala:81
 msgid "Copied to clipboard"
 msgstr "Buferga nusxalandi"

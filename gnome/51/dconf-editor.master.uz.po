@@ -1933,8 +1933,6 @@ msgctxt "shortcut window"
 msgid "Copy descriptor"
 msgstr "Deskriptorni nusxalash"
 
-#. Translators: Ctrl-Shift-C action; copies to clipboard the path of the
-#. currently browsed key or folder
 #: editor/help-overlay.ui:324
 msgctxt "shortcut window"
 msgid "Copy path"

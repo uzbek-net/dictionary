@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gnome-connections gnome-48\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-connections/issues\n"
-"POT-Creation-Date: 2026-10-07 07:25+0000\n"
+"POT-Creation-Date: 2026-12-02 10:17+0000\n"
 "PO-Revision-Date: 2025-04-04 23:20+0500\n"
 "Last-Translator: \n"
 "Language-Team: Uzbek (Latin) <uz@li.org>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "X-Generator: Poedit 3.6\n"
 
 #: data/org.gnome.Connections.desktop.in:2
-#: data/org.gnome.Connections.metainfo.xml.in:7 src/application.vala:92
+#: data/org.gnome.Connections.metainfo.xml.in:7 src/application.vala:106
 #: src/ui/topbar.ui:9 src/ui/window.ui:5 src/window.vala:123
 msgid "Connections"
 msgstr "Ulanishlar"
@@ -103,45 +103,41 @@ msgstr "Oʻchirish"
 msgid "Properties"
 msgstr "Xususiyatlar"
 
-#: src/application.vala:88
-msgid "translator-credits"
-msgstr "Oyatillo Mamirov <oyatullohmamirov@gmail.com> "
+#: src/application.vala:52
+msgid "Open .vnc or .rdp file at the given PATH"
+msgstr ".vnc yoki .rdp faylni koʻrsatilgan YOʻLda ochish"
 
-#: src/application.vala:89 src/application.vala:252
+#: src/application.vala:52
+msgid "PATH"
+msgstr "YOʻL"
+
+#: src/application.vala:53
+msgid "Open in full screen"
+msgstr "Toʻliq ekranda ochish"
+
+#: src/application.vala:62 src/application.vala:103
 msgid "A remote desktop client for the GNOME desktop environment"
 msgstr "GNOME ish stoli muhiti uchun masofaviy ish stoli dasturi"
 
-#: src/application.vala:161
+#: src/application.vala:102
+msgid "translator-credits"
+msgstr "Oyatillo Mamirov <oyatullohmamirov@gmail.com> "
+
+#: src/application.vala:175
 #, c-format
 msgid "Couldn’t open file of unknown mime type %s"
 msgstr "Nomaʼlum mime tipidagi %s faylini ochib boʻlmadi"
 
-#: src/application.vala:192
+#: src/application.vala:206
 #, c-format
 msgid "Connection to “%s” has been deleted"
 msgstr "\"%s\" bilan aloqa oʻchirildi"
 
-#: src/application.vala:195
+#: src/application.vala:209
 msgid "Undo"
 msgstr "Bekor qilish"
 
-#: src/application.vala:242
-msgid "URL to connect"
-msgstr "Bogʻlanish uchun URL"
-
-#: src/application.vala:243
-msgid "Open .vnc or .rdp file at the given PATH"
-msgstr ".vnc yoki .rdp faylni koʻrsatilgan YOʻLda ochish"
-
-#: src/application.vala:243
-msgid "PATH"
-msgstr "YOʻL"
-
-#: src/application.vala:244
-msgid "Open in full screen"
-msgstr "Toʻliq ekranda ochish"
-
-#: src/application.vala:267
+#: src/application.vala:264
 msgid "Too many command-line arguments specified.\n"
 msgstr "Juda koʻp buyruq satrining argumentlari koʻrsatilgan.\n"
 
@@ -566,6 +562,9 @@ msgstr "Faylni ajratib boʻlmadi"
 #, c-format
 msgid "VNC File is missing key “%s”"
 msgstr "VNC faylida \"%s\" kaliti yoʻq"
+
+#~ msgid "URL to connect"
+#~ msgstr "Bogʻlanish uchun URL"
 
 #~ msgid "RDP (standard for connecting to Windows)"
 #~ msgstr "RDP (Windows'ga ulanish uchun standart)"

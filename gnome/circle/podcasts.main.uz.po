@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: podcasts main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/podcasts/issues\n"
-"POT-Creation-Date: 2026-11-22 19:54+0000\n"
+"POT-Creation-Date: 2026-12-01 14:10+0000\n"
 "PO-Revision-Date: 2025-10-24 13:39+0500\n"
 "Last-Translator: Baxrom Raxmatov <https://t.me/bahrom04>\n"
 "Language-Team: Uzbek (Latin) <Uzbek>\n"
@@ -390,7 +390,7 @@ msgid "Add episodes from the New view or Shows views"
 msgstr ""
 
 #: podcasts-gtk/resources/gtk/queue_view.ui:63
-#: podcasts-gtk/src/widgets/content_stack.rs:83
+#: podcasts-gtk/src/widgets/content_stack.rs:85
 msgid "Queue"
 msgstr ""
 
@@ -659,7 +659,7 @@ msgstr "Podkastlar haqida"
 #: podcasts-gtk/resources/gtk/window.ui:110
 #: podcasts-gtk/resources/org.gnome.Podcasts.desktop.in.in:2
 #: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:4
-#: podcasts-gtk/src/app.rs:753 podcasts-gtk/src/player_mpris.rs:50
+#: podcasts-gtk/src/app.rs:751 podcasts-gtk/src/player_mpris.rs:50
 #: podcasts-gtk/src/widgets/aboutdialog.rs:56
 msgid "Podcasts"
 msgstr "Podkastlar"
@@ -777,7 +777,7 @@ msgstr "Yangi podkast qoʻshish mumkin boʻlgan joy"
 msgid "The Podcasts developers"
 msgstr "Podkastlar ishlab chiquvchilari"
 
-#: podcasts-gtk/src/app.rs:440
+#: podcasts-gtk/src/app.rs:438
 msgid "Copied URL to clipboard!"
 msgstr "URL manzili vaqtinchalik xotiraga nusxalandi!"
 
@@ -899,16 +899,16 @@ msgstr "BeMeritus <bemerituss@gmail.com>"
 msgid "Currently playing chapter"
 msgstr "Hozirda bob ijro etilmoqda"
 
-#: podcasts-gtk/src/widgets/content_stack.rs:74
+#: podcasts-gtk/src/widgets/content_stack.rs:76
 msgid "Fetching feeds…"
 msgstr "Tasmalar olinmoqda…"
 
-#: podcasts-gtk/src/widgets/content_stack.rs:81
+#: podcasts-gtk/src/widgets/content_stack.rs:83
 msgid "New"
 msgstr "Yangi"
 
 #. Translators: Shows as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/src/widgets/content_stack.rs:82
+#: podcasts-gtk/src/widgets/content_stack.rs:84
 #: podcasts-gtk/src/widgets/shows_view.rs:127
 msgid "Shows"
 msgstr "Koʻrsatuvlar"
@@ -937,21 +937,21 @@ msgstr "Bu tavsifni vizual kengaytiradi"
 msgid "Read More"
 msgstr "Batafsil"
 
-#: podcasts-gtk/src/widgets/show_menu.rs:148
+#: podcasts-gtk/src/widgets/show_menu.rs:147
 msgid "Marked all episodes as listened"
 msgstr "Barcha qismlarni tinglangan deb belgiladi"
 
-#: podcasts-gtk/src/widgets/show_menu.rs:149
-#: podcasts-gtk/src/widgets/show_menu.rs:177
+#: podcasts-gtk/src/widgets/show_menu.rs:148
+#: podcasts-gtk/src/widgets/show_menu.rs:176
 msgid "Undo"
 msgstr "Bekor qilish"
 
-#: podcasts-gtk/src/widgets/show_menu.rs:172
+#: podcasts-gtk/src/widgets/show_menu.rs:171
 #, rust-format
 msgid "Unsubscribed from {}"
 msgstr "{} obunasini bekor qildi"
 
-#: podcasts-gtk/src/widgets/show_menu.rs:203
+#: podcasts-gtk/src/widgets/show_menu.rs:202
 #, rust-format
 msgid "Failed to store Unsubscribe Action for Synchronization in database. {}"
 msgstr ""

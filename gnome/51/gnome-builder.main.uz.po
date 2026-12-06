@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: gnome-builder gnome-builder-48\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gnome-builder/issues\n"
-"POT-Creation-Date: 2026-10-23 14:17+0000\n"
+"POT-Creation-Date: 2026-12-03 23:13+0000\n"
 "PO-Revision-Date: 2025-10-15 18:48+0500\n"
 "Last-Translator: Baxrom Raxmatov <https://t.me/bahrom04>\n"
 "Language-Team: Uzbek (Latin) <uz@li.org>\n"
@@ -2316,11 +2316,11 @@ msgstr "Asliga qaytarish va tozalash"
 msgid "Process terminated by signal %d"
 msgstr "Jarayon ushbu signal tomonidan tugatildi %d"
 
-#: src/libide/tree/ide-tree-empty.c:257
+#: src/libide/tree/ide-tree-empty.c:266
 msgid "<i>Loading</i>"
 msgstr "<i>Yuklanyapti</i>"
 
-#: src/libide/tree/ide-tree-empty.c:259
+#: src/libide/tree/ide-tree-empty.c:268
 msgid "Empty"
 msgstr "Boʻsh"
 

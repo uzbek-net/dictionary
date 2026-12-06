@@ -412,7 +412,7 @@ msgstr "JSST tana vazni indeksini 18,5-24,9 deb tavsiya qiladi."
 msgid "Current weight"
 msgstr "Joriy ogʻirlik"
 
-#: data/ui/setup_window.blp:342
+#: data/ui/setup_window.blp:342 src/widgets/bmi_level_bar.rs:249
 msgid "Current BMI"
 msgstr "Joriy TVI"
 

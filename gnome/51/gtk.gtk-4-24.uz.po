@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: uz@cyrillic\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/gtk/-/issues/\n"
-"POT-Creation-Date: 2026-10-27 20:10+0000\n"
+"POT-Creation-Date: 2026-11-30 08:00+0000\n"
 "PO-Revision-Date: 2025-12-17 11:49+0500\n"
 "Last-Translator: Nurali Abdurahmonov <mavnur@gmail.com>\n"
 "Language-Team: Uzbek\n"
@@ -79,64 +79,64 @@ msgstr "{sender} {user}ʼning ushbu xonaga taklif etilish soʻrovini rad qildi."
 msgid "Cannot provide contents as %s"
 msgstr "{sender} {user}ʼning ushbu xonaga taklif etilish soʻrovini rad qildi."
 
-#: gdk/gdkdisplay.c:179 gdk/gdkglcontext.c:474
+#: gdk/gdkdisplay.c:181 gdk/gdkglcontext.c:480
 msgid "The current backend does not support OpenGL"
 msgstr ""
 
-#: gdk/gdkdisplay.c:1024 gdk/gdkvulkancontext.c:1954
+#: gdk/gdkdisplay.c:1046 gdk/gdkvulkancontext.c:1954
 msgid "Vulkan support disabled via GDK_DISABLE"
 msgstr ""
 
-#: gdk/gdkdisplay.c:1074
+#: gdk/gdkdisplay.c:1096
 msgid "OpenGL support disabled via GDK_DISABLE"
 msgstr ""
 
-#: gdk/gdkdisplay.c:1386
+#: gdk/gdkdisplay.c:1424
 #, fuzzy
 #| msgid "Not available"
 msgid "No EGL configuration available"
 msgstr "Mavjud emas"
 
-#: gdk/gdkdisplay.c:1394
+#: gdk/gdkdisplay.c:1432
 msgid "Failed to get EGL configurations"
 msgstr ""
 
-#: gdk/gdkdisplay.c:1424
+#: gdk/gdkdisplay.c:1462
 msgid "No EGL configuration with required features found"
 msgstr ""
 
-#: gdk/gdkdisplay.c:1431
+#: gdk/gdkdisplay.c:1469
 msgid "No perfect EGL configuration found"
 msgstr ""
 
-#: gdk/gdkdisplay.c:1473
+#: gdk/gdkdisplay.c:1511
 #, c-format
 msgid "EGL implementation is missing extension %s"
 msgid_plural "EGL implementation is missing %2$d extensions: %1$s"
 msgstr[0] ""
 msgstr[1] ""
 
-#: gdk/gdkdisplay.c:1522
+#: gdk/gdkdisplay.c:1560
 msgid "libEGL not available in this sandbox"
 msgstr ""
 
-#: gdk/gdkdisplay.c:1523
+#: gdk/gdkdisplay.c:1561
 #, fuzzy
 #| msgid "Not available"
 msgid "libEGL not available"
 msgstr "Mavjud emas"
 
-#: gdk/gdkdisplay.c:1533
+#: gdk/gdkdisplay.c:1571
 #, fuzzy
 msgid "Failed to create EGL display"
 msgstr "Hisob yaratish"
 
-#: gdk/gdkdisplay.c:1542
+#: gdk/gdkdisplay.c:1580
 #, fuzzy
 msgid "Could not initialize EGL display"
 msgstr "{user}ʼni {room}ʼga taklif qilib boʻlmadi"
 
-#: gdk/gdkdisplay.c:1552
+#: gdk/gdkdisplay.c:1590
 #, c-format
 msgid "EGL version %d.%d is too old. GTK requires %d.%d"
 msgstr ""
@@ -149,37 +149,37 @@ msgstr ""
 msgid "No compatible formats to transfer contents."
 msgstr ""
 
-#: gdk/gdkglcontext.c:434 gdk/x11/gdkglcontext-glx.c:654
+#: gdk/gdkglcontext.c:440 gdk/x11/gdkglcontext-glx.c:654
 msgid "No GL API allowed."
 msgstr ""
 
-#: gdk/gdkglcontext.c:457 gdk/win32/gdkglcontext-win32-wgl.c:654
+#: gdk/gdkglcontext.c:463 gdk/win32/gdkglcontext-win32-wgl.c:654
 #: gdk/win32/gdkglcontext-win32-wgl.c:777 gdk/x11/gdkglcontext-glx.c:700
 #, fuzzy
 msgid "Unable to create a GL context"
 msgstr "Hisob yaratish"
 
-#: gdk/gdkglcontext.c:1446
+#: gdk/gdkglcontext.c:1452
 msgid "OpenGL ES API disabled via GDK_DISABLE"
 msgstr ""
 
-#: gdk/gdkglcontext.c:1458
+#: gdk/gdkglcontext.c:1464
 msgid "OpenGL API disabled via GDK_DISABLE"
 msgstr ""
 
-#: gdk/gdkglcontext.c:1469
+#: gdk/gdkglcontext.c:1475
 #, c-format
 msgid "Application does not support %s API"
 msgstr ""
 
 #. translators: This is about OpenGL backend names, like
 #. * "Trying to use X11 GLX, but EGL is already in use"
-#: gdk/gdkglcontext.c:2270
+#: gdk/gdkglcontext.c:2276
 #, c-format
 msgid "Trying to use %s, but %s is already in use"
 msgstr ""
 
-#: gdk/gdkglcontext.c:2281
+#: gdk/gdkglcontext.c:2287
 #, c-format
 msgid "Trying to use %s, but it is disabled via GDK_DISABLE"
 msgstr ""

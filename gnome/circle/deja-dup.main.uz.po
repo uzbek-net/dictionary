@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: deja-dup\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/deja-dup/-/work_items\n"
-"POT-Creation-Date: 2026-11-06 21:26+0000\n"
+"POT-Creation-Date: 2026-12-01 20:11+0000\n"
 "PO-Revision-Date: 2025-10-28 18:50+0500\n"
 "Last-Translator: Baxrom Raxmatov <https://t.me/bahrom04>\n"
 "Language-Team: Uzbek <uz@li.org>\n"
@@ -104,7 +104,8 @@ msgstr ""
 "oʻchib ketadi."
 
 #: app/ConfigFolderPage.vala:43 app/OperationWrapper.vala:374
-#: data/ui/ActionDialog.blp:22 data/ui/PassphraseDialog.blp:53
+#: app/OverviewPage.vala:72 data/ui/ActionDialog.blp:22
+#: data/ui/PassphraseDialog.blp:53
 msgid "_Cancel"
 msgstr "Bekor qilish"
 
@@ -387,11 +388,28 @@ msgstr "Ulanish…"
 msgid "Co_ntinue"
 msgstr "Davom etish"
 
-#: app/OverviewPage.vala:106
+#: app/OverviewPage.vala:68
+#, c-format
+msgid ""
+"This will remove the backup configuration for <b>%s</b> from Déjà Dup. Your "
+"backup data itself will be preserved."
+msgstr ""
+
+#: app/OverviewPage.vala:70
+msgid "Remove Backup Configuration?"
+msgstr ""
+
+#: app/OverviewPage.vala:73
+#, fuzzy
+#| msgid "Remove"
+msgid "_Remove"
+msgstr "Oʻchirish"
+
+#: app/OverviewPage.vala:126
 msgid "Automatic backups disabled"
 msgstr "Avtomatik ravishda zaxiralash oʻchirilgan"
 
-#: app/OverviewPage.vala:123
+#: app/OverviewPage.vala:143
 msgid "None"
 msgstr "Hech narsa"
 
@@ -890,8 +908,8 @@ msgid "Folders to Back Up"
 msgstr "Zaxiralanadigan jildlar"
 
 #: data/ui/ConfigLocationGroup.blp:17 data/ui/ConfigLocationGroup.blp:42
-#: data/ui/ConfigLocationGroup.blp:81 data/ui/ConfigLocationGroup.blp:88
-#: data/ui/ConfigLocationGroup.blp:96 data/ui/ConfigLocationGroup.blp:146
+#: data/ui/ConfigLocationGroup.blp:93 data/ui/ConfigLocationGroup.blp:100
+#: data/ui/ConfigLocationGroup.blp:108 data/ui/ConfigLocationGroup.blp:170
 #: data/ui/RestoreTargetDialog.blp:57
 msgid "_Folder"
 msgstr "Jild"
@@ -904,11 +922,11 @@ msgstr "Hisob ruxsatini tiklash"
 msgid "Ser_ver Address"
 msgstr "Server manzili"
 
-#: data/ui/ConfigLocationGroup.blp:126
+#: data/ui/ConfigLocationGroup.blp:138
 msgid "_Remote"
 msgstr "Masofaviy"
 
-#: data/ui/ConfigLocationGroup.blp:138
+#: data/ui/ConfigLocationGroup.blp:162
 msgid ""
 "Rclone is an advanced cloud storage tool. Read <a "
 "href=\"https://rclone.org/\">its documentation</a> for how to configure a "
@@ -917,7 +935,7 @@ msgstr ""
 "Rclone - bulutli saqlashning takomillashgan vositasi. Pultni sozlash uchun "
 "<a href=\"https://rclone.org/\">hujjatlari</a> bilan tanishing."
 
-#: data/ui/ConfigLocationGroup.blp:156
+#: data/ui/ConfigLocationGroup.blp:180
 msgid "_Reset Config Encryption Password"
 msgstr "Konfiguratsiya shifrlash maxfiy soʻzini qayta tiklash"
 
@@ -929,16 +947,16 @@ msgstr "Manzil"
 msgid "_Close"
 msgstr "Yopish"
 
-#: data/ui/FirstBackupDialog.blp:10
+#: data/ui/FirstBackupDialog.blp:11
 msgctxt "back up is verb"
 msgid "_Back Up"
 msgstr "Zaxiralash"
 
-#: data/ui/FirstBackupDialog.blp:13
+#: data/ui/FirstBackupDialog.blp:14
 msgid "New Backup"
 msgstr "Yangi zaxira"
 
-#: data/ui/FirstBackupDialog.blp:20 data/ui/MainWindow.blp:68
+#: data/ui/FirstBackupDialog.blp:21
 msgid "Storage"
 msgstr "Xotira"
 
@@ -946,19 +964,19 @@ msgstr "Xotira"
 msgid "Help"
 msgstr "Yordam"
 
-#: data/ui/MainWindow.blp:33
+#: data/ui/MainWindow.blp:32
 msgid "Schedule"
 msgstr "Jadval"
 
-#: data/ui/MainWindow.blp:39
+#: data/ui/MainWindow.blp:38
 msgid "Automatic Backup _Frequency"
 msgstr "Avtomatik zaxiralash tezligi"
 
-#: data/ui/MainWindow.blp:44
+#: data/ui/MainWindow.blp:43
 msgid "_Keep Backups"
 msgstr "Zaxiralarni saqlash"
 
-#: data/ui/MainWindow.blp:52
+#: data/ui/MainWindow.blp:51
 msgid ""
 "The oldest backups will still be deleted earlier if the location is low on "
 "space or kept up to three months longer to avoid deleting related backups."
@@ -966,25 +984,31 @@ msgstr ""
 "Aloqador zaxiralarni oʻchirib tashlamaslik uchun joy kam boʻlsa yoki uch "
 "oygacha saqlangan boʻlsa, eng eski zaxiralar avvalroq oʻchirib tashlanadi."
 
-#: data/ui/OverviewPage.blp:21
+#: data/ui/OverviewPage.blp:24
+msgid "More Options"
+msgstr ""
+
+#: data/ui/OverviewPage.blp:29
 msgid "_Schedule"
 msgstr "Jadval"
 
-#: data/ui/OverviewPage.blp:40
+#: data/ui/OverviewPage.blp:48
 msgid "_Folders"
 msgstr "Jildlar"
 
-#: data/ui/OverviewPage.blp:57
-msgid "Storage _Location"
-msgstr "Xotira manzili"
-
-#: data/ui/OverviewPage.blp:86
+#: data/ui/OverviewPage.blp:65
 msgid "Browse &amp; _Restore Files"
 msgstr ""
 
-#: data/ui/OverviewPage.blp:95
+#: data/ui/OverviewPage.blp:74
 msgid "_Back Up Now"
 msgstr "Hozir zaxiralash"
+
+#: data/ui/OverviewPage.blp:90
+#, fuzzy
+#| msgid "Remove"
+msgid "_Remove…"
+msgstr "Oʻchirish"
 
 #: data/ui/PassphraseDialog.blp:19
 msgid "_Password-protect your backup"
@@ -1026,12 +1050,12 @@ msgstr "Déjà Dup zaxiralari haqida"
 msgid "Most Recent Backup"
 msgstr "Eng soʻnggi zaxira"
 
-#: data/ui/RestoreLocationDialog.blp:10
+#: data/ui/RestoreLocationDialog.blp:11
 msgctxt "verb"
 msgid "_Search"
 msgstr "Qidiruv"
 
-#: data/ui/RestoreLocationDialog.blp:13
+#: data/ui/RestoreLocationDialog.blp:14
 msgid "Restore From Where?"
 msgstr "Qayerdan qayta tiklansin?"
 
@@ -1209,7 +1233,7 @@ msgstr "Barchasini tanlash"
 #. Translators: %2$s is the name of a removable drive, %1$s is a folder
 #. on that removable drive.
 #. translators: this is "folder-name on server-host"
-#: libdeja/BackendDrive.vala:75 libdeja/CommonUtils.vala:561
+#: libdeja/BackendDrive.vala:75 libdeja/BackendFile.vala:57
 #, c-format
 msgid "%1$s on %2$s"
 msgstr "%1$s %2$sʼda"
@@ -1227,6 +1251,12 @@ msgstr "Saqlash manzili mavjud emas"
 #, c-format
 msgid "Waiting for ‘%s’ to become connected…"
 msgstr "‘%s’ ulanishi kutilmoqda…"
+
+#. Translators: %s is a folder path (relative to home or absolute)
+#: libdeja/BackendFile.vala:47
+#, c-format
+msgid "%s on this device"
+msgstr ""
 
 #: libdeja/BackendGoogle.vala:66 libdeja/BackendMicrosoft.vala:62
 #: libdeja/BackendRclone.vala:47 monitor/ReadyWatcher.vala:165
@@ -1390,17 +1420,17 @@ msgid "Could not mount storage location."
 msgstr "Saqlash joyini oʻrnatib boʻlmadi."
 
 #. Translators: this is the home folder and %s is the user's username
-#: libdeja/CommonUtils.vala:607
+#: libdeja/CommonUtils.vala:587
 #, c-format
 msgid "Home (%s)"
 msgstr "Uy (%s)"
 
 #. Translators: this is the trash folder
-#: libdeja/CommonUtils.vala:611
+#: libdeja/CommonUtils.vala:591
 msgid "Trash"
 msgstr "Chiqindi"
 
-#: libdeja/CommonUtils.vala:687
+#: libdeja/CommonUtils.vala:667
 msgid "Backup encryption password"
 msgstr "Zaxira shifrlash paroli"
 
@@ -1782,6 +1812,9 @@ msgstr "Quvvat tejash rejimi faol emasligida zaxiralash boshlanadi."
 msgid ""
 "Backup will begin when an unmetered network connection becomes available."
 msgstr "Hisoblanmagan tarmoq aloqasi mavjudligida zaxiralash boshlanadi."
+
+#~ msgid "Storage _Location"
+#~ msgstr "Xotira manzili"
 
 #~ msgid "Bro_wse Backups"
 #~ msgstr "Zaxiralarni koʻrib chiqish"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: shortwave main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/Shortwave/issues\n"
-"POT-Creation-Date: 2026-10-25 13:06+0000\n"
+"POT-Creation-Date: 2026-11-29 09:42+0000\n"
 "PO-Revision-Date: 2025-10-24 19:45+0500\n"
 "Last-Translator: Baxrom Raxmatov <https://t.me/bahrom04>\n"
 "Language-Team: Uzbek (Latin) <Uzbek>\n"
@@ -186,7 +186,7 @@ msgstr "Kamayishi boʻyicha"
 msgid "_Preferences"
 msgstr "Afzalliklar"
 
-#: data/gtk/library_page.ui:162 data/gtk/menus.ui:96
+#: data/gtk/library_page.ui:162 data/gtk/menus.ui:95
 msgid "_Keyboard Shortcuts"
 msgstr "Klaviatura yorliqlari"
 
@@ -216,88 +216,88 @@ msgstr "Radiokanallarni qidirish"
 msgid "Add _Public Station"
 msgstr "Mahalliy radiokanal kiritish"
 
-#: data/gtk/menus.ui:25
+#: data/gtk/menus.ui:24
 #, fuzzy
 #| msgid "Edit"
 msgid "_Edit"
 msgstr "Tahrirlash"
 
-#: data/gtk/menus.ui:28
+#: data/gtk/menus.ui:27
 msgid "Undo"
 msgstr ""
 
-#: data/gtk/menus.ui:32
+#: data/gtk/menus.ui:31
 msgid "Redo"
 msgstr ""
 
-#: data/gtk/menus.ui:38
+#: data/gtk/menus.ui:37
 #, fuzzy
 #| msgid "Country"
 msgid "Cut"
 msgstr "Davlat"
 
-#: data/gtk/menus.ui:42 data/gtk/station_dialog.ui:231
+#: data/gtk/menus.ui:41 data/gtk/station_dialog.ui:231
 msgid "Copy"
 msgstr "Nusxalash"
 
-#: data/gtk/menus.ui:46
+#: data/gtk/menus.ui:45
 msgid "Paste"
 msgstr ""
 
-#: data/gtk/menus.ui:50
+#: data/gtk/menus.ui:49
 msgid "Delete"
 msgstr ""
 
-#: data/gtk/menus.ui:54
+#: data/gtk/menus.ui:53
 #, fuzzy
 #| msgid "_Select"
 msgid "Select All"
 msgstr "Tanlash"
 
-#: data/gtk/menus.ui:60
+#: data/gtk/menus.ui:59
 #, fuzzy
 #| msgid "Playback"
 msgid "_Playback"
 msgstr "Qayta ijro"
 
-#: data/gtk/menus.ui:63
+#: data/gtk/menus.ui:62
 #, fuzzy
 #| msgctxt "shortcut window"
 #| msgid "Toggle playback"
 msgid "_Toggle Playback"
 msgstr "Ijroni yoqish/oʻchirish"
 
-#: data/gtk/menus.ui:69
+#: data/gtk/menus.ui:68
 #, fuzzy
 #| msgid "Toggle Mute"
 msgid "Toggle _Mute"
 msgstr "Ovozni oʻchirish/yoqish"
 
-#: data/gtk/menus.ui:73
+#: data/gtk/menus.ui:72
 #, fuzzy
 #| msgctxt "shortcut window"
 #| msgid "Increase volume"
 msgid "_Increase Volume"
 msgstr "Ovoz balandligini oshirish"
 
-#: data/gtk/menus.ui:77
+#: data/gtk/menus.ui:76
 #, fuzzy
 #| msgctxt "shortcut window"
 #| msgid "Decrease volume"
 msgid "_Decrease Volume"
 msgstr "Ovoz balandligini pasaytirish"
 
-#: data/gtk/menus.ui:83
+#: data/gtk/menus.ui:82
 #, fuzzy
 #| msgid "Connect Device"
 msgid "_Connect Device"
 msgstr "Qurilmani ulash"
 
-#: data/gtk/menus.ui:89
+#: data/gtk/menus.ui:88
 msgid "_Window"
 msgstr ""
 
-#: data/gtk/menus.ui:93
+#: data/gtk/menus.ui:92
 msgid "_Help"
 msgstr ""
 
@@ -841,6 +841,24 @@ msgstr "{} kbit/s"
 msgid "Copied"
 msgstr "Nusxa olingan"
 
+#: src/ui/window.rs:244
+msgid "No Permission for Background Playback"
+msgstr "Orqa fonda ijro etish uchun ruxsat yoʻq"
+
+#: src/ui/window.rs:246
+msgid "“Run in Background” must be allowed for this app in system settings."
+msgstr ""
+"Bu ilova uchun tizim sozlamalarida “Orqa fonda ishlash” ruxsatini berish "
+"zarur."
+
+#: src/ui/window.rs:250
+msgid "Try Anyway"
+msgstr "Baribir urinish"
+
+#: src/ui/window.rs:253
+msgid "Disable Background Playback"
+msgstr "Orqa fonda ijro etishni oʻchirish"
+
 #: src/utils.rs:56
 #, rust-format
 msgid "{} hour"
@@ -882,17 +900,3 @@ msgstr ""
 
 #~ msgid "Playing “{}”"
 #~ msgstr "“{}” ijro etilmoqda"
-
-#~ msgid "No Permission for Background Playback"
-#~ msgstr "Orqa fonda ijro etish uchun ruxsat yoʻq"
-
-#~ msgid "“Run in Background” must be allowed for this app in system settings."
-#~ msgstr ""
-#~ "Bu ilova uchun tizim sozlamalarida “Orqa fonda ishlash” ruxsatini berish "
-#~ "zarur."
-
-#~ msgid "Try Anyway"
-#~ msgstr "Baribir urinish"
-
-#~ msgid "Disable Background Playback"
-#~ msgstr "Orqa fonda ijro etishni oʻchirish"
