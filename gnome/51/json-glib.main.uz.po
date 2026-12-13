@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: json-glib main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/json-glib/issues/\n"
-"POT-Creation-Date: 2026-09-09 21:21+0000\n"
+"POT-Creation-Date: 2026-12-11 19:04+0000\n"
 "PO-Revision-Date: 2025-04-08 08:04+0500\n"
 "Last-Translator: \n"
 "Language-Team: Uzbek (Latin) <uz@li.org>\n"
@@ -179,41 +179,43 @@ msgstr "%s:%d:%d: Tahlil xatosi: %s"
 msgid "JSON data must be UTF-8 encoded"
 msgstr "JSON ma’lumotlari UTF-8 kodlash formatida boʻlishi kerak"
 
-#: json-glib/json-path.c:391
+#: json-glib/json-path.c:396
 msgid "Only one root node is allowed in a JSONPath expression"
 msgstr "JSONPath ifodasida faqat bitta ildiz tuguniga ruxsat beriladi"
 
 #. translators: the %c is the invalid character
-#: json-glib/json-path.c:400
+#: json-glib/json-path.c:405
 #, c-format
 msgid "Root node followed by invalid character “%c”"
 msgstr "Ildiz tugunidan keyin notoʻgʻri belgi “%c” keldi"
 
-#: json-glib/json-path.c:440
+#: json-glib/json-path.c:445
 msgid "Missing member name or wildcard after . character"
 msgstr ". belgisidan keyin a’zo nomi yoki * belgisi boʻlishi kerak"
 
-#: json-glib/json-path.c:521
-#, c-format
-msgid "Malformed slice expression “%*s”"
-msgstr "Slice ifodasi notoʻgʻri tuzilgan: “%*s”"
-
-#: json-glib/json-path.c:565
-#, c-format
-msgid "Invalid set definition “%*s”"
-msgstr "Notoʻgʻri toʻplam aniqlanishi: “%*s”"
-
-#: json-glib/json-path.c:625
-#, c-format
-msgid "Invalid slice definition “%*s”"
-msgstr "Notoʻgʻri slice aniqlanishi: “%*s”"
-
-#: json-glib/json-path.c:653
+#: json-glib/json-path.c:499 json-glib/json-path.c:573
+#: json-glib/json-path.c:727
 #, c-format
 msgid "Invalid array index definition “%*s”"
 msgstr "Notoʻgʻri massiv indeksi aniqlanishi: “%*s”"
 
-#: json-glib/json-path.c:672
+#: json-glib/json-path.c:530 json-glib/json-path.c:545
+#, c-format
+msgid "Malformed slice expression “%*s”"
+msgstr "Slice ifodasi notoʻgʻri tuzilgan: “%*s”"
+
+#: json-glib/json-path.c:601 json-glib/json-path.c:613
+#, c-format
+msgid "Invalid set definition “%*s”"
+msgstr "Notoʻgʻri toʻplam aniqlanishi: “%*s”"
+
+#: json-glib/json-path.c:649 json-glib/json-path.c:677
+#: json-glib/json-path.c:697
+#, c-format
+msgid "Invalid slice definition “%*s”"
+msgstr "Notoʻgʻri slice aniqlanishi: “%*s”"
+
+#: json-glib/json-path.c:746
 #, c-format
 msgid "Invalid first character “%c”"
 msgstr "Notoʻgʻri birinchi belgi: “%c”"

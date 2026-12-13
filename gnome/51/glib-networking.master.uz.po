@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: glib-networking master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/glib-networking/issues\n"
-"POT-Creation-Date: 2026-11-24 15:35+0000\n"
+"POT-Creation-Date: 2026-12-07 18:25+0000\n"
 "PO-Revision-Date: 2025-04-13 09:39+0500\n"
 "Last-Translator: \n"
 "Language-Team: Uzbek (Latin) <uz@li.org>\n"
@@ -22,7 +22,7 @@ msgstr ""
 msgid "Proxy resolver internal error."
 msgstr "Proksi ichki xatolik."
 
-#: tls/base/gtlsconnection-base.c:734 tls/base/gtlsinputstream.c:78
+#: tls/base/gtlsconnection-base.c:748 tls/base/gtlsinputstream.c:78
 #: tls/base/gtlsinputstream.c:141 tls/base/gtlsoutputstream.c:78
 #: tls/base/gtlsoutputstream.c:143
 msgid "Connection is closed"
@@ -34,36 +34,37 @@ msgstr "Aloqa uzildi"
 #. * accept-certificate callback. Allowing a blocking op would stall
 #. * the handshake (forever, if there's no timeout). Even a close
 #. * op would deadlock here.
-#: tls/base/gtlsconnection-base.c:808
+#: tls/base/gtlsconnection-base.c:822
 msgid "Cannot perform blocking operation during TLS handshake"
 msgstr "TLS bogʻlanish jarayonida bloklovchi operatsiyani bajarib boʻlmaydi"
 
-#: tls/base/gtlsconnection-base.c:873 tls/base/gtlsconnection-base.c:1419
+#: tls/base/gtlsconnection-base.c:887 tls/base/gtlsconnection-base.c:1433
 #: tls/openssl/gtlsconnection-openssl.c:380
 msgid "Socket I/O timed out"
 msgstr "Soket I/O javob bermadi"
 
-#: tls/base/gtlsconnection-base.c:1045
+#: tls/base/gtlsconnection-base.c:1059
 msgid "Server required TLS certificate"
 msgstr "Server TLS sertifikatini talab qiladi"
 
-#: tls/base/gtlsconnection-base.c:1621
+#: tls/base/gtlsconnection-base.c:1635
 #, c-format
 msgid "Handshake is not finished, no channel binding information yet"
 msgstr "Bogʻlanish tugamagan, hali kanal biriktirish ma’lumoti mavjud emas"
 
-#: tls/base/gtlsconnection-base.c:1822 tls/gnutls/gtlsconnection-gnutls.c:484
+#: tls/base/gtlsconnection-base.c:1812 tls/gnutls/gtlsconnection-gnutls.c:491
+#: tls/gnutls/gtlsconnection-gnutls.c:968
 #: tls/openssl/gtlsconnection-openssl.c:185
 #: tls/openssl/gtlsconnection-openssl.c:816
 msgid "Unacceptable TLS certificate"
 msgstr "Qabulqilib boʻlmas TLS sertifikat"
 
-#: tls/base/gtlsconnection-base.c:2298
+#: tls/base/gtlsconnection-base.c:2288
 #, c-format
 msgid "Receive flags are not supported"
 msgstr "Qabul qilish bayroqlari qoʻllab-quvvatlanmaydi"
 
-#: tls/base/gtlsconnection-base.c:2439
+#: tls/base/gtlsconnection-base.c:2429
 #, c-format
 msgid "Send flags are not supported"
 msgstr "Yuborish bayroqlari qoʻllab-quvvatlanmaydi"
@@ -109,7 +110,7 @@ msgid "No certificate data provided"
 msgstr "Sertifikat ma'lumotlari taqdim etilmagan"
 
 #: tls/gnutls/gtlscertificate-gnutls.c:983
-#: tls/gnutls/gtlsconnection-gnutls.c:1018
+#: tls/gnutls/gtlsconnection-gnutls.c:1046
 #, c-format
 msgid "Cannot verify peer identity of unexpected type %s"
 msgstr "Kutilmagan turdagi %s peer identifikatsiyasini tasdiqlash mumkin emas"
@@ -120,55 +121,55 @@ msgid "Could not create TLS connection:"
 msgstr "TLS ulanishini yaratish mumkin emas:"
 
 #: tls/gnutls/gtlsconnection-gnutls.c:244
-#: tls/openssl/gtlsclientconnection-openssl.c:545
+#: tls/openssl/gtlsclientconnection-openssl.c:530
 #: tls/openssl/gtlsserverconnection-openssl.c:431
 #, c-format
 msgid "Could not create TLS connection: %s"
 msgstr "TLS ulanishini yaratish mumkin emas: %s"
 
-#: tls/gnutls/gtlsconnection-gnutls.c:436
-#: tls/gnutls/gtlsconnection-gnutls.c:445
-#: tls/gnutls/gtlsconnection-gnutls.c:455
+#: tls/gnutls/gtlsconnection-gnutls.c:443
+#: tls/gnutls/gtlsconnection-gnutls.c:452
+#: tls/gnutls/gtlsconnection-gnutls.c:462
 #: tls/openssl/gtlsconnection-openssl.c:160
 #, c-format
 msgid "Peer failed to perform TLS handshake: %s"
 msgstr "Peer TLSga bogʻlanishda xatolik yuzberdi : %s"
 
-#: tls/gnutls/gtlsconnection-gnutls.c:462
+#: tls/gnutls/gtlsconnection-gnutls.c:469
 #: tls/openssl/gtlsconnection-openssl.c:209
 msgid "TLS connection closed unexpectedly"
 msgstr "TLS ulanishi kutilmaganda yopildi"
 
-#: tls/gnutls/gtlsconnection-gnutls.c:477
+#: tls/gnutls/gtlsconnection-gnutls.c:484
 #: tls/openssl/gtlsconnection-openssl.c:178
 msgid "TLS connection peer did not send a certificate"
 msgstr "TLS ulanishdagi qarshi tomon sertifikat yubormadi"
 
-#: tls/gnutls/gtlsconnection-gnutls.c:491
+#: tls/gnutls/gtlsconnection-gnutls.c:498
 #, c-format
 msgid "Peer sent fatal TLS alert: %s"
 msgstr "Qarshi tomon halokatli TLS ogohlantirish yubordi: %s"
 
-#: tls/gnutls/gtlsconnection-gnutls.c:500
+#: tls/gnutls/gtlsconnection-gnutls.c:507
 msgid "Protocol version downgrade attack detected"
 msgstr "Protokol versiyasini pasaytirish hujumi aniqlandi"
 
-#: tls/gnutls/gtlsconnection-gnutls.c:508
+#: tls/gnutls/gtlsconnection-gnutls.c:515
 #, c-format
 msgid "Message is too large for DTLS connection; maximum is %u byte"
 msgid_plural "Message is too large for DTLS connection; maximum is %u bytes"
 msgstr[0] ""
 "Xabar DTLS ulanishi uchun juda katta; maksimal ruxsat etilgan hajm %u bayt"
 
-#: tls/gnutls/gtlsconnection-gnutls.c:516
+#: tls/gnutls/gtlsconnection-gnutls.c:523
 msgid "The operation timed out"
 msgstr "Amal bajarish vaqti tugadi"
 
-#: tls/gnutls/gtlsconnection-gnutls.c:942
+#: tls/gnutls/gtlsconnection-gnutls.c:949
 msgid "Error performing TLS handshake"
 msgstr "TLS bogʻlanish jarayonida xatolik yuz berdi"
 
-#: tls/gnutls/gtlsconnection-gnutls.c:1130
+#: tls/gnutls/gtlsconnection-gnutls.c:1150
 #, c-format
 msgid ""
 "Empty channel binding data indicates a bug in the TLS library implementation"
@@ -176,49 +177,49 @@ msgstr ""
 "Boʻsh kanal biriktirish ma’lumotlari TLS kutubxonasi implementatsiyasida "
 "xatolik borligini koʻrsatmoqda"
 
-#: tls/gnutls/gtlsconnection-gnutls.c:1148
+#: tls/gnutls/gtlsconnection-gnutls.c:1168
 #, c-format
 msgid "Channel binding type is not implemented in the TLS library"
 msgstr "Kanal biriktirish turi TLS kutubxonasida implementatsiya qilinmagan"
 
-#: tls/gnutls/gtlsconnection-gnutls.c:1152
+#: tls/gnutls/gtlsconnection-gnutls.c:1172
 #, c-format
 msgid "Channel binding data is not yet available"
 msgstr "Kanal biriktirish ma’lumotlari hali mavjud emas"
 
-#: tls/gnutls/gtlsconnection-gnutls.c:1204
+#: tls/gnutls/gtlsconnection-gnutls.c:1224
 #: tls/openssl/gtlsconnection-openssl.c:791
 #, c-format
 msgid "Requested channel binding type is not implemented"
 msgstr "Soʻralgan kanal biriktirish turi implementatsiya qilinmagan"
 
-#: tls/gnutls/gtlsconnection-gnutls.c:1225
-#: tls/gnutls/gtlsconnection-gnutls.c:1285
+#: tls/gnutls/gtlsconnection-gnutls.c:1245
+#: tls/gnutls/gtlsconnection-gnutls.c:1305
 #: tls/openssl/gtlsconnection-openssl.c:809
 #: tls/openssl/gtlsconnection-openssl.c:905
 msgid "Error reading data from TLS socket"
 msgstr "TLS socket'ida ma’lumot oʻqishda xatolik yuz berdi"
 
 #. flags
-#: tls/gnutls/gtlsconnection-gnutls.c:1307
-#: tls/gnutls/gtlsconnection-gnutls.c:1370
+#: tls/gnutls/gtlsconnection-gnutls.c:1327
+#: tls/gnutls/gtlsconnection-gnutls.c:1390
 #: tls/openssl/gtlsconnection-openssl.c:984
 msgid "Error writing data to TLS socket"
 msgstr "TLS soketiga ma’lumot yozishda xatolik yuz berdi"
 
-#: tls/gnutls/gtlsconnection-gnutls.c:1340
+#: tls/gnutls/gtlsconnection-gnutls.c:1360
 #, c-format
 msgid "Message of size %lu byte is too large for DTLS connection"
 msgid_plural "Message of size %lu bytes is too large for DTLS connection"
 msgstr[0] "%lu bayt hajmidagi xabar DTLS ulanishi uchun juda katta"
 
-#: tls/gnutls/gtlsconnection-gnutls.c:1342
+#: tls/gnutls/gtlsconnection-gnutls.c:1362
 #, c-format
 msgid "(maximum is %u byte)"
 msgid_plural "(maximum is %u bytes)"
 msgstr[0] "(maksimal ruxsat etilgan hajm %u bayt)"
 
-#: tls/gnutls/gtlsconnection-gnutls.c:1389
+#: tls/gnutls/gtlsconnection-gnutls.c:1409
 #, c-format
 msgid "Error performing TLS close: %s"
 msgstr "TLS yopish jarayonida xatolik yuz berdi: %s"
@@ -261,31 +262,24 @@ msgstr "Toʻgʻri roʻyxatni ishga tushirish muvaffaqiyatsiz boʻldi: %s"
 msgid "Failed to populate trust list from %s: %s"
 msgstr "Toʻgʻri roʻyxatni %s dan toʻldirish muvaffaqiyatsiz boʻldi: %s"
 
-#: tls/gnutls/gtlsserverconnection-gnutls.c:120
+#: tls/gnutls/gtlsserverconnection-gnutls.c:131
 #: tls/openssl/gtlsserverconnection-openssl.c:174
 msgid "Certificate has no private key"
 msgstr "Sertifikatda maxfiy kalit mavjud emas"
 
-#: tls/openssl/gtlsclientconnection-openssl.c:376
+#: tls/openssl/gtlsclientconnection-openssl.c:382
 #: tls/openssl/gtlsserverconnection-openssl.c:294
 #, c-format
 msgid "Could not set TLS cipher list: %s"
 msgstr "TLS shifrlashlar roʻyxatini oʻrnatib boʻlmadi: %s"
 
-#: tls/openssl/gtlsclientconnection-openssl.c:404
+#: tls/openssl/gtlsclientconnection-openssl.c:410
 #: tls/openssl/gtlsserverconnection-openssl.c:322
 #, c-format
 msgid "Could not set MAX protocol to %d: %s"
 msgstr "Maksimal protokolni %d ga oʻrnatib boʻlmadi: %s"
 
-#: tls/openssl/gtlsclientconnection-openssl.c:479
-#: tls/openssl/gtlsserverconnection-openssl.c:373
-#, fuzzy, c-format
-#| msgid "Could not create TLS connection: %s"
-msgid "Could not create TLS session: %s"
-msgstr "TLS ulanishini yaratish mumkin emas: %s"
-
-#: tls/openssl/gtlsclientconnection-openssl.c:496
+#: tls/openssl/gtlsclientconnection-openssl.c:481
 #: tls/openssl/gtlsserverconnection-openssl.c:385
 #: tls/openssl/gtlsserverconnection-openssl.c:413
 #, c-format
@@ -385,6 +379,12 @@ msgstr "Sertifikatda muammo bor: %s"
 #| msgid "There is a problem with the certificate: %s"
 msgid "There was a problem adding the chain certificate: %s"
 msgstr "Sertifikatda muammo bor: %s"
+
+#: tls/openssl/gtlsserverconnection-openssl.c:373
+#, fuzzy, c-format
+#| msgid "Could not create TLS connection: %s"
+msgid "Could not create TLS session: %s"
+msgstr "TLS ulanishini yaratish mumkin emas: %s"
 
 #~ msgid "Peer does not support safe renegotiation"
 #~ msgstr "Qarama-qarshi tomon xavfsiz qayta ulanishni qoʻllab-quvvatlamaydi"

@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Decibels main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/decibels/-/issues\n"
-"POT-Creation-Date: 2026-07-20 21:08+0000\n"
+"POT-Creation-Date: 2026-12-07 09:20+0000\n"
 "PO-Revision-Date: 2025-04-10 08:01+0500\n"
 "Last-Translator: \n"
 "Language-Team: Uzbek (Latin) <uz@li.org>\n"
@@ -17,28 +17,28 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Poedit 3.0.1\n"
 
-#: data/drag-overlay.blp:17
+#: data/drag-overlay.blp:22
 msgid "Drop Here to Open"
 msgstr "Ochish uchun bu yerga tashlang"
 
-#: data/empty.blp:10
+#: data/empty.blp:12
 msgid "Play Audio Files"
 msgstr "Audio fayllarni ijro qilish"
 
-#: data/empty.blp:11
+#: data/empty.blp:13
 msgid "Drag and drop audio files here"
 msgstr "Audio fayllarni bu yerga sudrab olib tashlang"
 
-#: data/empty.blp:18
+#: data/empty.blp:20
 msgid "_Open…"
 msgstr "_Ochish..."
 
-#: data/error.blp:11 src/drag-overlay.ts:70 src/window.ts:110
+#: data/error.blp:13 src/drag-overlay.ts:64 src/window.ts:110
 #: src/window.ts:161 src/window.ts:180 src/window.ts:201
 msgid "File Cannot Be Played"
 msgstr "Faylni ijro qilib boʻlmadi"
 
-#: data/error.blp:18
+#: data/error.blp:20
 msgid "_Try Again…"
 msgstr "_Qayta urinish..."
 
@@ -118,15 +118,15 @@ msgstr "Qulay orqaga/oldinga siljitish boshqaruvlari"
 msgid "Playing multiple files at the same time"
 msgstr "Bir vaqtning oʻzida bur nechta audio fayllarini ijro etish"
 
-#: data/player.blp:66
+#: data/player.blp:69
 msgid "Adjust Playback Speed"
 msgstr "Ijro tezligini sozlang"
 
-#: data/player.blp:78
+#: data/player.blp:81
 msgid "Skip Back 10s"
 msgstr "10 soniya orqaga qaytish"
 
-#: data/player.blp:105
+#: data/player.blp:108
 msgid "Skip Forward 10s"
 msgstr "10 soniya oldinga oʻtish"
 
@@ -205,7 +205,7 @@ msgstr ""
 msgid "translator-credits"
 msgstr "Asadbek Rajabov <asadbekrajabov1337@gmail.com>"
 
-#: src/drag-overlay.ts:71
+#: src/drag-overlay.ts:65
 msgid "Unable to access dropped files"
 msgstr "Tashlangan fayllarga ruxsat olib boʻlmadi"
 

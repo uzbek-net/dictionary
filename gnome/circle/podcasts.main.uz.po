@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: podcasts main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/podcasts/issues\n"
-"POT-Creation-Date: 2026-12-01 14:10+0000\n"
+"POT-Creation-Date: 2026-12-12 15:53+0000\n"
 "PO-Revision-Date: 2025-10-24 13:39+0500\n"
 "Last-Translator: Baxrom Raxmatov <https://t.me/bahrom04>\n"
 "Language-Team: Uzbek (Latin) <Uzbek>\n"
@@ -17,663 +17,613 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Generator: Poedit 3.5\n"
 
-#: podcasts-gtk/resources/gtk/discovery_found_podcast.ui:105
+#: podcasts-gtk/resources/gtk/discovery_found_podcast.blp:78
 msgid "Episodes: "
 msgstr "Epizodlar: "
 
-#: podcasts-gtk/resources/gtk/discovery_found_podcast.ui:143
+#: podcasts-gtk/resources/gtk/discovery_found_podcast.blp:115
 msgid "Last publication"
 msgstr "Oxirgi nashr"
 
-#: podcasts-gtk/resources/gtk/discovery_found_podcast.ui:164
+#: podcasts-gtk/resources/gtk/discovery_found_podcast.blp:132
 msgid "_Subscribe"
 msgstr "Obuna boʻlish"
 
-#: podcasts-gtk/resources/gtk/discovery_found_podcast.ui:174
+#: podcasts-gtk/resources/gtk/discovery_found_podcast.blp:141
 #: podcasts-gtk/src/widgets/discovery_search_results.rs:152
 msgid "Subscribing to feed…"
 msgstr "Tasmaga obuna qilinmoqda..."
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:33
+#: podcasts-gtk/resources/gtk/discovery_page.blp:6
 msgid "Add Podcasts"
 msgstr "Podkastlar qoʻshish"
 
-#. Translators: Noun, Headline for a page on that you search on iTunes/fyyd
-#: podcasts-gtk/resources/gtk/discovery_page.ui:65
+#: podcasts-gtk/resources/gtk/discovery_page.blp:35
 msgid "Search"
 msgstr "Qidirish"
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:78
+#: podcasts-gtk/resources/gtk/discovery_page.blp:48
 msgid "Enter a feed URL or search the selected platforms."
 msgstr "Tasma URL manzilini kiriting yoki tanlangan platformalarni qidiring."
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:100
+#: podcasts-gtk/resources/gtk/discovery_page.blp:72
 msgid "Submit search"
 msgstr "Qidiruvni joʻnatish"
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:106
+#: podcasts-gtk/resources/gtk/discovery_page.blp:77
 #: podcasts-gtk/src/widgets/discovery_page.rs:113
 msgid "Loading…"
 msgstr "Yuklanmoqda…"
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:119
+#: podcasts-gtk/resources/gtk/discovery_page.blp:88
 msgid "Please enable a Search Platform below, or enter a http(s) feed URL."
 msgstr ""
 "Quyida Qidiruv platformasini yoqing yoki http(s) tasmasi URL manzilini "
 "kiriting."
 
-#. Translators: Headline for a list of services to search new podcasts like
-#. iTunes, fyyd, etc., ...
-#: podcasts-gtk/resources/gtk/discovery_page.ui:132
+#: podcasts-gtk/resources/gtk/discovery_page.blp:98
 msgid "Search Platforms"
 msgstr "Qidiruv platformalari"
 
-#: podcasts-gtk/resources/gtk/discovery_page.ui:133
+#: podcasts-gtk/resources/gtk/discovery_page.blp:99
 msgid "Search queries will be sent to these platforms."
 msgstr "Qidiruv soʻrovlari ushbu platformalarga yuboriladi."
 
-#: podcasts-gtk/resources/gtk/discovery_search_results.ui:32
+#: podcasts-gtk/resources/gtk/discovery_search_results.blp:5
 msgid "Search results"
 msgstr "Qidiruv natijalari"
 
-#: podcasts-gtk/resources/gtk/discovery_search_results.ui:70
+#: podcasts-gtk/resources/gtk/discovery_search_results.blp:40
 msgid "No results found."
 msgstr "Hech qanday natija topilmadi."
 
-#. Translators: Show as a noun, meaning a Podcast-Show.
-#: podcasts-gtk/resources/gtk/empty_show.ui:17
+#: podcasts-gtk/resources/gtk/empty_show.blp:16
 msgid "This show does not have episodes yet"
 msgstr "Bu shouda hali hech qanday qism yoʻq"
 
-#: podcasts-gtk/resources/gtk/empty_show.ui:28
+#: podcasts-gtk/resources/gtk/empty_show.blp:26
 msgid "If you think this is an error, please consider writing a bug report."
 msgstr "Agar buni xato deb hisoblasangiz, xatolik haqida hisobot yozing."
 
-#. Translators: Shows as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/resources/gtk/empty_view.ui:31
+#: podcasts-gtk/resources/gtk/empty_view.blp:6
 msgid "Get Some Shows"
 msgstr "Ayrim koʻrsatuvlarni olish"
 
-#. Translators: Shows as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/resources/gtk/empty_view.ui:52
+#: podcasts-gtk/resources/gtk/empty_view.blp:26
 msgid "Add new shows via feed URL"
 msgstr "Tasma URL manzili orqali yangi shou qoʻshish"
 
-#. Translators: Shows as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/resources/gtk/empty_view.ui:76
+#: podcasts-gtk/resources/gtk/empty_view.blp:48
 msgid "Import shows from another device"
 msgstr "Boshqa qurilmadan koʻrsatuvlarni import qilish"
 
-#. Translators: (in a filter menu) sort "Newest" episodes on top of the list
-#: podcasts-gtk/resources/gtk/filter_menu.ui:28
+#: podcasts-gtk/resources/gtk/filter_menu.blp:7
 msgid "Newest First"
 msgstr ""
 
-#. Translators: (in a filter menu) sort "Oldest" episodes on top of the list
-#: podcasts-gtk/resources/gtk/filter_menu.ui:34
+#: podcasts-gtk/resources/gtk/filter_menu.blp:13
 msgid "Oldest First"
 msgstr ""
 
-#. Translators: (in a filter menu) list "All" episodes regardless of play
-#. status
-#. Translators: (in a filter menu) list "All" episodes regardless of download
-#. status
-#. Translators: (in a filter menu) list "All" Shows regardless of completion
-#. status
-#. Translators: (in a filter menu) list "All" Shows regardless if they have
-#. downloaded episodes
-#: podcasts-gtk/resources/gtk/filter_menu.ui:43
-#: podcasts-gtk/resources/gtk/filter_menu.ui:64
-#: podcasts-gtk/resources/gtk/filter_menu.ui:104
-#: podcasts-gtk/resources/gtk/filter_menu.ui:125
+#: podcasts-gtk/resources/gtk/filter_menu.blp:21
+#: podcasts-gtk/resources/gtk/filter_menu.blp:41
+#: podcasts-gtk/resources/gtk/filter_menu.blp:77
+#: podcasts-gtk/resources/gtk/filter_menu.blp:97
 msgid "All"
 msgstr ""
 
-#. Translators: (in a filter menu) list only "Played" episodes
-#: podcasts-gtk/resources/gtk/filter_menu.ui:49
+#: podcasts-gtk/resources/gtk/filter_menu.blp:27
 #, fuzzy
-#| msgid "Player"
 msgid "Played"
 msgstr "Pleyer"
 
-#. Translators: (in a filter menu) list only "Not Played" episodes
-#: podcasts-gtk/resources/gtk/filter_menu.ui:55
+#: podcasts-gtk/resources/gtk/filter_menu.blp:33
 #, fuzzy
-#| msgid "Player"
 msgid "Not Played"
 msgstr "Pleyer"
 
-#. Translators: (in a filter menu) list only "Downloaded" episodes
-#. Translators: (in a filter menu) filter for Shows with "Downloaded" episodes
-#: podcasts-gtk/resources/gtk/filter_menu.ui:70
-#: podcasts-gtk/resources/gtk/filter_menu.ui:131
+#: podcasts-gtk/resources/gtk/filter_menu.blp:47
+#: podcasts-gtk/resources/gtk/filter_menu.blp:103
 #, fuzzy
-#| msgid "_Download"
 msgid "Downloaded"
 msgstr "Yuklab olish"
 
-#. Translators: (in a filter menu) list only "Not Downloaded" episodes
-#. Translators: (in a filter menu) filter for Shows with no "Downloaded"
-#. episodes
-#: podcasts-gtk/resources/gtk/filter_menu.ui:76
-#: podcasts-gtk/resources/gtk/filter_menu.ui:137
+#: podcasts-gtk/resources/gtk/filter_menu.blp:53
+#: podcasts-gtk/resources/gtk/filter_menu.blp:109
 #, fuzzy
-#| msgid "_Download"
 msgid "Not Downloaded"
 msgstr "Yuklab olish"
 
-#. Translators: (in a filter menu) Sorting Shows in alphabetical
-#: podcasts-gtk/resources/gtk/filter_menu.ui:89
+#: podcasts-gtk/resources/gtk/filter_menu.blp:63
 msgid "Alphabetical"
 msgstr ""
 
-#. Translators: (in a filter menu) Sorting Shows in reverse alphabetical
-#: podcasts-gtk/resources/gtk/filter_menu.ui:95
+#: podcasts-gtk/resources/gtk/filter_menu.blp:69
 msgid "Reversed"
 msgstr ""
 
-#. Translators: (in a filter menu) filter for Shows where all episodes were
-#. played
-#: podcasts-gtk/resources/gtk/filter_menu.ui:110
+#: podcasts-gtk/resources/gtk/filter_menu.blp:83
 msgid "Completed"
 msgstr ""
 
-#. Translators: (in a filter menu) filter for Shows with unplayed episodes
-#: podcasts-gtk/resources/gtk/filter_menu.ui:116
+#: podcasts-gtk/resources/gtk/filter_menu.blp:89
 msgid "Not Completed"
 msgstr ""
 
-#. Translators: Tooltip text for a menu button that has filter, sorting, and
-#. search options
-#: podcasts-gtk/resources/gtk/filter_menu.ui:165
+#: podcasts-gtk/resources/gtk/filter_menu.blp:135
 msgid "Filter"
 msgstr ""
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:33
+#: podcasts-gtk/resources/gtk/episode_description.blp:5
 msgid "Episode Details"
 msgstr "Epizod tafsilotlari"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:42
+#: podcasts-gtk/resources/gtk/episode_description.blp:14
 msgid "Episode Menu"
 msgstr "Epizod menyusi"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:91
+#: podcasts-gtk/resources/gtk/episode_description.blp:61
 msgid "Podcast Title"
 msgstr "Podkast sarlavhasi"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:115
+#: podcasts-gtk/resources/gtk/episode_description.blp:85
 msgid "Duration - Date"
 msgstr "Davomiyligi - Sana"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:152
+#: podcasts-gtk/resources/gtk/episode_description.blp:119
 msgid "_Stream"
 msgstr "Oqim"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:170
+#: podcasts-gtk/resources/gtk/episode_description.blp:135
 msgid "_Play"
 msgstr "Ijro etish"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:189
+#: podcasts-gtk/resources/gtk/episode_description.blp:152
 msgid "_Pause"
 msgstr "Pauza"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:207
+#: podcasts-gtk/resources/gtk/episode_description.blp:168
 msgid "_Download"
 msgstr "Yuklab olish"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:235
+#: podcasts-gtk/resources/gtk/episode_description.blp:195
 msgid "Cancel"
 msgstr "Bekor qilish"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:267
-#: podcasts-gtk/resources/gtk/episode_menu.ui:60
+#: podcasts-gtk/resources/gtk/episode_description.blp:223
+#: podcasts-gtk/resources/gtk/episode_menu.blp:35
 msgid "Delete"
 msgstr "Oʻchirish"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:286
-#: podcasts-gtk/resources/gtk/sheet_description.ui:48
+#: podcasts-gtk/resources/gtk/episode_description.blp:237
+#: podcasts-gtk/resources/gtk/sheet_description.blp:46
 msgid "Episode Description"
 msgstr "Epizod tavsifi"
 
-#: podcasts-gtk/resources/gtk/episode_description.ui:308
+#: podcasts-gtk/resources/gtk/episode_description.blp:259
 msgid "Episode Cover"
 msgstr "Epizod muqovasi"
 
-#. Translators: Show as a noun, meaning a Podcast-Show.
-#: podcasts-gtk/resources/gtk/episode_menu.ui:36
+#: podcasts-gtk/resources/gtk/episode_menu.blp:6
 msgid "Go to Show"
 msgstr ""
 
-#: podcasts-gtk/resources/gtk/episode_menu.ui:41
+#: podcasts-gtk/resources/gtk/episode_menu.blp:12
 msgid "Copy Episode URL"
 msgstr "Epizod URL manzilini nusxalash"
 
-#: podcasts-gtk/resources/gtk/episode_menu.ui:45
+#: podcasts-gtk/resources/gtk/episode_menu.blp:17
 msgid "Mark as Played"
 msgstr "Ijro etilgan deb belgilash"
 
-#: podcasts-gtk/resources/gtk/episode_menu.ui:50
+#: podcasts-gtk/resources/gtk/episode_menu.blp:23
 msgid "Mark as Unplayed"
 msgstr "Mark as Unplayed"
 
-#: podcasts-gtk/resources/gtk/episode_menu.ui:55
+#: podcasts-gtk/resources/gtk/episode_menu.blp:29
 #, fuzzy
-#| msgid "_Download"
 msgid "Download"
 msgstr "Yuklab olish"
 
-#: podcasts-gtk/resources/gtk/episode_menu.ui:67
+#: podcasts-gtk/resources/gtk/episode_menu.blp:43
 msgid "Move Up in Queue"
 msgstr ""
 
-#: podcasts-gtk/resources/gtk/episode_menu.ui:72
+#: podcasts-gtk/resources/gtk/episode_menu.blp:49
 msgid "Move Down in Queue"
 msgstr ""
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:142
+#: podcasts-gtk/resources/gtk/episode_widget.blp:107
 msgid "You’ve already listened to this episode."
 msgstr "Bu qismni allaqachon tinglagansiz."
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:190
+#: podcasts-gtk/resources/gtk/episode_widget.blp:146
 msgid "Play this episode"
 msgstr "Bu epizodni ijro qilish"
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:205
+#: podcasts-gtk/resources/gtk/episode_widget.blp:160
 msgid "Pause playback"
 msgstr "Ijroni toʻxtatib turish"
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:219
+#: podcasts-gtk/resources/gtk/episode_widget.blp:173
 msgid "Cancel the download process"
 msgstr "Yuklab olish jarayonini bekor qilish"
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:233
+#: podcasts-gtk/resources/gtk/episode_widget.blp:186
 msgid "Add to Queue"
 msgstr ""
 
-#: podcasts-gtk/resources/gtk/episode_widget.ui:248
+#: podcasts-gtk/resources/gtk/episode_widget.blp:201
 msgid "Episode without audio"
 msgstr "Ovozsiz epizod"
 
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:53
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:66
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:23
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:36
 msgid "Today"
 msgstr "Bugun"
 
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:84
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:97
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:53
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:66
 msgid "Yesterday"
 msgstr "Kecha"
 
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:115
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:128
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:83
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:96
 msgid "This Week"
 msgstr "Bu hafta"
 
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:146
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:159
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:113
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:126
 msgid "This Month"
 msgstr "Bu oy"
 
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:178
-#: podcasts-gtk/resources/gtk/home_episode_list.ui:191
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:144
+#: podcasts-gtk/resources/gtk/home_episode_list.blp:157
 msgid "Older"
 msgstr "Eskiroq"
 
-#: podcasts-gtk/resources/gtk/player_big.ui:43
+#: podcasts-gtk/resources/gtk/player_big.blp:14
 msgid "Rewind 10 seconds"
 msgstr "10 soniya aylantiring"
 
-#: podcasts-gtk/resources/gtk/player_big.ui:62
-#: podcasts-gtk/resources/gtk/player_small.ui:105
-#: podcasts-gtk/resources/gtk/sheet_player.ui:151
+#: podcasts-gtk/resources/gtk/player_big.blp:33
+#: podcasts-gtk/resources/gtk/player_small.blp:77
+#: podcasts-gtk/resources/gtk/sheet_player.blp:148
 msgid "Play"
 msgstr "Ijro"
 
-#: podcasts-gtk/resources/gtk/player_big.ui:76
-#: podcasts-gtk/resources/gtk/player_small.ui:115
-#: podcasts-gtk/resources/gtk/sheet_player.ui:170
+#: podcasts-gtk/resources/gtk/player_big.blp:47
+#: podcasts-gtk/resources/gtk/player_small.blp:87
+#: podcasts-gtk/resources/gtk/sheet_player.blp:166
 msgid "Pause"
 msgstr "Pauza"
 
-#: podcasts-gtk/resources/gtk/player_big.ui:92
+#: podcasts-gtk/resources/gtk/player_big.blp:62
 msgid "Fast forward 10 seconds"
 msgstr "Oldinga tezkor 10 soniya"
 
-#: podcasts-gtk/resources/gtk/player_big.ui:112
-#: podcasts-gtk/resources/gtk/player_small.ui:50
+#: podcasts-gtk/resources/gtk/player_big.blp:81
+#: podcasts-gtk/resources/gtk/player_small.blp:23
 msgid "Go to the description for this episode."
 msgstr "Ushbu epizod tavsifiga kiring."
 
-#: podcasts-gtk/resources/gtk/player_big.ui:207
+#: podcasts-gtk/resources/gtk/player_big.blp:175
 msgid "Go to the Chapters list."
 msgstr "Boblar roʻyxatiga kiring."
 
-#: podcasts-gtk/resources/gtk/player_rate.ui:31
+#: podcasts-gtk/resources/gtk/player_rate.blp:7
 msgid "2.00×"
 msgstr "2.00×"
 
-#: podcasts-gtk/resources/gtk/player_rate.ui:36
+#: podcasts-gtk/resources/gtk/player_rate.blp:13
 msgid "1.75×"
 msgstr "1.75×"
 
-#: podcasts-gtk/resources/gtk/player_rate.ui:41
+#: podcasts-gtk/resources/gtk/player_rate.blp:19
 msgid "1.50×"
 msgstr "1.50×"
 
-#: podcasts-gtk/resources/gtk/player_rate.ui:46
+#: podcasts-gtk/resources/gtk/player_rate.blp:25
 msgid "1.25×"
 msgstr "1.25×"
 
-#: podcasts-gtk/resources/gtk/player_rate.ui:51
-#: podcasts-gtk/resources/gtk/player_rate.ui:77
+#: podcasts-gtk/resources/gtk/player_rate.blp:31
+#: podcasts-gtk/resources/gtk/player_rate.blp:58
 msgid "1.00×"
 msgstr "1.00×"
 
-#: podcasts-gtk/resources/gtk/player_rate.ui:56
+#: podcasts-gtk/resources/gtk/player_rate.blp:37
 msgid "0.90×"
 msgstr "0.90×"
 
-#: podcasts-gtk/resources/gtk/player_rate.ui:61
+#: podcasts-gtk/resources/gtk/player_rate.blp:43
 msgid "0.75×"
 msgstr "0.75×"
 
-#: podcasts-gtk/resources/gtk/player_rate.ui:72
+#: podcasts-gtk/resources/gtk/player_rate.blp:53
 msgid "Change the playback speed"
 msgstr "Ijro tezligini oʻzgartirish"
 
-#: podcasts-gtk/resources/gtk/queue_view.ui:52
+#: podcasts-gtk/resources/gtk/queue_view.blp:22
 msgid "Queue Is Empty"
 msgstr ""
 
-#: podcasts-gtk/resources/gtk/queue_view.ui:53
+#: podcasts-gtk/resources/gtk/queue_view.blp:23
 msgid "Add episodes from the New view or Shows views"
 msgstr ""
 
-#: podcasts-gtk/resources/gtk/queue_view.ui:63
+#: podcasts-gtk/resources/gtk/queue_view.blp:33
 #: podcasts-gtk/src/widgets/content_stack.rs:85
 msgid "Queue"
 msgstr ""
 
-#: podcasts-gtk/resources/gtk/secondary_menu.ui:7
+#: podcasts-gtk/resources/gtk/secondary_menu.blp:6
 msgid "_Mark All Episodes as Played"
 msgstr "Barcha epizodlarni ijro etilgan deb belgilash"
 
-#: podcasts-gtk/resources/gtk/secondary_menu.ui:11
+#: podcasts-gtk/resources/gtk/secondary_menu.blp:10
 msgid "_Website"
 msgstr "Vebsayt"
 
-#: podcasts-gtk/resources/gtk/secondary_menu.ui:15
+#: podcasts-gtk/resources/gtk/secondary_menu.blp:14
 msgid "_Unsubscribe"
 msgstr "Obunani bekor qilish"
 
-#: podcasts-gtk/resources/gtk/sheet_base.ui:75
+#: podcasts-gtk/resources/gtk/sheet_base.blp:55
 msgid "Player"
 msgstr "Pleyer"
 
-#: podcasts-gtk/resources/gtk/sheet_base.ui:82
+#: podcasts-gtk/resources/gtk/sheet_base.blp:61
 msgid "Description"
 msgstr "Taʼrif"
 
-#: podcasts-gtk/resources/gtk/sheet_base.ui:89
+#: podcasts-gtk/resources/gtk/sheet_base.blp:67
 #: podcasts-gtk/src/widgets/chapters.rs:193
 msgid "Chapters"
 msgstr "Boblar"
 
-#: podcasts-gtk/resources/gtk/sheet_player.ui:128
+#: podcasts-gtk/resources/gtk/sheet_player.blp:127
 msgid "Rewind"
 msgstr "Qayta aylantirish"
 
-#: podcasts-gtk/resources/gtk/sheet_player.ui:194
+#: podcasts-gtk/resources/gtk/sheet_player.blp:188
 msgid "Forward"
 msgstr "Oldinga oʻtish"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:7
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:6
 msgctxt "shortcut window"
 msgid "Navigation"
 msgstr "Navigatsiya"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:10
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:9
 msgctxt "shortcut window"
 msgid "Go to Home Page"
 msgstr "Bosh sahifaga oʻtish"
 
-#. Translators: Shows as a Noun
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:17
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:14
 msgctxt "shortcut window"
 msgid "Go to Shows Page"
 msgstr "Shows sahifasiga oʻtish"
 
-#. Translators: Queue as a Noun
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:24
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:19
 #, fuzzy
-#| msgctxt "shortcut window"
-#| msgid "Go to Home Page"
 msgctxt "shortcut window"
 msgid "Go to Queue Page"
 msgstr "Bosh sahifaga oʻtish"
 
-#. Translators: 'Discovery' is a page where you can add new podcasts
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:31
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:24
 msgctxt "shortcut window"
 msgid "Go To Discovery Page"
 msgstr "Discovery sahifasiga oʻtish"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:40
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:30
 msgctxt "shortcut window"
 msgid "Player"
 msgstr "Pleyer"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:43
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:33
 msgctxt "shortcut window"
 msgid "Toggle Pause"
 msgstr "Toʻxtatib turish"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:49
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:38
 msgctxt "shortcut window"
 msgid "Seek Forwards"
 msgstr "Oldinga intilish"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:55
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:43
 msgctxt "shortcut window"
 msgid "Seek Backwards"
 msgstr "Orqaga qaytish"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:61
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:48
 msgctxt "shortcut window"
 msgid "Raise Playback Speed"
 msgstr "Ijro tezligini oshirish"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:67
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:53
 msgctxt "shortcut window"
 msgid "Lower Playback Speed"
 msgstr "Ijro tezligini pasaytirish"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:76
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:59
 msgctxt "shortcut window"
 msgid "General"
 msgstr "Umumiy"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:79
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:62
 msgctxt "shortcut window"
 msgid "Check for new episodes"
 msgstr "Yangi epizodlarni tekshirish"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:85
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:67
 msgctxt "shortcut window"
 msgid "Quit the application"
 msgstr "Ilovadan chiqish"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:91
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:72
 msgctxt "shortcut window"
 msgid "Import Subscriptions"
 msgstr "Obunalarni import qilish"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:97
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:77
 msgctxt "shortcut window"
 msgid "Export Subscriptions"
 msgstr "Obunalarni eksport qilish"
 
-#: podcasts-gtk/resources/gtk/shortcuts-dialog.ui:103
+#: podcasts-gtk/resources/gtk/shortcuts-dialog.blp:82
 #, fuzzy
-#| msgid "Search"
 msgctxt "shortcut window"
 msgid "Search"
 msgstr "Qidirish"
 
-#: podcasts-gtk/resources/gtk/show_menu.ui:35
+#: podcasts-gtk/resources/gtk/show_menu.blp:6
 msgid "Open Website"
 msgstr "Vebsaytni ochish"
 
-#: podcasts-gtk/resources/gtk/show_menu.ui:39
+#: podcasts-gtk/resources/gtk/show_menu.blp:11
 msgid "Mark All as Played"
 msgstr "Hammasi oʻynalgan deb belgilash"
 
-#: podcasts-gtk/resources/gtk/show_menu.ui:46
+#: podcasts-gtk/resources/gtk/show_menu.blp:18
 msgid "Unsubscribe"
 msgstr "Obunani bekor qilish"
 
-#: podcasts-gtk/resources/gtk/show_widget.ui:45
+#: podcasts-gtk/resources/gtk/show_widget.blp:13
 msgid "Podcast Menu"
 msgstr "Podkast menyusi"
 
-#. Translators: Tooltip text for a button that toggles the search bar
-#: podcasts-gtk/resources/gtk/show_widget.ui:53
-#: podcasts-gtk/resources/gtk/window.ui:166
+#: podcasts-gtk/resources/gtk/show_widget.blp:20
+#: podcasts-gtk/resources/gtk/window.blp:149
 #, fuzzy
-#| msgctxt "shortcut window"
-#| msgid "Toggle Pause"
 msgid "Toggle Search"
 msgstr "Toʻxtatib turish"
 
-#: podcasts-gtk/resources/gtk/show_widget.ui:119
+#: podcasts-gtk/resources/gtk/show_widget.blp:76
 msgid "Episodes"
 msgstr "Epizodlar"
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:32
-#: podcasts-gtk/resources/gtk/window.ui:21
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:5
+#: podcasts-gtk/resources/gtk/window.blp:23
 msgid "Sync Preferences"
 msgstr ""
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:40
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:16
 msgid "Logout"
 msgstr ""
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:66
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:39
 msgid "Nextcloud Sync Connection"
 msgstr ""
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:67
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:40
 msgid "Current connection for play position and subscription synchronization."
 msgstr ""
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:73
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:45
 msgid "Last Sync"
 msgstr ""
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:85
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:54
 msgid "Active"
 msgstr ""
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:86
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:55
 msgid "Should data be synchronized"
 msgstr ""
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:92
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:59
 msgid "Server"
 msgstr ""
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:100
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:160
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:68
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:121
 msgid "Username"
 msgstr ""
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:109
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:78
 msgid "Sync Now"
 msgstr ""
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:122
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:89
 msgid "Nextcloud Login"
 msgstr ""
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:123
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:91
 msgid ""
 "Synchronize subscriptions and listening status with a Nextcloud server that "
 "has GPodder Sync installed."
 msgstr ""
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:128
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:96
 msgid "Login via"
 msgstr ""
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:135
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:103
 msgid "Browser"
 msgstr ""
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:141
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:168
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:108
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:127
 msgid "Password"
 msgstr ""
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:152
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:115
 msgid "Server (cloud.example.com)"
 msgstr ""
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:177
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:134
 msgid "Login"
 msgstr ""
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:187
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:145
 msgid "Login via Browser"
 msgstr ""
 
-#: podcasts-gtk/resources/gtk/sync_preferences.ui:205
+#: podcasts-gtk/resources/gtk/sync_preferences.blp:162
 #, fuzzy
-#| msgid "Loading…"
 msgid "Loading..."
 msgstr "Yuklanmoqda…"
 
-#: podcasts-gtk/resources/gtk/window.ui:6
+#: podcasts-gtk/resources/gtk/window.blp:7
 msgid "_Check for New Episodes"
 msgstr "Yangi qismlarni tekshirish"
 
-#. Translators: Show as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/resources/gtk/window.ui:12
+#: podcasts-gtk/resources/gtk/window.blp:13
 msgid "_Import Shows"
 msgstr "Koʻrsatuvlarni import qilish"
 
-#. Translators: Show as a noun, meaning Podcast-Shows.
-#: podcasts-gtk/resources/gtk/window.ui:17
+#: podcasts-gtk/resources/gtk/window.blp:18
 msgid "_Export Shows"
 msgstr "Koʻrsatuvlarni eksport qilish"
 
-#: podcasts-gtk/resources/gtk/window.ui:28
+#: podcasts-gtk/resources/gtk/window.blp:30
 msgid "_Keyboard Shortcuts"
 msgstr "Klaviatura yorliqlari"
 
-#: podcasts-gtk/resources/gtk/window.ui:32
+#: podcasts-gtk/resources/gtk/window.blp:35
 msgid "_About Podcasts"
 msgstr "Podkastlar haqida"
 
 #. Weird magic I copy-pasted that sets the Application Name in the Shell.
-#: podcasts-gtk/resources/gtk/window.ui:40
-#: podcasts-gtk/resources/gtk/window.ui:110
+#: podcasts-gtk/resources/gtk/window.blp:44
+#: podcasts-gtk/resources/gtk/window.blp:106
 #: podcasts-gtk/resources/org.gnome.Podcasts.desktop.in.in:2
 #: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:4
 #: podcasts-gtk/src/app.rs:751 podcasts-gtk/src/player_mpris.rs:50
-#: podcasts-gtk/src/widgets/aboutdialog.rs:56
+#: podcasts-gtk/src/widgets/aboutdialog.rs:57
 msgid "Podcasts"
 msgstr "Podkastlar"
 
-#: podcasts-gtk/resources/gtk/window.ui:123
+#: podcasts-gtk/resources/gtk/window.blp:117
 msgid "Add a New Feed"
 msgstr "Yangi tasma qoʻshish"
 
-#: podcasts-gtk/resources/gtk/window.ui:157
+#: podcasts-gtk/resources/gtk/window.blp:141
 msgid "Main Menu"
 msgstr "Asosiy Menyu"
 
-#. Translators: Show as a noun, meaning a Podcast-Show.
-#: podcasts-gtk/resources/gtk/window.ui:178
+#: podcasts-gtk/resources/gtk/window.blp:156
 msgid "Show"
 msgstr "Koʻrsatish"
 
@@ -772,8 +722,8 @@ msgid "The view where one can add a new podcast"
 msgstr "Yangi podkast qoʻshish mumkin boʻlgan joy"
 
 #. developer_name tag deprecated with Appstream 1.0
-#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:241
-#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:243
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:257
+#: podcasts-gtk/resources/org.gnome.Podcasts.metainfo.xml.in.in:259
 msgid "The Podcasts developers"
 msgstr "Podkastlar ishlab chiquvchilari"
 
@@ -783,13 +733,11 @@ msgstr "URL manzili vaqtinchalik xotiraga nusxalandi!"
 
 #: podcasts-gtk/src/episode_description_parser.rs:329
 #, fuzzy, rust-format
-#| msgid "Jump to {}:{}:{}"
 msgid "Jump to {hours}:{minutes}:{seconds}"
 msgstr "{}:{}:{} ga sakrash"
 
 #: podcasts-gtk/src/episode_description_parser.rs:347
 #, fuzzy, rust-format
-#| msgid "Jump to {}:{}"
 msgid "Jump to {minutes}:{seconds}"
 msgstr "{}:{} ga sakrash"
 
@@ -853,7 +801,6 @@ msgstr ""
 
 #: podcasts-gtk/src/utils.rs:497
 #, fuzzy, rust-format
-#| msgid "{} min"
 msgid "{} minute ago"
 msgid_plural "{} minutes ago"
 msgstr[0] "{} daq"
@@ -887,11 +834,11 @@ msgid_plural "{} years ago"
 msgstr[0] ""
 msgstr[1] ""
 
-#: podcasts-gtk/src/widgets/aboutdialog.rs:52
+#: podcasts-gtk/src/widgets/aboutdialog.rs:53
 msgid "Podcast Client for the GNOME Desktop."
 msgstr "GNOME ish stoli uchun podkast dasturi."
 
-#: podcasts-gtk/src/widgets/aboutdialog.rs:62
+#: podcasts-gtk/src/widgets/aboutdialog.rs:63
 msgid "translator-credits"
 msgstr "BeMeritus <bemerituss@gmail.com>"
 
@@ -907,9 +854,7 @@ msgstr "Tasmalar olinmoqda…"
 msgid "New"
 msgstr "Yangi"
 
-#. Translators: Shows as a noun, meaning Podcast-Shows.
 #: podcasts-gtk/src/widgets/content_stack.rs:84
-#: podcasts-gtk/src/widgets/shows_view.rs:127
 msgid "Shows"
 msgstr "Koʻrsatuvlar"
 
@@ -929,14 +874,6 @@ msgstr "{} daq"
 msgid "{:.2}×"
 msgstr ""
 
-#: podcasts-gtk/src/widgets/read_more_label.rs:33
-msgid "Visually expands this description"
-msgstr "Bu tavsifni vizual kengaytiradi"
-
-#: podcasts-gtk/src/widgets/read_more_label.rs:35
-msgid "Read More"
-msgstr "Batafsil"
-
 #: podcasts-gtk/src/widgets/show_menu.rs:147
 msgid "Marked all episodes as listened"
 msgstr "Barcha qismlarni tinglangan deb belgiladi"
@@ -954,16 +891,6 @@ msgstr "{} obunasini bekor qildi"
 #: podcasts-gtk/src/widgets/show_menu.rs:202
 #, rust-format
 msgid "Failed to store Unsubscribe Action for Synchronization in database. {}"
-msgstr ""
-
-#: podcasts-gtk/src/widgets/shows_view.rs:144
-#, fuzzy
-#| msgid "No results found."
-msgid "No Results Found"
-msgstr "Hech qanday natija topilmadi."
-
-#: podcasts-gtk/src/widgets/shows_view.rs:146
-msgid "Try a different search or filters"
 msgstr ""
 
 #: podcasts-gtk/src/widgets/sync_preferences.rs:126
@@ -986,7 +913,6 @@ msgstr ""
 
 #: podcasts-gtk/src/widgets/sync_preferences.rs:348
 #, fuzzy
-#| msgid "Fetching feeds…"
 msgid "Refreshing feeds..."
 msgstr "Tasmalar olinmoqda…"
 
@@ -998,6 +924,24 @@ msgstr ""
 #: podcasts-gtk/src/widgets/sync_preferences.rs:439
 msgid "Never"
 msgstr ""
+
+#, fuzzy
+#~ msgid "Add additional keyboard shortcuts."
+#~ msgstr "Klaviatura yorliqlari"
+
+#, fuzzy
+#~ msgid "Render lists in episode descriptions."
+#~ msgstr "Epizod tavsifi"
+
+#~ msgid "Visually expands this description"
+#~ msgstr "Bu tavsifni vizual kengaytiradi"
+
+#~ msgid "Read More"
+#~ msgstr "Batafsil"
+
+#, fuzzy
+#~ msgid "No Results Found"
+#~ msgstr "Hech qanday natija topilmadi."
 
 #~ msgid "Calculating episode size…"
 #~ msgstr "Epizod hajmi hisoblanmoqda…"

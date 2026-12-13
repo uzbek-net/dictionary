@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-05 05:50+0000\n"
+"POT-Creation-Date: 2026-12-13 07:43+0000\n"
 "PO-Revision-Date: 2025-10-13 18:59+0500\n"
 "Last-Translator: Baxrom Raxmatov <https://t.me/bahrom04>\n"
 "Language-Team: Uzbek\n"
@@ -2007,20 +2007,24 @@ msgid "D-Bus service to access fingerprint readers."
 msgstr "Barmoq izlarini oʻqish qurilmalariga kirish uchun D-Bus xizmati."
 
 #: database-content.py:474
+#, fuzzy
+#| msgid ""
+#| "Please only translate the main branch. The other ones are only listed for "
+#| "stats and won’t accept commits."
 msgid ""
-"Please only translate the main branch. The other ones are only listed for "
-"stats and won’t accept commits."
+"Please only translate the main branch. The other ones are only listed for stats and won’t accept commits.\n"
+"This module does not accept contributions made with Large Language Models (LLM)."
 msgstr ""
 "Iltimos, faqat asosiy filialni tarjima qiling. Qolganlari faqat statistika "
 "uchun berilgan va majburiyatlarni qabul qilmaydi."
 
-#: database-content.py:475
+#: database-content.py:476
 msgid "A simple daemon to allow session software to update UEFI firmware."
 msgstr ""
 "Seans dasturiga UEFI mikrodasturini yangilash imkonini beruvchi oddiy xizmat"
 " dasturi."
 
-#: database-content.py:476
+#: database-content.py:477
 msgid ""
 "See <a href=\"https://wiki.gnome.org/gbrainy/Localizing\">wiki</a> for "
 "recommendations when translating gbrainy."
@@ -2028,7 +2032,7 @@ msgstr ""
 "Gbrainy ni tarjima qilish boʻyicha tavsiyalar uchun <a "
 "href=\"https://wiki.gnome.org/gbrainy/Localizing\">wiki ga</a> qarang."
 
-#: database-content.py:477
+#: database-content.py:478
 msgid ""
 "glom is a user-friendly database application.<br>\n"
 "Apart from the UI messages and the documentation, there are additional example files that can be translated."
@@ -2037,7 +2041,7 @@ msgstr ""
 "xabarlari va dokumentatsiyadan tashqari, tarjima qilinishi mumkin boʻlgan "
 "qoʻshimcha misol fayllari mavjud."
 
-#: database-content.py:479
+#: database-content.py:480
 msgid ""
 "There is a limited number of supported locales. If you use an unsupported locale, the browser (at least Chromium-based) will ignore it. <b>Google Chrome/Chromium/Vivaldi support:</b>\n"
 "\n"
@@ -2069,7 +2073,7 @@ msgstr ""
 "pt_BR, pt_PT, rm, ro, ru, si, sk, sl, son, sq, sr, sv_SE, ta, te, th, tr, "
 "uk, uz, vi, xh, zh_CN, zh_TW</i>"
 
-#: database-content.py:490
+#: database-content.py:491
 msgid ""
 "Note that some strings visible in the gnome-tweaks interface are coming from"
 " the <a href=\"/module/gsettings-desktop-schemas/\">gsettings-desktop-"
@@ -2079,7 +2083,7 @@ msgstr ""
 "href=\"/module/gsettings-desktop-schemas/\">gsettings-desktop-schemas</a> "
 "modulidan keladi."
 
-#: database-content.py:491
+#: database-content.py:492
 msgid ""
 "To ease localization, gallery of GNOME Video Effects has been set up here: "
 "<a "
@@ -2090,7 +2094,7 @@ msgstr ""
 "href=\"https://wiki.gnome.org/Projects/GnomeVideoEffects/Effects\">https://wiki.gnome.org/Projects/GnomeVideoEffects/Effects</a>"
 " ."
 
-#: database-content.py:492
+#: database-content.py:493
 msgid ""
 "Useful information on localization of the Gnumeric analysis tools can be "
 "found in the <a href "
@@ -2108,7 +2112,7 @@ msgstr ""
 "Gnumeric funksiyalarini lokalizatsiya qilish boʻyicha foydali maʼlumotlarga "
 "ega."
 
-#: database-content.py:493
+#: database-content.py:494
 msgid ""
 "This a low-priority module to translate, as there are currently no user "
 "interface that show those strings."
@@ -2116,17 +2120,17 @@ msgstr ""
 "Bu tarjima qilish uchun past ustuvor modul, chunki hozirda ushbu satrlarni "
 "koʻrsatadigan foydalanuvchi interfeysi mavjud emas."
 
-#: database-content.py:494
+#: database-content.py:495
 msgid "GStreamer open-source multimedia framework core library."
 msgstr "GStreamer ochiq manbali multimedia ramkasining asosiy kutubxonasi."
 
-#: database-content.py:495
+#: database-content.py:496
 msgid ""
 "This module will be released on a regular basis and is not concerned by any "
 "string freeze limitation."
 msgstr ""
 
-#: database-content.py:496
+#: database-content.py:497
 msgid ""
 "malcontent implements support for restricting the type of content accessible"
 " to non-administrator accounts on a Linux system. To submit your "
@@ -2145,7 +2149,7 @@ msgstr ""
 "href=\"https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html\">birlashtirish"
 " soʻrovini yarating</a> ."
 
-#: database-content.py:497
+#: database-content.py:498
 msgid ""
 "Unified high-level API for communicating with mobile broadband modems. To "
 "submit your translation, <a href=\"https://gitlab.freedesktop.org/mobile-"
@@ -2157,7 +2161,7 @@ msgstr ""
 "broadband/ModemManager/merge_requests\">birlashtirish soʻrovini yarating</a>"
 " ."
 
-#: database-content.py:498
+#: database-content.py:499
 msgid ""
 "Network connection manager and user applications. To submit your "
 "translation, <a "
@@ -2169,11 +2173,11 @@ msgstr ""
 "href=\"https://gitlab.freedesktop.org/NetworkManager/NetworkManager/merge_requests\">birlashtirish"
 " soʻrovini yarating</a> ."
 
-#: database-content.py:499
+#: database-content.py:500
 msgid "PKCS#11 cryptography framework for multiple consumers."
 msgstr "Bir nechta iste'molchilar uchun PKCS#11 kriptografiya tizimi."
 
-#: database-content.py:500
+#: database-content.py:501
 msgid ""
 "System designed to make installing and updating software on your computer "
 "easier."
@@ -2181,7 +2185,7 @@ msgstr ""
 "Kompyuteringizga dasturiy ta'minotni oʻrnatish va yangilashni osonlashtirish"
 " uchun moʻljallangan tizim."
 
-#: database-content.py:501
+#: database-content.py:502
 msgid ""
 "Multimedia processing graphs. To submit your translation, <a "
 "href=\"https://gitlab.freedesktop.org/pipewire/pipewire/-/merge_requests\">create"
@@ -2191,7 +2195,7 @@ msgstr ""
 "href=\"https://gitlab.freedesktop.org/pipewire/pipewire/-/merge_requests\">birlashtirish"
 " soʻrovini yarating</a> ."
 
-#: database-content.py:502
+#: database-content.py:503
 msgid ""
 "Plymouth provides the graphical boot-splash and offline-updates status "
 "splash on most distributions."
@@ -2199,7 +2203,7 @@ msgstr ""
 "Plymouth koʻpgina distribyutorlarda grafik yuklash va oflayn yangilanish "
 "holatini taqdim etadi."
 
-#: database-content.py:503
+#: database-content.py:504
 msgid ""
 "Toolkit for defining and handling authorizations. To submit your "
 "translation, <a href=\"https://github.com/polkit-org/polkit/pulls\">create a"
@@ -2209,7 +2213,7 @@ msgstr ""
 "Tarjimangizni yuborish uchun <a href=\"https://github.com/polkit-"
 "org/polkit/pulls\">birlashtirish soʻrovini yarating</a> ."
 
-#: database-content.py:504
+#: database-content.py:505
 msgid ""
 "PulseAudio is a sound system for POSIX OSes, meaning that it is a proxy for "
 "your sound applications."
@@ -2217,7 +2221,7 @@ msgstr ""
 "PulseAudio - bu POSIX operatsion tizimlari uchun ovoz tizimi, ya'ni u "
 "sizning ovoz ilovalaringiz uchun proksi-server hisoblanadi."
 
-#: database-content.py:505
+#: database-content.py:506
 msgid ""
 "D-Bus system service that manages discovery and enrollment in realms/domains"
 " like Active Directory or IPA."
@@ -2225,19 +2229,19 @@ msgstr ""
 "Active Directory yoki IPA kabi sohalarda/domenlarda kashfiyot va roʻyxatga "
 "olishni boshqaradigan D-Bus tizimi xizmati."
 
-#: database-content.py:506
+#: database-content.py:507
 msgid "Shared MIME information specification."
 msgstr "Umumiy MIME maʼlumotlari spetsifikatsiyasi."
 
-#: database-content.py:507
+#: database-content.py:508
 msgid "System and session manager."
 msgstr "Tizim va sessiya menejeri."
 
-#: database-content.py:508
+#: database-content.py:509
 msgid "Fast and secure file transfer"
 msgstr ""
 
-#: database-content.py:509
+#: database-content.py:510
 msgid ""
 "Translations should be submitted as <a "
 "href=\"https://bugs.webkit.org/enter_bug.cgi?product=WebKit&component=WebKitGTK\">bug"
@@ -2250,7 +2254,7 @@ msgstr ""
 "qolmasligi uchun komponent sifatida &quot;WebKitGTK&quot; ni tanlashni "
 "unutmang."
 
-#: database-content.py:510
+#: database-content.py:511
 msgid ""
 "Session / policy manager implementation for PipeWire. To submit your "
 "translation, <a "
@@ -2262,11 +2266,11 @@ msgstr ""
 "href=\"https://gitlab.freedesktop.org/pipewire/wireplumber/-/merge_requests\">birlashtirish"
 " soʻrovini yarating</a> ."
 
-#: database-content.py:511
+#: database-content.py:512
 msgid "GTK implementation of xdg-desktop-portal."
 msgstr ""
 
-#: database-content.py:512
+#: database-content.py:513
 msgid ""
 "Tool to help manage “well known” user directories like the desktop folder "
 "and the music folder."
@@ -2274,165 +2278,165 @@ msgstr ""
 "Ish stoli papkasi va musiqa papkasi kabi \"malum\" foydalanuvchi "
 "kataloglarini boshqarishga yordam beradigan vosita."
 
-#: database-content.py:513
+#: database-content.py:514
 msgid "Database of keyboard configuration data."
 msgstr "Klaviatura konfiguratsiyasi ma'lumotlar bazasi."
 
-#: database-content.py:514
+#: database-content.py:515
 #, fuzzy
 #| msgid "GNOME 48 (stable)"
 msgid "GNOME 51 (stable)"
 msgstr "GNOME 48 (barqaror)"
 
-#: database-content.py:515
+#: database-content.py:516
 #, fuzzy
 #| msgid "GNOME 40 (old stable)"
 msgid "GNOME 50 (oldstable)"
 msgstr "GNOME 40 (eski barqaror)"
 
-#: database-content.py:516
+#: database-content.py:517
 #, fuzzy
 #| msgid "GNOME 47 (old stable)"
 msgid "GNOME 49 (old stable)"
 msgstr "GNOME 47 (eski barqaror)"
 
-#: database-content.py:517
+#: database-content.py:518
 #, fuzzy
 #| msgid "GNOME 47 (old stable)"
 msgid "GNOME 48 (old stable)"
 msgstr "GNOME 47 (eski barqaror)"
 
-#: database-content.py:518
+#: database-content.py:519
 msgid "GNOME 47 (old stable)"
 msgstr "GNOME 47 (eski barqaror)"
 
-#: database-content.py:519
+#: database-content.py:520
 msgid "GNOME 46 (old stable)"
 msgstr "GNOME 46 (eski barqaror)"
 
-#: database-content.py:520
+#: database-content.py:521
 msgid "GNOME 45 (old stable)"
 msgstr "GNOME 45 (eski barqaror)"
 
-#: database-content.py:521
+#: database-content.py:522
 msgid "GNOME 44 (old stable)"
 msgstr "GNOME 44 (eski barqaror)"
 
-#: database-content.py:522
+#: database-content.py:523
 msgid "Phosh"
 msgstr ""
 
-#: database-content.py:523
+#: database-content.py:524
 msgid "Obsolete GNOME Applications"
 msgstr "Eskirgan GNOME ilovalari"
 
-#: database-content.py:524
+#: database-content.py:525
 #, fuzzy
 #| msgid "GNOME Incubator"
 msgid "Incubator"
 msgstr "GNOME inkubatori"
 
-#: database-content.py:525
+#: database-content.py:526
 msgid "GNOME Infrastructure"
 msgstr "GNOME infratuzilmasi"
 
-#: database-content.py:526
+#: database-content.py:527
 msgid "GIMP and Friends"
 msgstr "GIMP va boshqalar"
 
-#: database-content.py:527
+#: database-content.py:528
 msgid "Other Apps (stable)"
 msgstr "Boshqa ilovalar (barqaror)"
 
-#: database-content.py:528
+#: database-content.py:529
 msgid "Other Apps"
 msgstr "Boshqa ilovalar"
 
-#: database-content.py:529
+#: database-content.py:530
 msgid "GNOME Circle"
 msgstr "GNOME Circle"
 
-#: database-content.py:530
+#: database-content.py:531
 msgid "Evolution and friends"
 msgstr "Evolution va boshqalar"
 
-#: database-content.py:531
+#: database-content.py:532
 msgid "freedesktop.org (non-GNOME)"
 msgstr "freedesktop.org (GNOME boʻlmagan)"
 
-#: database-content.py:532
+#: database-content.py:533
 msgid "Default"
 msgstr "Odatiy"
 
-#: database-content.py:533
+#: database-content.py:534
 msgid "Administration Tools"
 msgstr "Boshqaruv vositalari"
 
-#: database-content.py:534
+#: database-content.py:535
 msgid "Development Tools"
 msgstr "Rivojlanish vositalari"
 
-#: database-content.py:535
+#: database-content.py:536
 msgid "GNOME Developer Platform"
 msgstr "GNOME dasturchi platformasi"
 
-#: database-content.py:536
+#: database-content.py:537
 msgid "New Module Proposals"
 msgstr "Yangi modul takliflari"
 
-#: database-content.py:537
+#: database-content.py:538
 msgid "Games"
 msgstr "Oʻyinlar"
 
-#: database-content.py:538
+#: database-content.py:539
 msgid "Backends"
 msgstr "Backends"
 
-#: database-content.py:539
+#: database-content.py:540
 msgid "Core Libraries"
 msgstr "Asosiy kutubxonalar"
 
-#: database-content.py:540
+#: database-content.py:541
 msgid "Extra Libraries"
 msgstr "Qoʻshimcha kutubxonalar"
 
-#: database-content.py:541
+#: database-content.py:542
 msgid "Legacy Desktop"
 msgstr "Eski ish stoli"
 
-#: database-content.py:542
+#: database-content.py:543
 msgid "Stable Branches"
 msgstr "Barqaror filiallar"
 
-#: database-content.py:543
+#: database-content.py:544
 msgid "Development Branches"
 msgstr "Rivojlanish filiallari"
 
-#: database-content.py:544
+#: database-content.py:545
 msgid "Office Apps"
 msgstr "Ofis ilovalari"
 
-#: database-content.py:545
+#: database-content.py:546
 msgid "Accessibility"
 msgstr "Maxsus imkoniyatlar"
 
-#: database-content.py:546
+#: database-content.py:547
 msgid "Utils"
 msgstr "Utils"
 
-#: database-content.py:547
+#: database-content.py:548
 msgid "Core"
 msgstr "Yadro"
 
-#: database-content.py:548
+#: database-content.py:549
 msgid "GNOME Desktop"
 msgstr "GNOME ish stoli"
 
-#: database-content.py:549
+#: database-content.py:550
 msgid "Apps"
 msgstr "Ilovalar"
 
-#: database-content.py:550
+#: database-content.py:551
 #, fuzzy
 #| msgid "Legacy Desktop"
 msgid "Legacy"
@@ -2512,7 +2516,7 @@ msgstr "Foydalanuvchi interfeysi"
 
 #: languages/templates/languages/_includes/language_release_summary.html:14
 #: languages/templates/languages/_includes/language_release_summary.html:19
-#: languages/templates/languages/language_release_stats.html:63
+#: languages/templates/languages/language_release_stats.html:55
 #: people/templates/people/_includes/person_contribution_activity.html:37
 #: stats/templates/release_detail.html:21
 #: stats/templates/release_detail.html:30 stats/templates/stats_show.html:84
@@ -2528,7 +2532,7 @@ msgstr "Foydalanuvchi interfeysi (qizil.)"
 #: languages/templates/languages/_includes/language_release_summary.html:32
 #: languages/templates/languages/_includes/language_release_summary.html:37
 #: languages/templates/languages/language_release_stats.html:33
-#: languages/templates/languages/language_release_stats.html:123
+#: languages/templates/languages/language_release_stats.html:115
 #: vertimus/templates/vertimus/_includes/po_file_stats.html:11
 msgid "Translated/Fuzzy/Untranslated"
 msgstr "Tarjima qilingan/loyqa/tarjima qilinmagan"
@@ -2628,7 +2632,7 @@ msgstr "Tugallangan modullarni koʻrsatish"
 msgid "%(total_trans_perc)s%%"
 msgstr "%(total_trans_perc)s%%"
 
-#: languages/templates/languages/language_release_stats.html:59
+#: languages/templates/languages/language_release_stats.html:51
 #: people/admin.py:117
 #: people/templates/people/_includes/person_contribution_activity.html:35
 #: stats/models/modules.py:726
@@ -2636,55 +2640,55 @@ msgstr "%(total_trans_perc)s%%"
 msgid "Module"
 msgstr "Modul"
 
-#: languages/templates/languages/language_release_stats.html:60
+#: languages/templates/languages/language_release_stats.html:52
 #: stats/models/modules.py:1334 stats/models/statistics.py:202
 #: stats/templates/module_edit.html:60 vertimus/admin.py:34
 #: vertimus/models.py:158 vertimus/templates/vertimus/activity_summary.html:37
 msgid "Branch"
 msgstr "Filial"
 
-#: languages/templates/languages/language_release_stats.html:62
+#: languages/templates/languages/language_release_stats.html:54
 #: people/templates/people/_includes/person_contribution_activity.html:36
 msgid "Statistics"
 msgstr "Statistika"
 
-#: languages/templates/languages/language_release_stats.html:64
+#: languages/templates/languages/language_release_stats.html:56
 #: stats/models/modules.py:1268
 msgid "Status"
 msgstr "Holati"
 
-#: languages/templates/languages/language_release_stats.html:65
+#: languages/templates/languages/language_release_stats.html:57
 #: people/templates/people/_includes/person_contribution_activity.html:34
 #: vertimus/templates/vertimus/activity_summary.html:35
 msgid "Date"
 msgstr "Sana"
 
-#: languages/templates/languages/language_release_stats.html:83
+#: languages/templates/languages/language_release_stats.html:75
 #, fuzzy, python-format
 #| msgid "%(categname)s (%(percentage)s%% translated)"
 msgid "%(category_name)s (%(percentage)s%% translated)"
 msgstr "%(categname)s (%(percentage)s%% tarjima qilingan)"
 
 #. Translators: flag to indicate that the category is priority
-#: languages/templates/languages/language_release_stats.html:87
+#: languages/templates/languages/language_release_stats.html:79
 #: stats/models/modules.py:1323
 msgctxt "refers to a category"
 msgid "Priority"
 msgstr ""
 
-#: languages/templates/languages/language_release_stats.html:106
+#: languages/templates/languages/language_release_stats.html:98
 #, fuzzy
 #| msgid "Figures translation status"
 msgid "View module translation activity"
 msgstr "Raqamlar tarjimasi holati"
 
-#: languages/templates/languages/language_release_stats.html:111
+#: languages/templates/languages/language_release_stats.html:103
 #, fuzzy
 #| msgid "Change your details"
 msgid "View module details"
 msgstr "Tafsilotlaringizni oʻzgartiring"
 
-#: languages/templates/languages/language_release_stats.html:162
+#: languages/templates/languages/language_release_stats.html:154
 msgid "Error summary"
 msgstr "Xato xulosasi"
 
@@ -3813,51 +3817,51 @@ msgstr ""
 
 #. Translators: this is a property of a branch. It means the branch cannot
 #. accept translations.
-#: stats/forms.py:74 stats/models/modules.py:485
+#: stats/forms.py:75 stats/models/modules.py:485
 #: stats/templates/module_edit.html:63
 msgid "Locked"
 msgstr ""
 
-#: stats/forms.py:137
+#: stats/forms.py:138
 msgid "You have to provide a category when a version is specified."
 msgstr "Versiya koʻrsatilganda toifani koʻrsatishingiz kerak."
 
-#: stats/forms.py:151 stats/forms.py:183
+#: stats/forms.py:152 stats/forms.py:184
 msgid "This branch already has this release assigned."
 msgstr ""
 
-#: stats/forms.py:159
+#: stats/forms.py:160
 msgid "This field is required."
 msgstr ""
 
-#: stats/forms.py:171
+#: stats/forms.py:172
 #, python-format
 msgid ""
 "There is already an entry for branch %(branch)s. Edit that one if you want "
 "to remove the release link."
 msgstr ""
 
-#: stats/forms.py:259
+#: stats/forms.py:260
 #, python-format
 msgid "The new branch %s has been added"
 msgstr "Yangi filial %s qoʻshildi"
 
-#: stats/forms.py:265
+#: stats/forms.py:266
 #, python-format
 msgid "Error adding the branch '%(branch_name)s': %(error)s"
 msgstr "“%(branch_name)s” filialini qoʻshishda xatolik yuz berdi: %(error)s"
 
-#: stats/forms.py:353
+#: stats/forms.py:354
 msgid ""
 "Opening a merge or pull request is not supported for the selected forge."
 msgstr ""
 
-#: stats/forms.py:381
+#: stats/forms.py:382
 #, python-format
 msgid "Cannot clone repository for module: %s"
 msgstr ""
 
-#: stats/forms.py:397
+#: stats/forms.py:406
 msgid "Content of the DOAP file of your module."
 msgstr ""
 
@@ -4516,45 +4520,45 @@ msgstr ""
 "Andoza faylini (POT) yaratib boʻlmadi. POT yaratish jarayonining oʻzi "
 "muvaffaqiyatsiz tugadi, lekin POT fayli diskda mavjud emas."
 
-#: stats/services/refresh/service.py:54 stats/services/refresh/service.py:104
+#: stats/services/refresh/service.py:50 stats/services/refresh/service.py:100
 msgid "The refresh process has not started yet."
 msgstr ""
 
-#: stats/services/refresh/service.py:98
+#: stats/services/refresh/service.py:94
 msgid "No refresh in progress."
 msgstr ""
 
-#: stats/services/refresh/service.py:100
+#: stats/services/refresh/service.py:96
 msgid "The refresh process was aborted."
 msgstr ""
 
-#: stats/services/refresh/service.py:102
+#: stats/services/refresh/service.py:98
 msgid "The refresh process failed."
 msgstr ""
 
-#: stats/services/refresh/service.py:108
+#: stats/services/refresh/service.py:104
 #, python-format
 msgid "Processing domain “%(domain)s”: %(step)s"
 msgstr ""
 
-#: stats/services/refresh/service.py:114
+#: stats/services/refresh/service.py:110
 #, fuzzy
 #| msgid "The role of the user has been changed successfully."
 msgid "The refresh process completed successfully."
 msgstr "Foydalanuvchining roli muvaffaqiyatli oʻzgartirildi."
 
-#: stats/services/refresh/service.py:279
-#: stats/services/refresh/tests/test_service.py:302
+#: stats/services/refresh/service.py:275
+#: stats/services/refresh/tests/test_service.py:301
 msgid "The task failed without a specific error message."
 msgstr ""
 
-#: stats/services/refresh/service.py:321
+#: stats/services/refresh/service.py:314
 msgid ""
 "An error occurred while starting the refresh process. Please try again later"
 " or if the problem persists, contact the site administration."
 msgstr ""
 
-#: stats/services/refresh/service.py:331
+#: stats/services/refresh/service.py:324
 msgid ""
 "The refresh service is currently unavailable. Please try again later or if "
 "the problem persists, contact the site administration."
@@ -5433,7 +5437,7 @@ msgstr "Tarjima qilingan"
 msgid "Display document figures"
 msgstr "Hujjat raqamlarini koʻrsatish"
 
-#: stats/templatetags/stats_extras.py:204
+#: stats/templatetags/stats_extras.py:208
 msgid "Error"
 msgstr "Xatolik"
 
