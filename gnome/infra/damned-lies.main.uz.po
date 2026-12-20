@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-13 07:43+0000\n"
+"POT-Creation-Date: 2026-12-16 21:11+0000\n"
 "PO-Revision-Date: 2025-10-13 18:59+0500\n"
 "Last-Translator: Baxrom Raxmatov <https://t.me/bahrom04>\n"
 "Language-Team: Uzbek\n"
@@ -242,74 +242,74 @@ msgstr ""
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: damnedlies/settings.py:65 database-content.py:47 database-content.py:202
+#: damnedlies/settings.py:65 database-content.py:48 database-content.py:204
 msgid "Friulian"
 msgstr "Friuliyalik"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: damnedlies/settings.py:66 database-content.py:54 database-content.py:209
+#: damnedlies/settings.py:66 database-content.py:55 database-content.py:211
 msgid "Gujarati"
 msgstr "Gujarot tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: damnedlies/settings.py:67 database-content.py:79 database-content.py:237
+#: damnedlies/settings.py:67 database-content.py:80 database-content.py:239
 msgid "Kurdish"
 msgstr "Kurdcha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:1 database-content.py:150
+#: database-content.py:1 database-content.py:151
 #, fuzzy
 msgid "Abkhazian"
 msgstr "Abxaz tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:2 database-content.py:152
+#: database-content.py:2 database-content.py:153
 msgid "Afrikaans"
 msgstr "Afrikaanscha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:3 database-content.py:153
+#: database-content.py:3 database-content.py:154
 #, fuzzy
 msgid "Akan"
 msgstr "Akan tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:4 database-content.py:154
+#: database-content.py:4 database-content.py:155
 msgid "Albanian"
 msgstr "Albancha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:5 database-content.py:155
+#: database-content.py:5 database-content.py:156
 msgid "Amharic"
 msgstr "Amharacha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:6 database-content.py:156
+#: database-content.py:6 database-content.py:157
 msgid "Arabic"
 msgstr "Arabcha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:7 database-content.py:157
+#: database-content.py:7 database-content.py:158
 #, fuzzy
 msgid "Aragonese"
 msgstr "Aragon tili"
 
-#: database-content.py:8 database-content.py:158
+#: database-content.py:8 database-content.py:159
 msgid "Armenian"
 msgstr "Arman tili"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:9 database-content.py:159
+#: database-content.py:9 database-content.py:160
 #, fuzzy
 msgid "Assamese"
 msgstr "Assam tili"
@@ -317,25 +317,25 @@ msgstr "Assam tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:10 database-content.py:160
+#: database-content.py:10 database-content.py:161
 #, fuzzy
 msgid "Asturian"
 msgstr "Asturiya tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:11 database-content.py:161
+#: database-content.py:11 database-content.py:162
 msgid "Australian English"
 msgstr "Avstraliya inglizchasi"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:12 database-content.py:162
+#: database-content.py:12 database-content.py:163
 msgid "Azerbaijani"
 msgstr "Ozarbayjoncha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:13 database-content.py:163
+#: database-content.py:13 database-content.py:164
 #, fuzzy
 msgid "Balochi"
 msgstr "Baloch tili"
@@ -343,20 +343,20 @@ msgstr "Baloch tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:14 database-content.py:164
+#: database-content.py:14 database-content.py:165
 #, fuzzy
 msgid "Basque"
 msgstr "Bask tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:15 database-content.py:165
+#: database-content.py:15 database-content.py:166
 msgid "Belarusian"
 msgstr "Belaruscha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:16 database-content.py:167
+#: database-content.py:16 database-content.py:168
 #, fuzzy
 msgid "Bemba"
 msgstr "Bemba tili"
@@ -364,19 +364,19 @@ msgstr "Bemba tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:17 database-content.py:168
+#: database-content.py:17 database-content.py:169
 #, fuzzy
 msgid "Bengali"
 msgstr "Bengal tili"
 
-#: database-content.py:18 database-content.py:169
+#: database-content.py:18 database-content.py:170
 msgid "Bengali (India)"
 msgstr "Bengal tili (Hindiston)"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:19 database-content.py:170
+#: database-content.py:19 database-content.py:171
 #, fuzzy
 msgid "Bodo"
 msgstr "Bodo tili"
@@ -384,137 +384,141 @@ msgstr "Bodo tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:20 database-content.py:171
+#: database-content.py:20 database-content.py:172
 #, fuzzy
 msgid "Bosnian"
 msgstr "Bosniya tili"
 
+#: database-content.py:21 database-content.py:173
+msgid "Brahui"
+msgstr ""
+
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:21 database-content.py:172
+#: database-content.py:22 database-content.py:174
 msgid "Brazilian Portuguese"
 msgstr "Braziliya portugalchasi"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:22 database-content.py:173
+#: database-content.py:23 database-content.py:175
 #, fuzzy
 msgid "Breton"
 msgstr "Breton tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:23 database-content.py:174
+#: database-content.py:24 database-content.py:176
 msgid "British English"
 msgstr "Britaniya inglizchasi"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:24 database-content.py:175
+#: database-content.py:25 database-content.py:177
 msgid "Bulgarian"
 msgstr "Bolgarcha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:25 database-content.py:176
+#: database-content.py:26 database-content.py:178
 #, fuzzy
 msgid "Burmese"
 msgstr "Birma tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:26 database-content.py:177
+#: database-content.py:27 database-content.py:179
 msgid "Canadian English"
 msgstr "Kanada inglizchasi"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:27 database-content.py:178
+#: database-content.py:28 database-content.py:180
 msgid "Catalan"
 msgstr "Kataloncha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:28 database-content.py:180
+#: database-content.py:29 database-content.py:182
 msgid "Central Kurdish"
 msgstr "Markaziy kurdcha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:29 database-content.py:181
+#: database-content.py:30 database-content.py:183
 #, fuzzy
 msgid "Central Nahuatl"
 msgstr "Markaziy Naxuatl tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:30 database-content.py:183
+#: database-content.py:31 database-content.py:185
 msgid "Chinese (China)"
 msgstr "Xitoycha (Xitoy)"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:31
+#: database-content.py:32
 msgid "Chinese Traditional"
 msgstr "Anʼanaviy xitoycha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:32 database-content.py:186
+#: database-content.py:33 database-content.py:188
 #, fuzzy
 #| msgid "Danish"
 msgid "Cornish"
 msgstr "Dancha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:33 database-content.py:187
+#: database-content.py:34 database-content.py:189
 msgid "Crimean Tatar"
 msgstr "Qrim tatarcha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:34 database-content.py:188
+#: database-content.py:35 database-content.py:190
 msgid "Croatian"
 msgstr "Xorvatcha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:35 database-content.py:189
+#: database-content.py:36 database-content.py:191
 msgid "Czech"
 msgstr "Chexcha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:36 database-content.py:190
+#: database-content.py:37 database-content.py:192
 msgid "Danish"
 msgstr "Dancha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:37 database-content.py:191
+#: database-content.py:38 database-content.py:193
 #, fuzzy
 msgid "Divehi"
 msgstr "Divehi tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:38 database-content.py:192
+#: database-content.py:39 database-content.py:194
 msgid "Dutch"
 msgstr "Niderlandcha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:39 database-content.py:193
+#: database-content.py:40 database-content.py:195
 #, fuzzy
 msgid "Dzongkha"
 msgstr "Dzongkha tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:40 database-content.py:195
+#: database-content.py:41 database-content.py:197
 msgid "Esperanto"
 msgstr "Esperanto"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:41 database-content.py:196
+#: database-content.py:42 database-content.py:198
 msgid "Estonian"
 msgstr "Estoncha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:42 database-content.py:197
+#: database-content.py:43 database-content.py:199
 #, fuzzy
 msgid "Faroese"
 msgstr "Farer tili"
@@ -522,30 +526,30 @@ msgstr "Farer tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:43 database-content.py:198
+#: database-content.py:44 database-content.py:200
 #, fuzzy
 msgid "Filipino"
 msgstr "Filipin tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:44 database-content.py:199
+#: database-content.py:45 database-content.py:201
 msgid "Finnish"
 msgstr "Fincha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:45 database-content.py:200
+#: database-content.py:46 database-content.py:202
 msgid "French"
 msgstr "Fransuzcha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:46 database-content.py:201
+#: database-content.py:47 database-content.py:203
 msgid "Frisian"
 msgstr "Frizcha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:48 database-content.py:203
+#: database-content.py:49 database-content.py:205
 #, fuzzy
 msgid "Fula"
 msgstr "Fula tili"
@@ -553,30 +557,30 @@ msgstr "Fula tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:49 database-content.py:204
+#: database-content.py:50 database-content.py:206
 #, fuzzy
 msgid "Galician"
 msgstr "Galisiya tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:50 database-content.py:205
+#: database-content.py:51 database-content.py:207
 msgid "Georgian"
 msgstr "Gruzincha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:51 database-content.py:206
+#: database-content.py:52 database-content.py:208
 msgid "German"
 msgstr "Nemischa"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:52 database-content.py:207
+#: database-content.py:53 database-content.py:209
 msgid "Greek"
 msgstr "Yunoncha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:53 database-content.py:208
+#: database-content.py:54 database-content.py:210
 #, fuzzy
 msgid "Guarani"
 msgstr "Guarani tili"
@@ -584,7 +588,7 @@ msgstr "Guarani tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:55 database-content.py:210
+#: database-content.py:56 database-content.py:212
 #, fuzzy
 msgid "Haitian Creole"
 msgstr "Gaiti kreol tili"
@@ -592,93 +596,93 @@ msgstr "Gaiti kreol tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:56 database-content.py:211
+#: database-content.py:57 database-content.py:213
 #, fuzzy
 msgid "Hausa"
 msgstr "Hausa tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:57 database-content.py:212
+#: database-content.py:58 database-content.py:214
 msgid "Hebrew"
 msgstr "Ibraniycha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:58 database-content.py:213
+#: database-content.py:59 database-content.py:215
 msgid "Hindi"
 msgstr "Hindcha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:59 database-content.py:214
+#: database-content.py:60 database-content.py:216
 msgid "Hungarian"
 msgstr "Vengercha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:60 database-content.py:215
+#: database-content.py:61 database-content.py:217
 msgid "Icelandic"
 msgstr "Islandcha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:61 database-content.py:216
+#: database-content.py:62 database-content.py:218
 #, fuzzy
 msgid "Ido"
 msgstr "Ido tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:62 database-content.py:218
+#: database-content.py:63 database-content.py:220
 msgid "Indonesian"
 msgstr "Indonezcha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:63 database-content.py:219
+#: database-content.py:64 database-content.py:221
 msgid "Interlingua"
 msgstr "Interlingua"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:64 database-content.py:220
+#: database-content.py:65 database-content.py:222
 msgid "Interlingue"
 msgstr "Interlingue"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:65 database-content.py:221
+#: database-content.py:66 database-content.py:223
 msgid "Iranian Azerbaijani"
 msgstr "Eron ozarbayjonchasi"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:66 database-content.py:222
+#: database-content.py:67 database-content.py:224
 msgid "Irish"
 msgstr "Irlandcha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:67 database-content.py:223
+#: database-content.py:68 database-content.py:225
 msgid "Italian"
 msgstr "Italyancha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:68 database-content.py:224
+#: database-content.py:69 database-content.py:226
 msgid "Japanese"
 msgstr "Yaponcha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:69 database-content.py:225
+#: database-content.py:70 database-content.py:227
 #, fuzzy
 msgid "Kabyle"
 msgstr "Kabilye tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:70 database-content.py:226
+#: database-content.py:71 database-content.py:228
 msgid "Kannada"
 msgstr "Kannadacha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:71 database-content.py:227
+#: database-content.py:72 database-content.py:229
 #, fuzzy
 msgid "Karbi"
 msgstr "Karbi tili"
@@ -686,20 +690,20 @@ msgstr "Karbi tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:72 database-content.py:228
+#: database-content.py:73 database-content.py:230
 #, fuzzy
 msgid "Kashmiri"
 msgstr "Kashmir tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:73 database-content.py:230
+#: database-content.py:74 database-content.py:232
 msgid "Kazakh"
 msgstr "Qozoqcha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:74 database-content.py:232
+#: database-content.py:75 database-content.py:234
 #, fuzzy
 msgid "Khmer"
 msgstr "Xmer tili"
@@ -707,7 +711,7 @@ msgstr "Xmer tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:75 database-content.py:233
+#: database-content.py:76 database-content.py:235
 #, fuzzy
 msgid "Kikongo"
 msgstr "Kikongo tili"
@@ -715,40 +719,40 @@ msgstr "Kikongo tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:76 database-content.py:234
+#: database-content.py:77 database-content.py:236
 #, fuzzy
 msgid "Kinyarwanda"
 msgstr "Kinyarvanda tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:77 database-content.py:235
+#: database-content.py:78 database-content.py:237
 msgid "Kirghiz"
 msgstr "Qirgʻizcha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:78 database-content.py:236
+#: database-content.py:79 database-content.py:238
 msgid "Korean"
 msgstr "Koreyscha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:80 database-content.py:238
+#: database-content.py:81 database-content.py:240
 msgid "Lao"
 msgstr "Laoscha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:81 database-content.py:239
+#: database-content.py:82 database-content.py:241
 msgid "Latin"
 msgstr "Lotincha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:82 database-content.py:240
+#: database-content.py:83 database-content.py:242
 msgid "Latvian"
 msgstr "Latishcha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:83 database-content.py:241
+#: database-content.py:84 database-content.py:243
 #, fuzzy
 msgid "Limburgian"
 msgstr "Limburg tili"
@@ -756,38 +760,38 @@ msgstr "Limburg tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:84 database-content.py:242
+#: database-content.py:85 database-content.py:244
 #, fuzzy
 msgid "Lingala"
 msgstr "Lingala tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:85 database-content.py:243
+#: database-content.py:86 database-content.py:245
 msgid "Lithuanian"
 msgstr "Litovcha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:86 database-content.py:244
+#: database-content.py:87 database-content.py:246
 msgid "Low German"
 msgstr "Pastki nemischa"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:87 database-content.py:245
+#: database-content.py:88 database-content.py:247
 #, fuzzy
 msgid "Luganda"
 msgstr "Luganda tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:88 database-content.py:247
+#: database-content.py:89 database-content.py:249
 msgid "Macedonian"
 msgstr "Makedoncha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:89 database-content.py:248
+#: database-content.py:90 database-content.py:250
 #, fuzzy
 msgid "Maithili"
 msgstr "Maytihili tili"
@@ -795,25 +799,25 @@ msgstr "Maytihili tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:90 database-content.py:249
+#: database-content.py:91 database-content.py:251
 #, fuzzy
 msgid "Malagasy"
 msgstr "Malagasi tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:91 database-content.py:250
+#: database-content.py:92 database-content.py:252
 msgid "Malay"
 msgstr "Malaycha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:92 database-content.py:251
+#: database-content.py:93 database-content.py:253
 msgid "Malayalam"
 msgstr "Malayalamcha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:93 database-content.py:253
+#: database-content.py:94 database-content.py:255
 #, fuzzy
 msgid "Manx"
 msgstr "Manks tili"
@@ -821,7 +825,7 @@ msgstr "Manks tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:94 database-content.py:254
+#: database-content.py:95 database-content.py:256
 #, fuzzy
 msgid "Maori"
 msgstr "Maori tili"
@@ -829,38 +833,38 @@ msgstr "Maori tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:95 database-content.py:255
+#: database-content.py:96 database-content.py:257
 #, fuzzy
 msgid "Marathi"
 msgstr "Marati tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:96 database-content.py:256
+#: database-content.py:97 database-content.py:258
 msgid "Mexican Spanish"
 msgstr "Meksika ispanchasi"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:97 database-content.py:257
+#: database-content.py:98 database-content.py:259
 msgid "Mongolian"
 msgstr "Moʻgʻulcha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:98
+#: database-content.py:99
 #, fuzzy
 msgid "Neapolitan"
 msgstr "Neapol tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:99 database-content.py:258
+#: database-content.py:100 database-content.py:260
 msgid "Nepali"
 msgstr "Nepalcha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:100 database-content.py:260
+#: database-content.py:101 database-content.py:262
 #, fuzzy
 msgid "Northern Sotho"
 msgstr "Shimoliy Soto tili"
@@ -868,7 +872,7 @@ msgstr "Shimoliy Soto tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:101
+#: database-content.py:102
 #, fuzzy
 msgid "Norwegian (Bokmål and Nynorsk)"
 msgstr "Norveg tili (Bokmål va Nynorsk)"
@@ -876,20 +880,20 @@ msgstr "Norveg tili (Bokmål va Nynorsk)"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:102 database-content.py:263
+#: database-content.py:103 database-content.py:265
 #, fuzzy
 msgid "Occitan"
 msgstr "Oksitan tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:103 database-content.py:264
+#: database-content.py:104 database-content.py:266
 msgid "Old English"
 msgstr "Qadimgi inglizcha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:104 database-content.py:265
+#: database-content.py:105 database-content.py:267
 #, fuzzy
 msgid "Oriya"
 msgstr "Oriya tili"
@@ -897,7 +901,7 @@ msgstr "Oriya tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:105 database-content.py:266
+#: database-content.py:106 database-content.py:268
 #, fuzzy
 msgid "Ossetian"
 msgstr "Osetin tili"
@@ -905,55 +909,55 @@ msgstr "Osetin tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:106 database-content.py:267
+#: database-content.py:107 database-content.py:269
 #, fuzzy
 msgid "Pashto"
 msgstr "Pushtu tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:107 database-content.py:268
+#: database-content.py:108 database-content.py:270
 msgid "Persian"
 msgstr "Forscha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:108 database-content.py:269
+#: database-content.py:109 database-content.py:271
 msgid "Polish"
 msgstr "Polyakcha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:109 database-content.py:270
+#: database-content.py:110 database-content.py:272
 msgid "Portuguese"
 msgstr "Portugalcha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:110 database-content.py:271
+#: database-content.py:111 database-content.py:273
 msgid "Punjabi"
 msgstr "Panjob"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:111
+#: database-content.py:112
 #, fuzzy
 msgid "Quechua"
 msgstr "Kechua tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:112 database-content.py:273
+#: database-content.py:113 database-content.py:275
 msgid "Romanian"
 msgstr "Rumincha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:113 database-content.py:274
+#: database-content.py:114 database-content.py:276
 msgid "Russian"
 msgstr "Ruscha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:114 database-content.py:275
+#: database-content.py:115 database-content.py:277
 #, fuzzy
 msgid "Santali"
 msgstr "Santali tili"
@@ -961,20 +965,20 @@ msgstr "Santali tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:115 database-content.py:276
+#: database-content.py:116 database-content.py:278
 #, fuzzy
 msgid "Scottish Gaelic"
 msgstr "Shotland gael tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:116 database-content.py:277
+#: database-content.py:117 database-content.py:279
 msgid "Serbian"
 msgstr "Serbcha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:117 database-content.py:281
+#: database-content.py:118 database-content.py:283
 #, fuzzy
 msgid "Shavian"
 msgstr "Shavian tili"
@@ -982,7 +986,7 @@ msgstr "Shavian tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:118 database-content.py:282
+#: database-content.py:119 database-content.py:284
 #, fuzzy
 msgid "Silesian"
 msgstr "Silez tili"
@@ -990,81 +994,81 @@ msgstr "Silez tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:119 database-content.py:284
+#: database-content.py:120 database-content.py:286
 #, fuzzy
 msgid "Sinhala"
 msgstr "Sinhala tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:120 database-content.py:285
+#: database-content.py:121 database-content.py:287
 msgid "Slovak"
 msgstr "Slovakcha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:121 database-content.py:286
+#: database-content.py:122 database-content.py:288
 msgid "Slovenian"
 msgstr "Slovencha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:122 database-content.py:287
+#: database-content.py:123 database-content.py:289
 msgid "Somali"
 msgstr "Somalicha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:123 database-content.py:290
+#: database-content.py:124 database-content.py:292
 msgid "Spanish"
 msgstr "Ispancha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:124 database-content.py:291
+#: database-content.py:125 database-content.py:293
 #, fuzzy
 msgid "Swahili"
 msgstr "Svaxili tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:125 database-content.py:292
+#: database-content.py:126 database-content.py:294
 msgid "Swedish"
 msgstr "Shvedcha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:126 database-content.py:293
+#: database-content.py:127 database-content.py:295
 msgid "Swiss German"
 msgstr "Shveysariya nemischasi"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:127 database-content.py:294
+#: database-content.py:128 database-content.py:296
 #, fuzzy
 msgid "Tagalog"
 msgstr "Tagalog tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:128 database-content.py:295
+#: database-content.py:129 database-content.py:297
 msgid "Tajik"
 msgstr "Tojikcha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:129 database-content.py:296
+#: database-content.py:130 database-content.py:298
 #, fuzzy
 msgid "Tamil"
 msgstr "Tamil tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:130 database-content.py:297
+#: database-content.py:131 database-content.py:299
 msgid "Tatar"
 msgstr "Tatarcha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:131 database-content.py:298
+#: database-content.py:132 database-content.py:300
 #, fuzzy
 msgid "Telugu"
 msgstr "Telugu tili"
@@ -1072,14 +1076,14 @@ msgstr "Telugu tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:132 database-content.py:299
+#: database-content.py:133 database-content.py:301
 msgid "Thai"
 msgstr "Taycha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:133 database-content.py:300
+#: database-content.py:134 database-content.py:302
 #, fuzzy
 msgid "Tibetan"
 msgstr "Tibet tili"
@@ -1087,7 +1091,7 @@ msgstr "Tibet tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:134 database-content.py:301
+#: database-content.py:135 database-content.py:303
 #, fuzzy
 msgid "Tsonga"
 msgstr "Tsonga tili"
@@ -1095,50 +1099,50 @@ msgstr "Tsonga tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:135
+#: database-content.py:136
 #, fuzzy
 msgid "Tswana"
 msgstr "Tsvana tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:136 database-content.py:302
+#: database-content.py:137 database-content.py:304
 msgid "Turkish"
 msgstr "Turkcha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:137 database-content.py:303
+#: database-content.py:138 database-content.py:305
 msgid "Turkmen"
 msgstr "Turkmancha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:138 database-content.py:304
+#: database-content.py:139 database-content.py:306
 msgid "Uighur"
 msgstr "Uygʻurcha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:139 database-content.py:305
+#: database-content.py:140 database-content.py:307
 msgid "Ukrainian"
 msgstr "Ukraincha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:140 database-content.py:306
+#: database-content.py:141 database-content.py:308
 msgid "Urdu"
 msgstr "Urducha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:141
+#: database-content.py:142
 msgid "Uzbek"
 msgstr "Oʻzbekcha"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:142 database-content.py:309
+#: database-content.py:143 database-content.py:311
 msgid "Vietnamese"
 msgstr "Vyetnamcha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:143 database-content.py:310
+#: database-content.py:144 database-content.py:312
 #, fuzzy
 msgid "Walloon"
 msgstr "Vallon tili"
@@ -1146,7 +1150,7 @@ msgstr "Vallon tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:144 database-content.py:311
+#: database-content.py:145 database-content.py:313
 #, fuzzy
 msgid "Wayuu"
 msgstr "Vayu tili"
@@ -1154,7 +1158,7 @@ msgstr "Vayu tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:145 database-content.py:312
+#: database-content.py:146 database-content.py:314
 #, fuzzy
 msgid "Welsh"
 msgstr "Valliy tili"
@@ -1162,7 +1166,7 @@ msgstr "Valliy tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:146 database-content.py:313
+#: database-content.py:147 database-content.py:315
 #, fuzzy
 msgid "Xhosa"
 msgstr "Xosa tili"
@@ -1170,7 +1174,7 @@ msgstr "Xosa tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:147 database-content.py:314
+#: database-content.py:148 database-content.py:316
 #, fuzzy
 msgid "Yiddish"
 msgstr "Idish tili"
@@ -1178,7 +1182,7 @@ msgstr "Idish tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:148 database-content.py:315
+#: database-content.py:149 database-content.py:317
 #, fuzzy
 msgid "Yoruba"
 msgstr "Yoruba tili"
@@ -1186,7 +1190,7 @@ msgstr "Yoruba tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:149 database-content.py:316
+#: database-content.py:150 database-content.py:318
 #, fuzzy
 msgid "Zulu"
 msgstr "Zulu tili"
@@ -1194,20 +1198,20 @@ msgstr "Zulu tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:151
+#: database-content.py:152
 #, fuzzy
 msgid "Acholi"
 msgstr "Acholi tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:166
+#: database-content.py:167
 msgid "Belarusian (Latin)"
 msgstr "Belaruscha (lotincha)"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:179
+#: database-content.py:181
 #, fuzzy
 msgid "Catalan (Valencian)"
 msgstr "Katalan tili (Valensiya lahjasi)"
@@ -1215,30 +1219,30 @@ msgstr "Katalan tili (Valensiya lahjasi)"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:182
+#: database-content.py:184
 #, fuzzy
 msgid "Chechen"
 msgstr "Chechen tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:184
+#: database-content.py:186
 msgid "Chinese (Hong Kong)"
 msgstr "Xitoycha (Gonkong)"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:185
+#: database-content.py:187
 msgid "Chinese (Taiwan)"
 msgstr "Xitoycha (Tayvan)"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:194
+#: database-content.py:196
 msgid "English"
 msgstr "Inglizcha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:217
+#: database-content.py:219
 #, fuzzy
 msgid "Igbo"
 msgstr "Igbo tili"
@@ -1246,32 +1250,32 @@ msgstr "Igbo tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:229
+#: database-content.py:231
 #, fuzzy
 msgid "Kashubian"
 msgstr "Kashub tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:231
+#: database-content.py:233
 msgid "Kazakh (Latin)"
 msgstr "Qozoqcha (lotincha)"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:246
+#: database-content.py:248
 msgid "Luxembourgish"
 msgstr "Lyuksemburgcha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:252
+#: database-content.py:254
 msgid "Maltese"
 msgstr "Maltacha"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:259
+#: database-content.py:261
 #, fuzzy
 msgid "Northern Sami"
 msgstr "Shimoliy Sami tili"
@@ -1279,7 +1283,7 @@ msgstr "Shimoliy Sami tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:261
+#: database-content.py:263
 #, fuzzy
 msgid "Norwegian Bokmål"
 msgstr "Norveg tili (Bokmål)"
@@ -1287,7 +1291,7 @@ msgstr "Norveg tili (Bokmål)"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:262
+#: database-content.py:264
 #, fuzzy
 msgid "Norwegian Nynorsk"
 msgstr "Norveg tili (Nynorsk)"
@@ -1295,20 +1299,20 @@ msgstr "Norveg tili (Nynorsk)"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:272
+#: database-content.py:274
 #, fuzzy
 msgid "Quechua (Cuzco-Collao)"
 msgstr "Kechua tili (Kusko-Kollao)"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:278
+#: database-content.py:280
 msgid "Serbian (Latin)"
 msgstr "Serbcha (lotincha)"
 
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:279
+#: database-content.py:281
 #, fuzzy
 msgid "Serbian Jekavian"
 msgstr "Serb tili (Yekavskiy lahjasi)"
@@ -1316,7 +1320,7 @@ msgstr "Serb tili (Yekavskiy lahjasi)"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:280
+#: database-content.py:282
 #, fuzzy
 msgid "Shan"
 msgstr "Shan tili"
@@ -1324,7 +1328,7 @@ msgstr "Shan tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:283
+#: database-content.py:285
 #, fuzzy
 msgid "Sindhi"
 msgstr "Sindhi tili"
@@ -1332,7 +1336,7 @@ msgstr "Sindhi tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:288
+#: database-content.py:290
 #, fuzzy
 msgid "South Ndebele"
 msgstr "Janubiy Ndebele tili"
@@ -1340,607 +1344,611 @@ msgstr "Janubiy Ndebele tili"
 # Agar toʻg'ri kelsa "tili" soʻzini oʻrniga -cha qoʻshimchasini ishlatish
 # kerak.
 # Oʻzbek tili emas, oʻzbekcha
-#: database-content.py:289
+#: database-content.py:291
 #, fuzzy
 msgid "Southern Sotho"
 msgstr "Janubiy Soto tili"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:307
+#: database-content.py:309
 msgid "Uzbek (Cyrillic)"
 msgstr "Oʻzbekcha (kirillcha)"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: database-content.py:308
+#: database-content.py:310
 msgid "Uzbek (Latin)"
 msgstr "Oʻzbekcha (lotincha)"
 
-#: database-content.py:317
+#: database-content.py:319
 msgid "AppStream"
 msgstr "AppStream"
 
-#: database-content.py:318 database-content.py:334 languages/views.py:22
+#: database-content.py:320 database-content.py:336 languages/views.py:22
 msgid "UI Translations"
 msgstr "Foydalanuvchi interfeysi tarjimalari"
 
-#: database-content.py:319
+#: database-content.py:321
 msgid "Example App: Film manager"
 msgstr "Namuna ilova: Kino menejeri"
 
-#: database-content.py:320
+#: database-content.py:322
 msgid "Example App: Lesson planner"
 msgstr "Namuna ilova: Dars rejalashtiruvchi"
 
-#: database-content.py:321
+#: database-content.py:323
 msgid "Example App: Music collection"
 msgstr "Namuna ilova: Musiqa toʻplami"
 
-#: database-content.py:322
+#: database-content.py:324
 msgid "Example App: Project manager"
 msgstr "Namuna ilova: Loyihalar menejeri"
 
-#: database-content.py:323
+#: database-content.py:325
 msgid "Example App: Small business"
 msgstr "Namuna ilova: Kichik biznes"
 
-#: database-content.py:324 database-content.py:333 database-content.py:360
+#: database-content.py:326 database-content.py:335 database-content.py:362
 msgid "UI translations"
 msgstr "Foydalanuvchi interfeysi tarjimalari"
 
-#: database-content.py:325
+#: database-content.py:327
 msgid "Weather Locations"
 msgstr "Ob-havo joylari"
 
-#: database-content.py:326
+#: database-content.py:328
 msgid "Secrets server implementation"
 msgstr ""
 
-#: database-content.py:327
+#: database-content.py:329
 msgid "Bad plugins"
 msgstr "Yomon plaginlar"
 
-#: database-content.py:328
+#: database-content.py:330
 msgid "Base plugins"
 msgstr "Asosiy plaginlar"
 
-#: database-content.py:329
+#: database-content.py:331
 msgid "Good plugins"
 msgstr "Yaxshi plaginlar"
 
-#: database-content.py:330
+#: database-content.py:332
 msgid "Ugly plugins"
 msgstr "Zararli plaginlar"
 
-#: database-content.py:331
+#: database-content.py:333
 msgid "Layout Descriptions"
 msgstr "Tuzilma tavsiflari"
 
-#: database-content.py:332
+#: database-content.py:334
 msgid "Main library translations"
 msgstr "Asosiy kutubxona tarjimalari"
 
-#: database-content.py:335
+#: database-content.py:337
 msgid "User Directories"
 msgstr "Foydalanuvchi kataloglari"
 
-#: database-content.py:336
+#: database-content.py:338
 msgid "Engine"
 msgstr "Dvigatel"
 
-#: database-content.py:337
+#: database-content.py:339
 msgid "Engine-Campfire"
 msgstr "Dvigatel - Campfire"
 
-#: database-content.py:338
+#: database-content.py:340
 msgid "Engine-IRC"
 msgstr "Dvigatel - IRC"
 
-#: database-content.py:339
+#: database-content.py:341
 msgid "Engine-JabbR"
 msgstr "Dvigatel - JabbR"
 
-#: database-content.py:340
+#: database-content.py:342
 msgid "Engine-MessageBuffer"
 msgstr "Dvigatel - Xabar buferi"
 
-#: database-content.py:341
+#: database-content.py:343
 msgid "Engine-Twitter"
 msgstr "Dvigatel - Twitter"
 
-#: database-content.py:342
+#: database-content.py:344
 msgid "Engine-XMPP"
 msgstr "Dvigatel - XMPP"
 
-#: database-content.py:343
+#: database-content.py:345
 msgid "Frontend"
 msgstr "Old qism (Frontend)"
 
-#: database-content.py:344
+#: database-content.py:346
 msgid "Frontend-GNOME"
 msgstr "Old qism - GNOME"
 
-#: database-content.py:345
+#: database-content.py:347
 msgid "Frontend-GNOME-IRC"
 msgstr "Old qism - GNOME IRC"
 
-#: database-content.py:346
+#: database-content.py:348
 msgid "Frontend-GNOME-Twitter"
 msgstr "Old qism - GNOME Twitter"
 
-#: database-content.py:347
+#: database-content.py:349
 msgid "Frontend-GNOME-XMPP"
 msgstr "Old qism - GNOME XMPP"
 
-#: database-content.py:348
+#: database-content.py:350
 msgid "Server"
 msgstr "Server"
 
-#: database-content.py:349
+#: database-content.py:351
 msgid "Recipes translations"
 msgstr "Retseptlar tarjimasi"
 
-#: database-content.py:350
+#: database-content.py:352
 msgid "Functions"
 msgstr "Funksiyalar"
 
-#: database-content.py:351
+#: database-content.py:353
 msgid "libgimp"
 msgstr "libgimp"
 
-#: database-content.py:352
+#: database-content.py:354
 msgid "plug-ins"
 msgstr "plaginlar"
 
-#: database-content.py:353
+#: database-content.py:355
 msgid "Property Nicks"
 msgstr "Xususiyat nomlari"
 
-#: database-content.py:354
+#: database-content.py:356
 msgid "python"
 msgstr "python"
 
-#: database-content.py:355
+#: database-content.py:357
 msgid "script-fu"
 msgstr "script-fu"
 
-#: database-content.py:356
+#: database-content.py:358
 msgid "tags"
 msgstr "teglar"
 
-#: database-content.py:357
+#: database-content.py:359
 msgid "tips"
 msgstr "maslahatlar"
 
-#: database-content.py:358
+#: database-content.py:360
 msgid "Windows installer"
 msgstr "Windows oʻrnatish dasturi"
 
-#: database-content.py:359
+#: database-content.py:361
 msgid "Website content"
 msgstr "Veb-sayt tarkibi"
 
-#: database-content.py:361
+#: database-content.py:363
 msgid "Keyboard Accessibility Monitor Manual"
 msgstr "Klaviatura maxsus imkoniyatlar monitori qoʻllanmasi"
 
-#: database-content.py:362
+#: database-content.py:364
 msgid "appendix"
 msgstr "ilova"
 
-#: database-content.py:363
+#: database-content.py:365
 msgid "Battery Charge Monitor Manual"
 msgstr "Batareya quvvati monitori qoʻllanmasi"
 
-#: database-content.py:364
+#: database-content.py:366
 msgid "Browser Help"
 msgstr "Brauzer yordam"
 
-#: database-content.py:365
+#: database-content.py:367
 msgid "Build Tutorial"
 msgstr "Yaratish qoʻllanmasi"
 
-#: database-content.py:366
+#: database-content.py:368
 msgid "Character Palette Manual"
 msgstr "Belgilar palitrasi qoʻllanmasi"
 
-#: database-content.py:367
+#: database-content.py:369
 msgid "Clock Applet Manual"
 msgstr "Soat appleti qoʻllanmasi"
 
-#: database-content.py:368
+#: database-content.py:370
 msgid "concepts"
 msgstr "tushunchalar"
 
-#: database-content.py:369
+#: database-content.py:371
 msgid "CPU Frequency Scaling Monitor Manual"
 msgstr "CPU chastotasini boshqarish monitori qoʻllanmasi"
 
-#: database-content.py:370
+#: database-content.py:372
 msgid "FDL License"
 msgstr "FDL Litsenziyasi"
 
-#: database-content.py:371
+#: database-content.py:373
 msgid "GPL License"
 msgstr "GPL Litsenziyasi"
 
-#: database-content.py:372
+#: database-content.py:374
 msgid "LGPL License"
 msgstr "LGPL Litsenziyasi"
 
-#: database-content.py:373
+#: database-content.py:375
 msgid "dialogs"
 msgstr "muloqot oynalari"
 
-#: database-content.py:374 database-content.py:397 database-content.py:399
-#: database-content.py:433
+#: database-content.py:376 database-content.py:399 database-content.py:401
+#: database-content.py:435
 #: languages/templates/languages/language_release.html:20
 #: languages/views.py:24 vertimus/templates/vertimus/vertimus_detail.html:62
 msgid "User Guide"
 msgstr "Foydalanuvchi qoʻllanmasi"
 
-#: database-content.py:375
+#: database-content.py:377
 msgid "Disk Mounter Manual"
 msgstr "Disk ulash moslamasi qoʻllanmasi"
 
-#: database-content.py:376
+#: database-content.py:378
 msgid "FAQ"
 msgstr "Tez-tez soʻraladigan savollar"
 
-#: database-content.py:377
+#: database-content.py:379
 msgid "filters"
 msgstr "filtrlar"
 
-#: database-content.py:378
+#: database-content.py:380
 msgid "animation filter"
 msgstr "animatsiya filtri"
 
-#: database-content.py:379
+#: database-content.py:381
 msgid "artistic filter"
 msgstr "badiiy filtr"
 
-#: database-content.py:380
+#: database-content.py:382
 msgid "blur filter"
 msgstr "xiralik filtri"
 
-#: database-content.py:381
+#: database-content.py:383
 msgid "combine filter"
 msgstr "filtrni birlashtiring"
 
-#: database-content.py:382
+#: database-content.py:384
 msgid "decor filter"
 msgstr "bezak filtri"
 
-#: database-content.py:383
+#: database-content.py:385
 msgid "distort filter"
 msgstr "buzish filtri"
 
-#: database-content.py:384
+#: database-content.py:386
 msgid "edge-detect filter"
 msgstr "chekka aniqlash filtri"
 
-#: database-content.py:385
+#: database-content.py:387
 msgid "enhance filter"
 msgstr "yaxshilash filtri"
 
-#: database-content.py:386
+#: database-content.py:388
 msgid "generic filter"
 msgstr "umumiy filtr"
 
-#: database-content.py:387
+#: database-content.py:389
 msgid "light-and-shadow filter"
 msgstr "yorugʻlik va soya filtri"
 
-#: database-content.py:388
+#: database-content.py:390
 msgid "map filter"
 msgstr "xarita filtri"
 
-#: database-content.py:389
+#: database-content.py:391
 msgid "noise filter"
 msgstr "shovqin filtri"
 
-#: database-content.py:390
+#: database-content.py:392
 msgid "render filter"
 msgstr "rasm yaratish filtri"
 
-#: database-content.py:391
+#: database-content.py:393
 msgid "web filter"
 msgstr "veb filtri"
 
-#: database-content.py:392
+#: database-content.py:394
 msgid "Fish Applet Manual"
 msgstr "Baliq applet uchun qoʻllanma"
 
-#: database-content.py:393
+#: database-content.py:395
 msgid "Geyes Manual"
 msgstr "Geyes qoʻllanma"
 
-#: database-content.py:394
+#: database-content.py:396
 msgid "gimp"
 msgstr "gimp"
 
-#: database-content.py:395
+#: database-content.py:397
 msgid "quick reference"
 msgstr "tezkor ma'lumotnoma"
 
-#: database-content.py:396
+#: database-content.py:398
 msgid "glossary"
 msgstr "lugʻat"
 
-#: database-content.py:398
+#: database-content.py:400
 msgid "Weather Report Manual"
 msgstr "Ob-havo hisoboti qoʻllanma"
 
-#: database-content.py:400
+#: database-content.py:402
 msgid "GNOME Library help"
 msgstr "GNOME kutubxonasi yordami"
 
-#: database-content.py:401
+#: database-content.py:403
 #: languages/templates/languages/_includes/language_release_summary.html:18
 #: stats/models/modules.py:53 stats/templates/branch_detail.html:17
 #: stats/templates/release_detail.html:29 templates/_includes/footer.html:44
 msgid "Documentation"
 msgstr "Dokumentatsiya"
 
-#: database-content.py:402
+#: database-content.py:404
 msgid "introduction"
 msgstr "kirish"
 
-#: database-content.py:403
+#: database-content.py:405
 msgid "menus"
 msgstr "menyular"
 
-#: database-content.py:404
+#: database-content.py:406
 msgid "colors menus"
 msgstr "ranglar menyusi"
 
-#: database-content.py:405
+#: database-content.py:407
 msgid "colors auto menu"
 msgstr "ranglar avtomatik menyusi"
 
-#: database-content.py:406
+#: database-content.py:408
 msgid "colors component menu"
 msgstr "ranglar komponentlari menyusi"
 
-#: database-content.py:407
+#: database-content.py:409
 msgid "colors desaturate menu"
 msgstr "ranglar menyusi toʻyinmagan"
 
-#: database-content.py:408
+#: database-content.py:410
 msgid "colors info menu"
 msgstr "ranglar haqida ma'lumot menyusi"
 
-#: database-content.py:409
+#: database-content.py:411
 msgid "colors map menu"
 msgstr "ranglar xaritasi menyusi"
 
-#: database-content.py:410
+#: database-content.py:412
 msgid "colors tone-mapping menu"
 msgstr "ranglar ohangini xaritalash menyusi"
 
-#: database-content.py:411
+#: database-content.py:413
 msgid "edit menu"
 msgstr "tahrirlash menyusi"
 
-#: database-content.py:412
+#: database-content.py:414
 msgid "file menu"
 msgstr "fayl menyusi"
 
-#: database-content.py:413
+#: database-content.py:415
 msgid "filters menu"
 msgstr "filtrlar menyusi"
 
-#: database-content.py:414
+#: database-content.py:416
 msgid "help menu"
 msgstr "yordam menyusi"
 
-#: database-content.py:415
+#: database-content.py:417
 msgid "image menu"
 msgstr "tasvir menyusi"
 
-#: database-content.py:416
+#: database-content.py:418
 msgid "layer menu"
 msgstr "qatlam menyusi"
 
-#: database-content.py:417
+#: database-content.py:419
 msgid "select menu"
 msgstr "menyuni tanlang"
 
-#: database-content.py:418
+#: database-content.py:420
 msgid "view menu"
 msgstr "koʻrish menyusi"
 
-#: database-content.py:419
+#: database-content.py:421
 msgid "Command Line Manual"
 msgstr "Buyruqlar qatori qoʻllanma"
 
-#: database-content.py:420
+#: database-content.py:422
 msgid "System Monitor Manual"
 msgstr "Tizim monitor qoʻllanma"
 
-#: database-content.py:421
+#: database-content.py:423
 msgid "Netspeed Applet Manual"
 msgstr "Netspeed applet qoʻllanma"
 
-#: database-content.py:422
+#: database-content.py:424
 msgid "preface"
 msgstr "soʻzboshi"
 
-#: database-content.py:423
+#: database-content.py:425
 msgid "Website"
 msgstr "Websayt"
 
-#: database-content.py:424
+#: database-content.py:426
 msgid "Sticky Notes Manual"
 msgstr "Yopishqoq eslatmalar qoʻllanma"
 
-#: database-content.py:425
+#: database-content.py:427
 msgid "System Administration Guide"
 msgstr "Tizim boshqaruvi boʻyicha qoʻllanma"
 
-#: database-content.py:426
+#: database-content.py:428
 msgid "toolbox"
 msgstr "asboblar qutisi"
 
-#: database-content.py:427
+#: database-content.py:429
 msgid "toolbox (paint)"
 msgstr "asboblar qutisi (boʻyoq)"
 
-#: database-content.py:428
+#: database-content.py:430
 msgid "toolbox (selection)"
 msgstr "asboblar qutisi (tanlov)"
 
-#: database-content.py:429
+#: database-content.py:431
 msgid "toolbox (transform)"
 msgstr "asboblar qutisi (transformatsiya)"
 
-#: database-content.py:430
+#: database-content.py:432
 msgid "Panel Trash Manual"
 msgstr "Panel axlat uchun qoʻllanma"
 
-#: database-content.py:431
+#: database-content.py:433
 msgid "tutorial"
 msgstr "darslik"
 
-#: database-content.py:432
+#: database-content.py:434
 msgid "Tutorial"
 msgstr "Oʻquv qoʻllanma"
 
-#: database-content.py:434
+#: database-content.py:436
 msgid "using gimp"
 msgstr "gimp yordamida"
 
-#: database-content.py:435
+#: database-content.py:437
 msgid "AccountsService"
 msgstr "Hisoblar xizmati"
 
-#: database-content.py:436 templates/_includes/footer.html:52
+#: database-content.py:438 templates/_includes/footer.html:52
 msgid "Apps for GNOME"
 msgstr "GNOME uchun ilovalar"
 
-#: database-content.py:437
+#: database-content.py:439
 msgid "Local network service discovery via mDNS/DNS-SD"
 msgstr "mDNS/DNS-SD orqali mahalliy tarmoq xizmatini topish"
 
-#: database-content.py:438
+#: database-content.py:440
 msgid "Compress videos to target sizes"
 msgstr ""
 
-#: database-content.py:439 templates/admin/base_site.html:6
+#: database-content.py:441 templates/admin/base_site.html:6
 msgid "Damned Lies"
 msgstr "Damned Lies"
 
-#: database-content.py:440
+#: database-content.py:442
 msgid "Play audio files"
 msgstr "Audio fayllarni oʻynatish"
 
-#: database-content.py:441
+#: database-content.py:443
 msgid "Eye of GNOME"
 msgstr "GNOME ning koʻzi"
 
-#: database-content.py:442
+#: database-content.py:444
 msgid "GNOME Shell Extensions Repository"
 msgstr "GNOME Shell kengaytmalari ombori"
 
-#: database-content.py:443
+#: database-content.py:445
 #, fuzzy
 #| msgid "Development Tools"
 msgid "Developer tools"
 msgstr "Rivojlanish vositalari"
 
-#: database-content.py:444
+#: database-content.py:446
 msgid "Look up guitar chords"
 msgstr ""
 
-#: database-content.py:445
+#: database-content.py:447
 msgid "Collection of plugins for the gedit text editor"
 msgstr "gedit matn muharriri uchun plaginlar toʻplami"
 
-#: database-content.py:446
+#: database-content.py:448
 msgid "GIMP User Manual"
 msgstr "GIMP foydalanuvchi uchun qoʻllanma"
 
-#: database-content.py:447
+#: database-content.py:449
 msgid "GNOME User Documentation"
 msgstr "GNOME foydalanuvchi dokumentatsiyasi"
 
-#: database-content.py:448
+#: database-content.py:450
 #, fuzzy
 #| msgid "GNOME Desktop"
 msgid "GNOME Help"
 msgstr "GNOME ish stoli"
 
-#: database-content.py:449
+#: database-content.py:451
 msgid "Find LaTeX symbols"
 msgstr "LaTeX belgilarini toping"
 
-#: database-content.py:450
+#: database-content.py:452
 msgid "Practice your typing skills"
 msgstr ""
 
-#: database-content.py:451
+#: database-content.py:453
 msgid "Gedit Technology - Actions, Menus and Toolbars Kit"
 msgstr ""
 "Gedit texnologiyasi - harakatlar, menyular va asboblar paneli toʻplami"
 
-#: database-content.py:452
+#: database-content.py:454
 msgid "Gedit Technology - File loading and saving"
 msgstr "Gedit texnologiyasi - faylni yuklash va saqlash"
 
-#: database-content.py:453
+#: database-content.py:455
 msgid "Gedit Technology - Source code editing widget"
 msgstr "Gedit Technology - Manba kodini tahrirlash vidjeti"
 
-#: database-content.py:454
+#: database-content.py:456
 msgid "Gedit Technology - Text editor product line"
 msgstr "Gedit Technology - Matn muharriri mahsulot qatori"
 
-#: database-content.py:455
+#: database-content.py:457
 msgid "GNOME Library Web site"
 msgstr "GNOME kutubxonasi veb-sayti"
 
-#: database-content.py:456
+#: database-content.py:458
+msgid "Custom launcher for Minecraft"
+msgstr ""
+
+#: database-content.py:459
 msgid "Set historic GNOME wallpapers"
 msgstr ""
 
-#: database-content.py:457
+#: database-content.py:460
 msgid "PackageKit"
 msgstr "PackageKit"
 
-#: database-content.py:458
+#: database-content.py:461
 msgid "Python GTK 3 Tutorial"
 msgstr "Python GTK 3 boʻyicha qoʻllanma"
 
-#: database-content.py:459
+#: database-content.py:462
 msgid "Tweak various aspects of GNOME"
 msgstr ""
 
-#: database-content.py:460
+#: database-content.py:463
 msgid "Shared MIME Info"
 msgstr "Umumiy MIME maʼlumotlari"
 
-#: database-content.py:461
+#: database-content.py:464
 msgid "Upscale and enhance images"
 msgstr ""
 
-#: database-content.py:462
+#: database-content.py:465
 msgid "WebKitGTK"
 msgstr "WebKitGTK"
 
-#: database-content.py:463 templates/_includes/footer.html:23
+#: database-content.py:466 templates/_includes/footer.html:23
 msgid "Welcome to GNOME"
 msgstr "GNOME ga xush kelibsiz"
 
-#: database-content.py:464
+#: database-content.py:467
 #, fuzzy
 #| msgid "GNOME Library Web site"
 msgid "GNOME Website"
 msgstr "GNOME kutubxonasi veb-sayti"
 
-#: database-content.py:465
+#: database-content.py:468
 msgid "XKeyboard-Config"
 msgstr "XKeyboard-Config"
 
-#: database-content.py:466
+#: database-content.py:469
 msgid ""
 "D-Bus interface for user account query and manipulation. To submit your "
 "translation, <a "
@@ -1952,7 +1960,7 @@ msgstr ""
 "href=\"https://gitlab.freedesktop.org/accountsservice/accountsservice/merge_requests\">birlashtirish"
 " soʻrovini yarating</a> ."
 
-#: database-content.py:467
+#: database-content.py:470
 msgid ""
 "Apps for GNOME is the web application you can find at <a "
 "href=\"https://apps.gnome.org/\">https://apps.gnome.org/</a>."
@@ -1961,7 +1969,7 @@ msgstr ""
 "href=\"https://apps.gnome.org/\">https://apps.gnome.org/</a> saytida "
 "topishingiz mumkin boʻlgan veb-ilova."
 
-#: database-content.py:468
+#: database-content.py:471
 msgid ""
 "Utilities to generate, maintain and access the AppStream Xapian database and"
 " work with AppStream metadata."
@@ -1969,7 +1977,7 @@ msgstr ""
 "AppStream Xapian ma'lumotlar bazasini yaratish, saqlash va unga kirish va "
 "AppStream metama'lumotlari bilan ishlash uchun yordamchi dasturlar."
 
-#: database-content.py:469
+#: database-content.py:472
 msgid ""
 "There is a glossary that will help translators in Chronojump localization: "
 "<a "
@@ -1980,7 +1988,7 @@ msgstr ""
 "href=\"https://gitlab.gnome.org/GNOME/chronojump/-/blob/master/glossary/chronojump_glossary_for_translators.md\">https://gitlab.gnome.org/GNOME/chronojump/-/blob/master/glossary/chronojump_glossary_for_translators.md</a>"
 " ."
 
-#: database-content.py:470
+#: database-content.py:473
 msgid ""
 "colord is a system service that makes it easy to manage, install and "
 "generate color profiles to accurately color manage input and output devices."
@@ -1989,11 +1997,11 @@ msgstr ""
 "rang profillarini boshqarish, oʻrnatish va yaratishni osonlashtiradigan "
 "tizim xizmati."
 
-#: database-content.py:471
+#: database-content.py:474
 msgid "PolicyKit helper to configure CUPS with fine-grained privileges."
 msgstr "PolicyKit yordamchisi CUPSni nozik imtiyozlar bilan sozlash uchun."
 
-#: database-content.py:472
+#: database-content.py:475
 msgid ""
 "Translators: Please keep the “SPDX-License-Identifier:” line in the header "
 "of your .po files. Build will break if it’s missing."
@@ -2002,11 +2010,11 @@ msgstr ""
 "Identifier:” qatorini saqlang. Agar u etishmayotgan boʻlsa, qurilish "
 "buziladi."
 
-#: database-content.py:473
+#: database-content.py:476
 msgid "D-Bus service to access fingerprint readers."
 msgstr "Barmoq izlarini oʻqish qurilmalariga kirish uchun D-Bus xizmati."
 
-#: database-content.py:474
+#: database-content.py:477
 #, fuzzy
 #| msgid ""
 #| "Please only translate the main branch. The other ones are only listed for "
@@ -2018,13 +2026,13 @@ msgstr ""
 "Iltimos, faqat asosiy filialni tarjima qiling. Qolganlari faqat statistika "
 "uchun berilgan va majburiyatlarni qabul qilmaydi."
 
-#: database-content.py:476
+#: database-content.py:479
 msgid "A simple daemon to allow session software to update UEFI firmware."
 msgstr ""
 "Seans dasturiga UEFI mikrodasturini yangilash imkonini beruvchi oddiy xizmat"
 " dasturi."
 
-#: database-content.py:477
+#: database-content.py:480
 msgid ""
 "See <a href=\"https://wiki.gnome.org/gbrainy/Localizing\">wiki</a> for "
 "recommendations when translating gbrainy."
@@ -2032,7 +2040,7 @@ msgstr ""
 "Gbrainy ni tarjima qilish boʻyicha tavsiyalar uchun <a "
 "href=\"https://wiki.gnome.org/gbrainy/Localizing\">wiki ga</a> qarang."
 
-#: database-content.py:478
+#: database-content.py:481
 msgid ""
 "glom is a user-friendly database application.<br>\n"
 "Apart from the UI messages and the documentation, there are additional example files that can be translated."
@@ -2041,7 +2049,7 @@ msgstr ""
 "xabarlari va dokumentatsiyadan tashqari, tarjima qilinishi mumkin boʻlgan "
 "qoʻshimcha misol fayllari mavjud."
 
-#: database-content.py:480
+#: database-content.py:483
 msgid ""
 "There is a limited number of supported locales. If you use an unsupported locale, the browser (at least Chromium-based) will ignore it. <b>Google Chrome/Chromium/Vivaldi support:</b>\n"
 "\n"
@@ -2073,7 +2081,7 @@ msgstr ""
 "pt_BR, pt_PT, rm, ro, ru, si, sk, sl, son, sq, sr, sv_SE, ta, te, th, tr, "
 "uk, uz, vi, xh, zh_CN, zh_TW</i>"
 
-#: database-content.py:491
+#: database-content.py:494
 msgid ""
 "Note that some strings visible in the gnome-tweaks interface are coming from"
 " the <a href=\"/module/gsettings-desktop-schemas/\">gsettings-desktop-"
@@ -2083,7 +2091,7 @@ msgstr ""
 "href=\"/module/gsettings-desktop-schemas/\">gsettings-desktop-schemas</a> "
 "modulidan keladi."
 
-#: database-content.py:492
+#: database-content.py:495
 msgid ""
 "To ease localization, gallery of GNOME Video Effects has been set up here: "
 "<a "
@@ -2094,7 +2102,7 @@ msgstr ""
 "href=\"https://wiki.gnome.org/Projects/GnomeVideoEffects/Effects\">https://wiki.gnome.org/Projects/GnomeVideoEffects/Effects</a>"
 " ."
 
-#: database-content.py:493
+#: database-content.py:496
 msgid ""
 "Useful information on localization of the Gnumeric analysis tools can be "
 "found in the <a href "
@@ -2112,7 +2120,7 @@ msgstr ""
 "Gnumeric funksiyalarini lokalizatsiya qilish boʻyicha foydali maʼlumotlarga "
 "ega."
 
-#: database-content.py:494
+#: database-content.py:497
 msgid ""
 "This a low-priority module to translate, as there are currently no user "
 "interface that show those strings."
@@ -2120,17 +2128,17 @@ msgstr ""
 "Bu tarjima qilish uchun past ustuvor modul, chunki hozirda ushbu satrlarni "
 "koʻrsatadigan foydalanuvchi interfeysi mavjud emas."
 
-#: database-content.py:495
+#: database-content.py:498
 msgid "GStreamer open-source multimedia framework core library."
 msgstr "GStreamer ochiq manbali multimedia ramkasining asosiy kutubxonasi."
 
-#: database-content.py:496
+#: database-content.py:499
 msgid ""
 "This module will be released on a regular basis and is not concerned by any "
 "string freeze limitation."
 msgstr ""
 
-#: database-content.py:497
+#: database-content.py:500
 msgid ""
 "malcontent implements support for restricting the type of content accessible"
 " to non-administrator accounts on a Linux system. To submit your "
@@ -2149,7 +2157,7 @@ msgstr ""
 "href=\"https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html\">birlashtirish"
 " soʻrovini yarating</a> ."
 
-#: database-content.py:498
+#: database-content.py:501
 msgid ""
 "Unified high-level API for communicating with mobile broadband modems. To "
 "submit your translation, <a href=\"https://gitlab.freedesktop.org/mobile-"
@@ -2161,7 +2169,7 @@ msgstr ""
 "broadband/ModemManager/merge_requests\">birlashtirish soʻrovini yarating</a>"
 " ."
 
-#: database-content.py:499
+#: database-content.py:502
 msgid ""
 "Network connection manager and user applications. To submit your "
 "translation, <a "
@@ -2173,11 +2181,11 @@ msgstr ""
 "href=\"https://gitlab.freedesktop.org/NetworkManager/NetworkManager/merge_requests\">birlashtirish"
 " soʻrovini yarating</a> ."
 
-#: database-content.py:500
+#: database-content.py:503
 msgid "PKCS#11 cryptography framework for multiple consumers."
 msgstr "Bir nechta iste'molchilar uchun PKCS#11 kriptografiya tizimi."
 
-#: database-content.py:501
+#: database-content.py:504
 msgid ""
 "System designed to make installing and updating software on your computer "
 "easier."
@@ -2185,7 +2193,7 @@ msgstr ""
 "Kompyuteringizga dasturiy ta'minotni oʻrnatish va yangilashni osonlashtirish"
 " uchun moʻljallangan tizim."
 
-#: database-content.py:502
+#: database-content.py:505
 msgid ""
 "Multimedia processing graphs. To submit your translation, <a "
 "href=\"https://gitlab.freedesktop.org/pipewire/pipewire/-/merge_requests\">create"
@@ -2195,7 +2203,7 @@ msgstr ""
 "href=\"https://gitlab.freedesktop.org/pipewire/pipewire/-/merge_requests\">birlashtirish"
 " soʻrovini yarating</a> ."
 
-#: database-content.py:503
+#: database-content.py:506
 msgid ""
 "Plymouth provides the graphical boot-splash and offline-updates status "
 "splash on most distributions."
@@ -2203,7 +2211,7 @@ msgstr ""
 "Plymouth koʻpgina distribyutorlarda grafik yuklash va oflayn yangilanish "
 "holatini taqdim etadi."
 
-#: database-content.py:504
+#: database-content.py:507
 msgid ""
 "Toolkit for defining and handling authorizations. To submit your "
 "translation, <a href=\"https://github.com/polkit-org/polkit/pulls\">create a"
@@ -2213,7 +2221,7 @@ msgstr ""
 "Tarjimangizni yuborish uchun <a href=\"https://github.com/polkit-"
 "org/polkit/pulls\">birlashtirish soʻrovini yarating</a> ."
 
-#: database-content.py:505
+#: database-content.py:508
 msgid ""
 "PulseAudio is a sound system for POSIX OSes, meaning that it is a proxy for "
 "your sound applications."
@@ -2221,7 +2229,7 @@ msgstr ""
 "PulseAudio - bu POSIX operatsion tizimlari uchun ovoz tizimi, ya'ni u "
 "sizning ovoz ilovalaringiz uchun proksi-server hisoblanadi."
 
-#: database-content.py:506
+#: database-content.py:509
 msgid ""
 "D-Bus system service that manages discovery and enrollment in realms/domains"
 " like Active Directory or IPA."
@@ -2229,19 +2237,19 @@ msgstr ""
 "Active Directory yoki IPA kabi sohalarda/domenlarda kashfiyot va roʻyxatga "
 "olishni boshqaradigan D-Bus tizimi xizmati."
 
-#: database-content.py:507
+#: database-content.py:510
 msgid "Shared MIME information specification."
 msgstr "Umumiy MIME maʼlumotlari spetsifikatsiyasi."
 
-#: database-content.py:508
+#: database-content.py:511
 msgid "System and session manager."
 msgstr "Tizim va sessiya menejeri."
 
-#: database-content.py:509
+#: database-content.py:512
 msgid "Fast and secure file transfer"
 msgstr ""
 
-#: database-content.py:510
+#: database-content.py:513
 msgid ""
 "Translations should be submitted as <a "
 "href=\"https://bugs.webkit.org/enter_bug.cgi?product=WebKit&component=WebKitGTK\">bug"
@@ -2254,7 +2262,7 @@ msgstr ""
 "qolmasligi uchun komponent sifatida &quot;WebKitGTK&quot; ni tanlashni "
 "unutmang."
 
-#: database-content.py:511
+#: database-content.py:514
 msgid ""
 "Session / policy manager implementation for PipeWire. To submit your "
 "translation, <a "
@@ -2266,11 +2274,11 @@ msgstr ""
 "href=\"https://gitlab.freedesktop.org/pipewire/wireplumber/-/merge_requests\">birlashtirish"
 " soʻrovini yarating</a> ."
 
-#: database-content.py:512
+#: database-content.py:515
 msgid "GTK implementation of xdg-desktop-portal."
 msgstr ""
 
-#: database-content.py:513
+#: database-content.py:516
 msgid ""
 "Tool to help manage “well known” user directories like the desktop folder "
 "and the music folder."
@@ -2278,165 +2286,165 @@ msgstr ""
 "Ish stoli papkasi va musiqa papkasi kabi \"malum\" foydalanuvchi "
 "kataloglarini boshqarishga yordam beradigan vosita."
 
-#: database-content.py:514
+#: database-content.py:517
 msgid "Database of keyboard configuration data."
 msgstr "Klaviatura konfiguratsiyasi ma'lumotlar bazasi."
 
-#: database-content.py:515
+#: database-content.py:518
 #, fuzzy
 #| msgid "GNOME 48 (stable)"
 msgid "GNOME 51 (stable)"
 msgstr "GNOME 48 (barqaror)"
 
-#: database-content.py:516
+#: database-content.py:519
 #, fuzzy
 #| msgid "GNOME 40 (old stable)"
 msgid "GNOME 50 (oldstable)"
 msgstr "GNOME 40 (eski barqaror)"
 
-#: database-content.py:517
+#: database-content.py:520
 #, fuzzy
 #| msgid "GNOME 47 (old stable)"
 msgid "GNOME 49 (old stable)"
 msgstr "GNOME 47 (eski barqaror)"
 
-#: database-content.py:518
+#: database-content.py:521
 #, fuzzy
 #| msgid "GNOME 47 (old stable)"
 msgid "GNOME 48 (old stable)"
 msgstr "GNOME 47 (eski barqaror)"
 
-#: database-content.py:519
+#: database-content.py:522
 msgid "GNOME 47 (old stable)"
 msgstr "GNOME 47 (eski barqaror)"
 
-#: database-content.py:520
+#: database-content.py:523
 msgid "GNOME 46 (old stable)"
 msgstr "GNOME 46 (eski barqaror)"
 
-#: database-content.py:521
+#: database-content.py:524
 msgid "GNOME 45 (old stable)"
 msgstr "GNOME 45 (eski barqaror)"
 
-#: database-content.py:522
+#: database-content.py:525
 msgid "GNOME 44 (old stable)"
 msgstr "GNOME 44 (eski barqaror)"
 
-#: database-content.py:523
+#: database-content.py:526
 msgid "Phosh"
 msgstr ""
 
-#: database-content.py:524
+#: database-content.py:527
 msgid "Obsolete GNOME Applications"
 msgstr "Eskirgan GNOME ilovalari"
 
-#: database-content.py:525
+#: database-content.py:528
 #, fuzzy
 #| msgid "GNOME Incubator"
 msgid "Incubator"
 msgstr "GNOME inkubatori"
 
-#: database-content.py:526
+#: database-content.py:529
 msgid "GNOME Infrastructure"
 msgstr "GNOME infratuzilmasi"
 
-#: database-content.py:527
+#: database-content.py:530
 msgid "GIMP and Friends"
 msgstr "GIMP va boshqalar"
 
-#: database-content.py:528
+#: database-content.py:531
 msgid "Other Apps (stable)"
 msgstr "Boshqa ilovalar (barqaror)"
 
-#: database-content.py:529
+#: database-content.py:532
 msgid "Other Apps"
 msgstr "Boshqa ilovalar"
 
-#: database-content.py:530
+#: database-content.py:533
 msgid "GNOME Circle"
 msgstr "GNOME Circle"
 
-#: database-content.py:531
+#: database-content.py:534
 msgid "Evolution and friends"
 msgstr "Evolution va boshqalar"
 
-#: database-content.py:532
+#: database-content.py:535
 msgid "freedesktop.org (non-GNOME)"
 msgstr "freedesktop.org (GNOME boʻlmagan)"
 
-#: database-content.py:533
+#: database-content.py:536
 msgid "Default"
 msgstr "Odatiy"
 
-#: database-content.py:534
+#: database-content.py:537
 msgid "Administration Tools"
 msgstr "Boshqaruv vositalari"
 
-#: database-content.py:535
+#: database-content.py:538
 msgid "Development Tools"
 msgstr "Rivojlanish vositalari"
 
-#: database-content.py:536
+#: database-content.py:539
 msgid "GNOME Developer Platform"
 msgstr "GNOME dasturchi platformasi"
 
-#: database-content.py:537
+#: database-content.py:540
 msgid "New Module Proposals"
 msgstr "Yangi modul takliflari"
 
-#: database-content.py:538
+#: database-content.py:541
 msgid "Games"
 msgstr "Oʻyinlar"
 
-#: database-content.py:539
+#: database-content.py:542
 msgid "Backends"
 msgstr "Backends"
 
-#: database-content.py:540
+#: database-content.py:543
 msgid "Core Libraries"
 msgstr "Asosiy kutubxonalar"
 
-#: database-content.py:541
+#: database-content.py:544
 msgid "Extra Libraries"
 msgstr "Qoʻshimcha kutubxonalar"
 
-#: database-content.py:542
+#: database-content.py:545
 msgid "Legacy Desktop"
 msgstr "Eski ish stoli"
 
-#: database-content.py:543
+#: database-content.py:546
 msgid "Stable Branches"
 msgstr "Barqaror filiallar"
 
-#: database-content.py:544
+#: database-content.py:547
 msgid "Development Branches"
 msgstr "Rivojlanish filiallari"
 
-#: database-content.py:545
+#: database-content.py:548
 msgid "Office Apps"
 msgstr "Ofis ilovalari"
 
-#: database-content.py:546
+#: database-content.py:549
 msgid "Accessibility"
 msgstr "Maxsus imkoniyatlar"
 
-#: database-content.py:547
+#: database-content.py:550
 msgid "Utils"
 msgstr "Utils"
 
-#: database-content.py:548
+#: database-content.py:551
 msgid "Core"
 msgstr "Yadro"
 
-#: database-content.py:549
+#: database-content.py:552
 msgid "GNOME Desktop"
 msgstr "GNOME ish stoli"
 
-#: database-content.py:550
+#: database-content.py:553
 msgid "Apps"
 msgstr "Ilovalar"
 
-#: database-content.py:551
+#: database-content.py:554
 #, fuzzy
 #| msgid "Legacy Desktop"
 msgid "Legacy"
@@ -2462,8 +2470,8 @@ msgstr ""
 
 #: languages/models.py:24 stats/migrations/0049_module_slug.py:36
 #: stats/models/modules.py:121 stats/models/modules.py:465
-#: stats/models/modules.py:729 stats/models/modules.py:1249
-#: stats/models/modules.py:1322 teams/models.py:64 vertimus/models.py:170
+#: stats/models/modules.py:729 stats/models/modules.py:1259
+#: stats/models/modules.py:1332 teams/models.py:64 vertimus/models.py:170
 #: vertimus/models.py:635
 msgid "Name"
 msgstr "Ism"
@@ -2494,7 +2502,7 @@ msgid ""
 msgstr "Tilning koʻplik shakli, masalan, ‘nplurals=2; koʻplik=(n != 1);’"
 
 #. Translators: this concerns an unknown plural form
-#: languages/models.py:85
+#: languages/models.py:85 stats/forms.py:419
 msgid "Unknown"
 msgstr "Nomaʼlum"
 
@@ -2504,7 +2512,7 @@ msgid "No corresponding Language was found for this IANA BCP47 code (%s)."
 msgstr "Ushbu IANA BCP47 kodi (%s) uchun mos til topilmadi."
 
 #: languages/templates/languages/_includes/language_release_summary.html:12
-#: stats/models/modules.py:1333 stats/templates/module_edit.html:61
+#: stats/models/modules.py:1348 stats/templates/module_edit.html:61
 msgid "Release"
 msgstr "Chiqarish"
 
@@ -2641,7 +2649,7 @@ msgid "Module"
 msgstr "Modul"
 
 #: languages/templates/languages/language_release_stats.html:52
-#: stats/models/modules.py:1334 stats/models/statistics.py:202
+#: stats/models/modules.py:1349 stats/models/statistics.py:202
 #: stats/templates/module_edit.html:60 vertimus/admin.py:34
 #: vertimus/models.py:158 vertimus/templates/vertimus/activity_summary.html:37
 msgid "Branch"
@@ -2653,7 +2661,7 @@ msgid "Statistics"
 msgstr "Statistika"
 
 #: languages/templates/languages/language_release_stats.html:56
-#: stats/models/modules.py:1268
+#: stats/models/modules.py:1278
 msgid "Status"
 msgstr "Holati"
 
@@ -2671,7 +2679,7 @@ msgstr "%(categname)s (%(percentage)s%% tarjima qilingan)"
 
 #. Translators: flag to indicate that the category is priority
 #: languages/templates/languages/language_release_stats.html:79
-#: stats/models/modules.py:1323
+#: stats/models/modules.py:1333
 msgctxt "refers to a category"
 msgid "Priority"
 msgstr ""
@@ -3817,51 +3825,46 @@ msgstr ""
 
 #. Translators: this is a property of a branch. It means the branch cannot
 #. accept translations.
-#: stats/forms.py:75 stats/models/modules.py:485
+#: stats/forms.py:87 stats/models/modules.py:485
 #: stats/templates/module_edit.html:63
 msgid "Locked"
 msgstr ""
 
-#: stats/forms.py:138
+#: stats/forms.py:158
+#, python-format
+msgid "This branch %(branch_name)s does not exist on this module."
+msgstr ""
+
+#: stats/forms.py:170
 msgid "You have to provide a category when a version is specified."
 msgstr "Versiya koʻrsatilganda toifani koʻrsatishingiz kerak."
 
-#: stats/forms.py:152 stats/forms.py:184
+#: stats/forms.py:184 stats/forms.py:216
 msgid "This branch already has this release assigned."
 msgstr ""
 
-#: stats/forms.py:160
+#: stats/forms.py:192
 msgid "This field is required."
 msgstr ""
 
-#: stats/forms.py:172
+#: stats/forms.py:204
 #, python-format
 msgid ""
 "There is already an entry for branch %(branch)s. Edit that one if you want "
 "to remove the release link."
 msgstr ""
 
-#: stats/forms.py:260
-#, python-format
-msgid "The new branch %s has been added"
-msgstr "Yangi filial %s qoʻshildi"
-
-#: stats/forms.py:266
-#, python-format
-msgid "Error adding the branch '%(branch_name)s': %(error)s"
-msgstr "“%(branch_name)s” filialini qoʻshishda xatolik yuz berdi: %(error)s"
-
-#: stats/forms.py:354
+#: stats/forms.py:381
 msgid ""
 "Opening a merge or pull request is not supported for the selected forge."
 msgstr ""
 
-#: stats/forms.py:382
+#: stats/forms.py:409
 #, python-format
 msgid "Cannot clone repository for module: %s"
 msgstr ""
 
-#: stats/forms.py:406
+#: stats/forms.py:437
 msgid "Content of the DOAP file of your module."
 msgstr ""
 
@@ -3945,7 +3948,7 @@ msgstr ""
 "yangilanadi."
 
 #: stats/models/modules.py:129 stats/models/modules.py:732
-#: stats/models/modules.py:1258 teams/models.py:70
+#: stats/models/modules.py:1268 teams/models.py:70
 #: vertimus/templates/vertimus/activity_summary.html:38
 msgid "Description"
 msgstr "Ta'rif"
@@ -4149,7 +4152,7 @@ msgstr ""
 "Versiyani boshqarish tizimining pastki yoʻli. Git tomonidan boshqariladigan "
 "loyiha uchun .git qaerda joylashgan."
 
-#: stats/models/modules.py:477 stats/models/modules.py:1274
+#: stats/models/modules.py:477 stats/models/modules.py:1284
 msgid "Weight"
 msgstr "Ogʻirlik"
 
@@ -4196,64 +4199,70 @@ msgid "The name of the domain (ie. “po”, “help”…)"
 msgstr "Domen nomi (masalan, “po”, “help”…)"
 
 #: stats/models/modules.py:735
-#, python-format
+#, fuzzy, python-brace-format
+#| msgid ""
+#| "A description of the domain. “%(ui)s” and “%(doc)s” are common descriptions "
+#| "for modules."
 msgid ""
-"A description of the domain. “%(ui)s” and “%(doc)s” are common descriptions "
-"for modules."
+"A description of the domain. “{ui}” and “{doc}” are common descriptions for "
+"modules."
 msgstr "Domen tavsifi. “%(ui)s” va “%(doc)s” modullar uchun umumiy tavsifdir."
 
-#: stats/models/modules.py:741
+#: stats/models/modules.py:742
 msgid "Domain type"
 msgstr "Domen turi"
 
-#: stats/models/modules.py:745
-#, fuzzy, python-format
+#: stats/models/modules.py:747
+#, fuzzy, python-brace-format
 #| msgid ""
 #| "Whether the Domain is a for a user interface (%(ui)s) or a documentation "
 #| "(%(doc)s)."
 msgid ""
-"Whether the Domain is for a user interface (%(ui)s) or a documentation "
-"(%(doc)s)."
+"Whether the Domain is for a user interface ({ui}) or a documentation "
+"({doc})."
 msgstr ""
 "Domen foydalanuvchi interfeysi (%(ui)s) yoki dokumentatsiya (%(doc)s) "
 "uchunmi."
 
-#: stats/models/modules.py:752
+#: stats/models/modules.py:756
 msgid "PO files layout"
 msgstr "PO fayllari tartibi"
 
-#: stats/models/modules.py:755
-#, python-format
+#: stats/models/modules.py:760
+#, fuzzy, python-brace-format
+#| msgid ""
+#| "The standard for the user interface is “%(po_layout_for_ui)s”. For the "
+#| "documentation, it’s “%(po_layout_for_help)s”."
 msgid ""
-"The standard for the user interface is “%(po_layout_for_ui)s”. For the "
-"documentation, it’s “%(po_layout_for_help)s”."
+"The standard for the user interface is “{po_layout_for_ui}”. For the "
+"documentation, it’s “{po_layout_for_help}”."
 msgstr ""
 "Foydalanuvchi interfeysi uchun standart “%(po_layout_for_ui)s”. "
 "Dokumentatsiya uchun bu “%(po_layout_for_help)s”."
 
-#: stats/models/modules.py:761
+#: stats/models/modules.py:768
 msgid "POT generation method"
 msgstr "POT ishlab chiqarish usuli"
 
-#: stats/models/modules.py:765
+#: stats/models/modules.py:772
 msgid "The method to generate the POT file."
 msgstr "POT faylini yaratish usuli."
 
-#: stats/models/modules.py:768
+#: stats/models/modules.py:775
 msgid "POT generation parameters"
 msgstr "POT ishlab chiqarish parametrlari"
 
-#: stats/models/modules.py:772
+#: stats/models/modules.py:779
 msgid ""
 "pot_method='url': URL, pot_method='shell': shell command, "
 "pot_method='gettext': optional params"
 msgstr ""
 
-#: stats/models/modules.py:777
+#: stats/models/modules.py:784
 msgid "Extra ITS directories"
 msgstr "Qoʻshimcha ITS kataloglari"
 
-#: stats/models/modules.py:780
+#: stats/models/modules.py:787
 #, fuzzy
 #| msgid ""
 #| "Colon-separated directories containing extra .its/.loc files for gettext"
@@ -4264,63 +4273,68 @@ msgstr ""
 "Gettext uchun qoʻshimcha .its/.loc fayllarni oʻz ichiga olgan ikki nuqta "
 "bilan ajratilgan kataloglar"
 
-#: stats/models/modules.py:784
+#: stats/models/modules.py:791
 msgid "LINGUAS file location"
 msgstr "LINGUAS fayl joylashuvi"
 
-#: stats/models/modules.py:790
-#, python-format
+#: stats/models/modules.py:797
+#, fuzzy, python-brace-format
+#| msgid ""
+#| "Use “%s” for no LINGUAS check, or path/to/file#variable for a non-standard location.\n"
+#| "Leave blank for standard location (ALL_LINGUAS in LINGUAS/configure.ac/.in for UI and DOC_LINGUAS in Makefile.am for DOC). This value is used to check if a language is correctly listed in the LINGUAS file. In many situations, the LINGUAS files should contain all the languages for which a translation exists."
 msgid ""
-"Use “%s” for no LINGUAS check, or path/to/file#variable for a non-standard location.\n"
+"Use “{option}” for no LINGUAS check, or path/to/file#variable for a non-standard location.\n"
 "Leave blank for standard location (ALL_LINGUAS in LINGUAS/configure.ac/.in for UI and DOC_LINGUAS in Makefile.am for DOC). This value is used to check if a language is correctly listed in the LINGUAS file. In many situations, the LINGUAS files should contain all the languages for which a translation exists."
 msgstr ""
 "LINGUAS tekshiruvi uchun “%s” yoki nostandart joylashuv uchun path/to/file#variabledan foydalaning.\n"
 "Standart joylashuv uchun boʻsh qoldiring (UI uchun LINGUAS/configure.ac/.in da ALL_LINGUAS va DOC uchun Makefile.am da DOC_LINGUAS). Bu qiymat tilning LINGUAS faylida toʻgʻri koʻrsatilganligini tekshirish uchun ishlatiladi. Koʻpgina hollarda LINGUAS fayllari tarjimasi mavjud boʻlgan barcha tillarni oʻz ichiga olishi kerak."
 
-#: stats/models/modules.py:800
+#: stats/models/modules.py:807
 msgid "Reduced string filter"
 msgstr "Kamaytirilgan simli filtr"
 
-#. Translators: the placeholder is a filter name
-#: stats/models/modules.py:805
-#, python-format
+#: stats/models/modules.py:813
+#, fuzzy, python-brace-format
+#| msgid ""
+#| "A “%s” filter to strip po file from unprioritized strings (format: "
+#| "location|string, “-” for no filter)"
 msgid ""
-"A “%s” filter to strip po file from unprioritized strings (format: "
+"A “{filter}” filter to strip po file from unprioritized strings (format: "
 "location|string, “-” for no filter)"
 msgstr ""
 "Po faylini ustuvor boʻlmagan qatorlardan ajratib olish uchun “%s” filtri "
 "(format: joylashuv|string, filtrsiz uchun “-”)"
 
-#: stats/models/modules.py:817
+#: stats/models/modules.py:827
 msgid "Valid from branch"
 msgstr "Filialdan amal qiladi"
 
-#: stats/models/modules.py:818
+#: stats/models/modules.py:828
 msgid "The domain is valid from the branch given, for all branches otherwise."
 msgstr ""
 "Domen berilgan filialdan amal qiladi, aks holda barcha filiallar uchun."
 
-#: stats/models/modules.py:826
+#: stats/models/modules.py:836
 msgid "Valid to branch"
 msgstr "Filial uchun amal qiladi"
 
-#: stats/models/modules.py:827
+#: stats/models/modules.py:837
 msgid ""
 "If empty, the domain is valid for all branches or until the branch given."
 msgstr ""
 "Agar boʻsh boʻlsa, domen barcha filiallar uchun yoki berilgan filialga qadar"
 " amal qiladi."
 
-#: stats/models/modules.py:936
+#: stats/models/modules.py:946
 #, python-format
 msgid "Unable to determine the PO path for this domain in language “%(lang)s”"
 msgstr "“%(lang)s” tilida bu domen uchun PO yoʻlini aniqlab boʻlmadi"
 
-#: stats/models/modules.py:950
+#: stats/models/modules.py:960
 msgid "This domain is not a documentation domain."
 msgstr "Bu domen dokumentatsiya domeni emas."
 
-#: stats/models/modules.py:1004
+#: stats/models/modules.py:1014
 #, python-format
 msgid ""
 "No check of the LINGUAS file. The “%(linguas_location)s” value is set to "
@@ -4329,7 +4343,7 @@ msgstr ""
 "LINGUAS fayli tekshirilmagan. “%(linguas_location)s” qiymati “%(value)s” ga "
 "oʻrnatiladi."
 
-#: stats/models/modules.py:1022
+#: stats/models/modules.py:1032
 #, python-format
 msgid ""
 "The LINGUAS file is stored at “%(linguas_location)s” but does not exist on "
@@ -4337,7 +4351,7 @@ msgid ""
 "could be found and updated."
 msgstr ""
 
-#: stats/models/modules.py:1044
+#: stats/models/modules.py:1054
 #, python-format
 msgid ""
 "A “%(makefile)s” file was found and lists languages in a variable instead of"
@@ -4345,7 +4359,7 @@ msgid ""
 " yet. "
 msgstr ""
 
-#: stats/models/modules.py:1115
+#: stats/models/modules.py:1125
 #, python-format
 msgid ""
 "Entry for this language is not present in %(var)s variable in %(file)s file."
@@ -4353,12 +4367,12 @@ msgstr ""
 "Bu til uchun yozuv %(file)s faylidagi %(var)s oʻzgaruvchisida mavjud emas."
 
 #. Translators: do not translate dtype, it’s a technical term.
-#: stats/models/modules.py:1128
+#: stats/models/modules.py:1138
 #, python-format
 msgid "Domain dtype should be “%(dtype_ui)s” or “%(dtype_doc)s”."
 msgstr "Domen turi “%(dtype_ui)s” yoki “%(dtype_doc)s” boʻlishi kerak."
 
-#: stats/models/modules.py:1253
+#: stats/models/modules.py:1263
 msgid ""
 "The name of the release. You should use a slug, a unique identifier for this"
 " release, such as “gnome-40”. This information is used in URLs."
@@ -4367,34 +4381,34 @@ msgstr ""
 "boʻlgan slugdan foydalanishingiz kerak. Ushbu ma'lumotlar URL manzillarida "
 "ishlatiladi."
 
-#: stats/models/modules.py:1260
+#: stats/models/modules.py:1270
 msgid "The real name of the release, such as “GIMP 2.8” or “GNOME 40”"
 msgstr "“GIMP 2.8” yoki “GNOME 40” kabi nashrning haqiqiy nomi"
 
-#: stats/models/modules.py:1263
+#: stats/models/modules.py:1273
 msgid "String frozen"
 msgstr "String muzlatilgan"
 
-#: stats/models/modules.py:1265
+#: stats/models/modules.py:1275
 msgid "Whether the strings are frozen for this release."
 msgstr "Ushbu nashr uchun satrlar muzlatilganmi yoki yoʻqmi."
 
-#: stats/models/modules.py:1271
+#: stats/models/modules.py:1281
 msgid "The status of the release: whether it is official or not."
 msgstr "Chiqarish holati: rasmiymi yoki yoʻqmi."
 
-#: stats/models/modules.py:1276
+#: stats/models/modules.py:1286
 msgid ""
 "The weight is used to sort releases, higher on top, below 0 in archives."
 msgstr ""
 "Ogʻirligi arxivda 0 dan pastroq boʻlgan yuqoriroqdagi nashrlarni saralash "
 "uchun ishlatiladi."
 
-#: stats/models/modules.py:1280 stats/templates/module_edit.html:56
+#: stats/models/modules.py:1290 stats/templates/module_edit.html:56
 msgid "Branches"
 msgstr "Filiallar"
 
-#: stats/models/modules.py:1335
+#: stats/models/modules.py:1350
 msgid "Category name"
 msgstr "Turkum nomi"
 
@@ -5033,17 +5047,41 @@ msgstr ""
 msgid "Category"
 msgstr "Boʻlim"
 
-#: stats/templates/module_edit.html:84
+#: stats/templates/module_edit.html:64
+#: vertimus/templates/vertimus/vertimus_detail.html:261
+msgid "Actions"
+msgstr "Amallar"
+
+#: stats/templates/module_edit.html:85
+#, fuzzy, python-format
+#| msgid "Error adding the branch '%(branch_name)s': %(error)s"
+msgid "Delete branch %(branch_name)s"
+msgstr "“%(branch_name)s” filialini qoʻshishda xatolik yuz berdi: %(error)s"
+
+#: stats/templates/module_edit.html:86
+#, python-format
+msgid ""
+"Are you sure you want to delete the %(branch_name)s branch? By doing so, you"
+" will also remove the ongoing translation workflows."
+msgstr ""
+
+#: stats/templates/module_edit.html:94
 msgid "New branch name"
 msgstr ""
 
-#: stats/templates/module_edit.html:95
+#: stats/templates/module_edit.html:100
+#, fuzzy
+#| msgid "The new branch %s has been added"
+msgid "Add the new branch to the module."
+msgstr "Yangi filial %s qoʻshildi"
+
+#: stats/templates/module_edit.html:110
 #, fuzzy
 #| msgid "Domain"
 msgid "Domains"
 msgstr "Domen"
 
-#: stats/templates/module_edit.html:108
+#: stats/templates/module_edit.html:123
 #, fuzzy
 #| msgid "Show/hide archived translations"
 msgid "Show/Hide Advanced Options"
@@ -5447,7 +5485,18 @@ msgid ""
 " to people responsible for module maintenance."
 msgstr ""
 
-#: stats/views/modules.py:165
+#: stats/views/modules.py:163
+#, python-format
+msgid ""
+"The branch “%(branch_name)s” was removed from the module “%(module_name)s”. "
+"All translation workflows that were targeting this branch were removed."
+msgstr ""
+
+#: stats/views/modules.py:169
+msgid "Please select an existing branch to delete."
+msgstr ""
+
+#: stats/views/modules.py:183
 msgid ""
 "Module properties have been updated. If you modified branches, domain or "
 "repository for instance, you will have to trigger statistics refresh "
@@ -7345,10 +7394,6 @@ msgstr ""
 "Hozircha ushbu modul boʻlimi uchun tarjima yoʻq. <a class=\"link-underline-"
 "primary\" href=\"%(po_url)s\">Andoza faylini yuklab olib</a> , uni ushbu ish"
 " jarayoniga qayta yuklash orqali tarjima qilishni boshlashingiz mumkin."
-
-#: vertimus/templates/vertimus/vertimus_detail.html:261
-msgid "Actions"
-msgstr "Amallar"
 
 #. Translators: human_level is an ordinal expression ('1st',' 2nd',...)
 #. which should be localized in Django itself
