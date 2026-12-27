@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-16 21:11+0000\n"
+"POT-Creation-Date: 2026-12-26 20:23+0000\n"
 "PO-Revision-Date: 2025-10-13 18:59+0500\n"
 "Last-Translator: Baxrom Raxmatov <https://t.me/bahrom04>\n"
 "Language-Team: Uzbek\n"
@@ -19,24 +19,34 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Generator: Poedit 3.5\n"
 
-#: api/views.py:1225
+#: api/views.py:1473
 msgid ""
 "You are not allowed to trigger a refresh on this branch. You do not have the"
 " required permissions. You need to be a site admin, a team coordinator, or a"
 " maintainer of the module."
 msgstr ""
 
-#: api/views.py:1234
+#: api/views.py:1482
 msgid "A refresh is already in progress."
 msgstr ""
 
-#: api/views.py:1244
+#: api/views.py:1492
 msgid "Refresh started."
 msgstr ""
 
 #: common/admin.py:15
 msgid "Token loaded"
 msgstr ""
+
+#: common/authentication.py:16
+msgid "Invalid token."
+msgstr ""
+
+#: common/authentication.py:19
+#, fuzzy
+#| msgid "User Interface (red.)"
+msgid "User inactive or deleted."
+msgstr "Foydalanuvchi interfeysi (qizil.)"
 
 #. Translators: this is the name of the
 #: common/models.py:40
@@ -1363,7 +1373,7 @@ msgstr "Oʻzbekcha (lotincha)"
 msgid "AppStream"
 msgstr "AppStream"
 
-#: database-content.py:320 database-content.py:336 languages/views.py:22
+#: database-content.py:320 database-content.py:336 languages/views.py:23
 msgid "UI Translations"
 msgstr "Foydalanuvchi interfeysi tarjimalari"
 
@@ -1578,7 +1588,7 @@ msgstr "muloqot oynalari"
 #: database-content.py:376 database-content.py:399 database-content.py:401
 #: database-content.py:435
 #: languages/templates/languages/language_release.html:20
-#: languages/views.py:24 vertimus/templates/vertimus/vertimus_detail.html:62
+#: languages/views.py:25 vertimus/templates/vertimus/vertimus_detail.html:62
 msgid "User Guide"
 msgstr "Foydalanuvchi qoʻllanmasi"
 
@@ -1682,6 +1692,7 @@ msgstr "GNOME kutubxonasi yordami"
 #: languages/templates/languages/_includes/language_release_summary.html:18
 #: stats/models/modules.py:53 stats/templates/branch_detail.html:17
 #: stats/templates/release_detail.html:29 templates/_includes/footer.html:44
+#: templates/about.html:64
 msgid "Documentation"
 msgstr "Dokumentatsiya"
 
@@ -2042,6 +2053,12 @@ msgstr ""
 
 #: database-content.py:481
 msgid ""
+"For the procedure to add a new language please see the README: "
+"https://gitlab.gnome.org/GNOME/gimp-help#updating-supported-languages"
+msgstr ""
+
+#: database-content.py:482
+msgid ""
 "glom is a user-friendly database application.<br>\n"
 "Apart from the UI messages and the documentation, there are additional example files that can be translated."
 msgstr ""
@@ -2049,7 +2066,7 @@ msgstr ""
 "xabarlari va dokumentatsiyadan tashqari, tarjima qilinishi mumkin boʻlgan "
 "qoʻshimcha misol fayllari mavjud."
 
-#: database-content.py:483
+#: database-content.py:484
 msgid ""
 "There is a limited number of supported locales. If you use an unsupported locale, the browser (at least Chromium-based) will ignore it. <b>Google Chrome/Chromium/Vivaldi support:</b>\n"
 "\n"
@@ -2081,7 +2098,7 @@ msgstr ""
 "pt_BR, pt_PT, rm, ro, ru, si, sk, sl, son, sq, sr, sv_SE, ta, te, th, tr, "
 "uk, uz, vi, xh, zh_CN, zh_TW</i>"
 
-#: database-content.py:494
+#: database-content.py:495
 msgid ""
 "Note that some strings visible in the gnome-tweaks interface are coming from"
 " the <a href=\"/module/gsettings-desktop-schemas/\">gsettings-desktop-"
@@ -2091,7 +2108,7 @@ msgstr ""
 "href=\"/module/gsettings-desktop-schemas/\">gsettings-desktop-schemas</a> "
 "modulidan keladi."
 
-#: database-content.py:495
+#: database-content.py:496
 msgid ""
 "To ease localization, gallery of GNOME Video Effects has been set up here: "
 "<a "
@@ -2102,7 +2119,7 @@ msgstr ""
 "href=\"https://wiki.gnome.org/Projects/GnomeVideoEffects/Effects\">https://wiki.gnome.org/Projects/GnomeVideoEffects/Effects</a>"
 " ."
 
-#: database-content.py:496
+#: database-content.py:497
 msgid ""
 "Useful information on localization of the Gnumeric analysis tools can be "
 "found in the <a href "
@@ -2120,7 +2137,7 @@ msgstr ""
 "Gnumeric funksiyalarini lokalizatsiya qilish boʻyicha foydali maʼlumotlarga "
 "ega."
 
-#: database-content.py:497
+#: database-content.py:498
 msgid ""
 "This a low-priority module to translate, as there are currently no user "
 "interface that show those strings."
@@ -2128,17 +2145,17 @@ msgstr ""
 "Bu tarjima qilish uchun past ustuvor modul, chunki hozirda ushbu satrlarni "
 "koʻrsatadigan foydalanuvchi interfeysi mavjud emas."
 
-#: database-content.py:498
+#: database-content.py:499
 msgid "GStreamer open-source multimedia framework core library."
 msgstr "GStreamer ochiq manbali multimedia ramkasining asosiy kutubxonasi."
 
-#: database-content.py:499
+#: database-content.py:500
 msgid ""
 "This module will be released on a regular basis and is not concerned by any "
 "string freeze limitation."
 msgstr ""
 
-#: database-content.py:500
+#: database-content.py:501
 msgid ""
 "malcontent implements support for restricting the type of content accessible"
 " to non-administrator accounts on a Linux system. To submit your "
@@ -2157,7 +2174,7 @@ msgstr ""
 "href=\"https://docs.gitlab.com/ee/user/project/merge_requests/creating_merge_requests.html\">birlashtirish"
 " soʻrovini yarating</a> ."
 
-#: database-content.py:501
+#: database-content.py:502
 msgid ""
 "Unified high-level API for communicating with mobile broadband modems. To "
 "submit your translation, <a href=\"https://gitlab.freedesktop.org/mobile-"
@@ -2169,7 +2186,7 @@ msgstr ""
 "broadband/ModemManager/merge_requests\">birlashtirish soʻrovini yarating</a>"
 " ."
 
-#: database-content.py:502
+#: database-content.py:503
 msgid ""
 "Network connection manager and user applications. To submit your "
 "translation, <a "
@@ -2181,11 +2198,11 @@ msgstr ""
 "href=\"https://gitlab.freedesktop.org/NetworkManager/NetworkManager/merge_requests\">birlashtirish"
 " soʻrovini yarating</a> ."
 
-#: database-content.py:503
+#: database-content.py:504
 msgid "PKCS#11 cryptography framework for multiple consumers."
 msgstr "Bir nechta iste'molchilar uchun PKCS#11 kriptografiya tizimi."
 
-#: database-content.py:504
+#: database-content.py:505
 msgid ""
 "System designed to make installing and updating software on your computer "
 "easier."
@@ -2193,7 +2210,7 @@ msgstr ""
 "Kompyuteringizga dasturiy ta'minotni oʻrnatish va yangilashni osonlashtirish"
 " uchun moʻljallangan tizim."
 
-#: database-content.py:505
+#: database-content.py:506
 msgid ""
 "Multimedia processing graphs. To submit your translation, <a "
 "href=\"https://gitlab.freedesktop.org/pipewire/pipewire/-/merge_requests\">create"
@@ -2203,7 +2220,7 @@ msgstr ""
 "href=\"https://gitlab.freedesktop.org/pipewire/pipewire/-/merge_requests\">birlashtirish"
 " soʻrovini yarating</a> ."
 
-#: database-content.py:506
+#: database-content.py:507
 msgid ""
 "Plymouth provides the graphical boot-splash and offline-updates status "
 "splash on most distributions."
@@ -2211,7 +2228,7 @@ msgstr ""
 "Plymouth koʻpgina distribyutorlarda grafik yuklash va oflayn yangilanish "
 "holatini taqdim etadi."
 
-#: database-content.py:507
+#: database-content.py:508
 msgid ""
 "Toolkit for defining and handling authorizations. To submit your "
 "translation, <a href=\"https://github.com/polkit-org/polkit/pulls\">create a"
@@ -2221,7 +2238,7 @@ msgstr ""
 "Tarjimangizni yuborish uchun <a href=\"https://github.com/polkit-"
 "org/polkit/pulls\">birlashtirish soʻrovini yarating</a> ."
 
-#: database-content.py:508
+#: database-content.py:509
 msgid ""
 "PulseAudio is a sound system for POSIX OSes, meaning that it is a proxy for "
 "your sound applications."
@@ -2229,7 +2246,7 @@ msgstr ""
 "PulseAudio - bu POSIX operatsion tizimlari uchun ovoz tizimi, ya'ni u "
 "sizning ovoz ilovalaringiz uchun proksi-server hisoblanadi."
 
-#: database-content.py:509
+#: database-content.py:510
 msgid ""
 "D-Bus system service that manages discovery and enrollment in realms/domains"
 " like Active Directory or IPA."
@@ -2237,19 +2254,19 @@ msgstr ""
 "Active Directory yoki IPA kabi sohalarda/domenlarda kashfiyot va roʻyxatga "
 "olishni boshqaradigan D-Bus tizimi xizmati."
 
-#: database-content.py:510
+#: database-content.py:511
 msgid "Shared MIME information specification."
 msgstr "Umumiy MIME maʼlumotlari spetsifikatsiyasi."
 
-#: database-content.py:511
+#: database-content.py:512
 msgid "System and session manager."
 msgstr "Tizim va sessiya menejeri."
 
-#: database-content.py:512
+#: database-content.py:513
 msgid "Fast and secure file transfer"
 msgstr ""
 
-#: database-content.py:513
+#: database-content.py:514
 msgid ""
 "Translations should be submitted as <a "
 "href=\"https://bugs.webkit.org/enter_bug.cgi?product=WebKit&component=WebKitGTK\">bug"
@@ -2262,7 +2279,7 @@ msgstr ""
 "qolmasligi uchun komponent sifatida &quot;WebKitGTK&quot; ni tanlashni "
 "unutmang."
 
-#: database-content.py:514
+#: database-content.py:515
 msgid ""
 "Session / policy manager implementation for PipeWire. To submit your "
 "translation, <a "
@@ -2274,11 +2291,11 @@ msgstr ""
 "href=\"https://gitlab.freedesktop.org/pipewire/wireplumber/-/merge_requests\">birlashtirish"
 " soʻrovini yarating</a> ."
 
-#: database-content.py:515
+#: database-content.py:516
 msgid "GTK implementation of xdg-desktop-portal."
 msgstr ""
 
-#: database-content.py:516
+#: database-content.py:517
 msgid ""
 "Tool to help manage “well known” user directories like the desktop folder "
 "and the music folder."
@@ -2286,165 +2303,165 @@ msgstr ""
 "Ish stoli papkasi va musiqa papkasi kabi \"malum\" foydalanuvchi "
 "kataloglarini boshqarishga yordam beradigan vosita."
 
-#: database-content.py:517
+#: database-content.py:518
 msgid "Database of keyboard configuration data."
 msgstr "Klaviatura konfiguratsiyasi ma'lumotlar bazasi."
 
-#: database-content.py:518
+#: database-content.py:519
 #, fuzzy
 #| msgid "GNOME 48 (stable)"
 msgid "GNOME 51 (stable)"
 msgstr "GNOME 48 (barqaror)"
 
-#: database-content.py:519
+#: database-content.py:520
 #, fuzzy
 #| msgid "GNOME 40 (old stable)"
 msgid "GNOME 50 (oldstable)"
 msgstr "GNOME 40 (eski barqaror)"
 
-#: database-content.py:520
+#: database-content.py:521
 #, fuzzy
 #| msgid "GNOME 47 (old stable)"
 msgid "GNOME 49 (old stable)"
 msgstr "GNOME 47 (eski barqaror)"
 
-#: database-content.py:521
+#: database-content.py:522
 #, fuzzy
 #| msgid "GNOME 47 (old stable)"
 msgid "GNOME 48 (old stable)"
 msgstr "GNOME 47 (eski barqaror)"
 
-#: database-content.py:522
+#: database-content.py:523
 msgid "GNOME 47 (old stable)"
 msgstr "GNOME 47 (eski barqaror)"
 
-#: database-content.py:523
+#: database-content.py:524
 msgid "GNOME 46 (old stable)"
 msgstr "GNOME 46 (eski barqaror)"
 
-#: database-content.py:524
+#: database-content.py:525
 msgid "GNOME 45 (old stable)"
 msgstr "GNOME 45 (eski barqaror)"
 
-#: database-content.py:525
+#: database-content.py:526
 msgid "GNOME 44 (old stable)"
 msgstr "GNOME 44 (eski barqaror)"
 
-#: database-content.py:526
+#: database-content.py:527
 msgid "Phosh"
 msgstr ""
 
-#: database-content.py:527
+#: database-content.py:528
 msgid "Obsolete GNOME Applications"
 msgstr "Eskirgan GNOME ilovalari"
 
-#: database-content.py:528
+#: database-content.py:529
 #, fuzzy
 #| msgid "GNOME Incubator"
 msgid "Incubator"
 msgstr "GNOME inkubatori"
 
-#: database-content.py:529
+#: database-content.py:530
 msgid "GNOME Infrastructure"
 msgstr "GNOME infratuzilmasi"
 
-#: database-content.py:530
+#: database-content.py:531
 msgid "GIMP and Friends"
 msgstr "GIMP va boshqalar"
 
-#: database-content.py:531
+#: database-content.py:532
 msgid "Other Apps (stable)"
 msgstr "Boshqa ilovalar (barqaror)"
 
-#: database-content.py:532
+#: database-content.py:533
 msgid "Other Apps"
 msgstr "Boshqa ilovalar"
 
-#: database-content.py:533
+#: database-content.py:534
 msgid "GNOME Circle"
 msgstr "GNOME Circle"
 
-#: database-content.py:534
+#: database-content.py:535
 msgid "Evolution and friends"
 msgstr "Evolution va boshqalar"
 
-#: database-content.py:535
+#: database-content.py:536
 msgid "freedesktop.org (non-GNOME)"
 msgstr "freedesktop.org (GNOME boʻlmagan)"
 
-#: database-content.py:536
+#: database-content.py:537
 msgid "Default"
 msgstr "Odatiy"
 
-#: database-content.py:537
+#: database-content.py:538
 msgid "Administration Tools"
 msgstr "Boshqaruv vositalari"
 
-#: database-content.py:538
+#: database-content.py:539
 msgid "Development Tools"
 msgstr "Rivojlanish vositalari"
 
-#: database-content.py:539
+#: database-content.py:540
 msgid "GNOME Developer Platform"
 msgstr "GNOME dasturchi platformasi"
 
-#: database-content.py:540
+#: database-content.py:541
 msgid "New Module Proposals"
 msgstr "Yangi modul takliflari"
 
-#: database-content.py:541
+#: database-content.py:542
 msgid "Games"
 msgstr "Oʻyinlar"
 
-#: database-content.py:542
+#: database-content.py:543
 msgid "Backends"
 msgstr "Backends"
 
-#: database-content.py:543
+#: database-content.py:544
 msgid "Core Libraries"
 msgstr "Asosiy kutubxonalar"
 
-#: database-content.py:544
+#: database-content.py:545
 msgid "Extra Libraries"
 msgstr "Qoʻshimcha kutubxonalar"
 
-#: database-content.py:545
+#: database-content.py:546
 msgid "Legacy Desktop"
 msgstr "Eski ish stoli"
 
-#: database-content.py:546
+#: database-content.py:547
 msgid "Stable Branches"
 msgstr "Barqaror filiallar"
 
-#: database-content.py:547
+#: database-content.py:548
 msgid "Development Branches"
 msgstr "Rivojlanish filiallari"
 
-#: database-content.py:548
+#: database-content.py:549
 msgid "Office Apps"
 msgstr "Ofis ilovalari"
 
-#: database-content.py:549
+#: database-content.py:550
 msgid "Accessibility"
 msgstr "Maxsus imkoniyatlar"
 
-#: database-content.py:550
+#: database-content.py:551
 msgid "Utils"
 msgstr "Utils"
 
-#: database-content.py:551
+#: database-content.py:552
 msgid "Core"
 msgstr "Yadro"
 
-#: database-content.py:552
+#: database-content.py:553
 msgid "GNOME Desktop"
 msgstr "GNOME ish stoli"
 
-#: database-content.py:553
+#: database-content.py:554
 msgid "Apps"
 msgstr "Ilovalar"
 
-#: database-content.py:554
+#: database-content.py:555
 #, fuzzy
 #| msgid "Legacy Desktop"
 msgid "Legacy"
@@ -2469,9 +2486,9 @@ msgid "Invalid plural form syntax."
 msgstr ""
 
 #: languages/models.py:24 stats/migrations/0049_module_slug.py:36
-#: stats/models/modules.py:121 stats/models/modules.py:465
-#: stats/models/modules.py:729 stats/models/modules.py:1259
-#: stats/models/modules.py:1332 teams/models.py:64 vertimus/models.py:170
+#: stats/models/modules.py:121 stats/models/modules.py:482
+#: stats/models/modules.py:746 stats/models/modules.py:1276
+#: stats/models/modules.py:1349 teams/models.py:64 vertimus/models.py:170
 #: vertimus/models.py:635
 msgid "Name"
 msgstr "Ism"
@@ -2502,7 +2519,7 @@ msgid ""
 msgstr "Tilning koʻplik shakli, masalan, ‘nplurals=2; koʻplik=(n != 1);’"
 
 #. Translators: this concerns an unknown plural form
-#: languages/models.py:85 stats/forms.py:419
+#: languages/models.py:85 stats/forms.py:425
 msgid "Unknown"
 msgstr "Nomaʼlum"
 
@@ -2512,7 +2529,7 @@ msgid "No corresponding Language was found for this IANA BCP47 code (%s)."
 msgstr "Ushbu IANA BCP47 kodi (%s) uchun mos til topilmadi."
 
 #: languages/templates/languages/_includes/language_release_summary.html:12
-#: stats/models/modules.py:1348 stats/templates/module_edit.html:61
+#: stats/models/modules.py:1365 stats/templates/module_edit.html:62
 msgid "Release"
 msgstr "Chiqarish"
 
@@ -2553,7 +2570,14 @@ msgstr "Tarjima qilingan/loyqa/tarjima qilinmagan"
 msgid "All modules"
 msgstr "Barcha modullar"
 
-#: languages/templates/languages/_includes/language_small_block.html:16
+#: languages/templates/languages/_includes/language_small_block.html:13
+#: teams/templates/teams/team_detail.html:125
+#, fuzzy
+#| msgid "The team that manages the translations in this language."
+msgid "No module is translated in this language."
+msgstr "Ushbu tildagi tarjimalarni boshqaradigan jamoa."
+
+#: languages/templates/languages/_includes/language_small_block.html:19
 #, python-format
 msgid "RSS Feed for the %(language)s team."
 msgstr "%(language)s jamoasi uchun RSS tasmasi."
@@ -2643,14 +2667,14 @@ msgstr "%(total_trans_perc)s%%"
 #: languages/templates/languages/language_release_stats.html:51
 #: people/admin.py:117
 #: people/templates/people/_includes/person_contribution_activity.html:35
-#: stats/models/modules.py:726
+#: stats/models/modules.py:743
 #: vertimus/templates/vertimus/activity_summary.html:36
 msgid "Module"
 msgstr "Modul"
 
 #: languages/templates/languages/language_release_stats.html:52
-#: stats/models/modules.py:1349 stats/models/statistics.py:202
-#: stats/templates/module_edit.html:60 vertimus/admin.py:34
+#: stats/models/modules.py:1366 stats/models/statistics.py:202
+#: stats/templates/module_edit.html:61 vertimus/admin.py:34
 #: vertimus/models.py:158 vertimus/templates/vertimus/activity_summary.html:37
 msgid "Branch"
 msgstr "Filial"
@@ -2661,7 +2685,7 @@ msgid "Statistics"
 msgstr "Statistika"
 
 #: languages/templates/languages/language_release_stats.html:56
-#: stats/models/modules.py:1278
+#: stats/models/modules.py:1295
 msgid "Status"
 msgstr "Holati"
 
@@ -2679,7 +2703,7 @@ msgstr "%(categname)s (%(percentage)s%% tarjima qilingan)"
 
 #. Translators: flag to indicate that the category is priority
 #: languages/templates/languages/language_release_stats.html:79
-#: stats/models/modules.py:1333
+#: stats/models/modules.py:1350
 msgctxt "refers to a category"
 msgid "Priority"
 msgstr ""
@@ -2700,11 +2724,11 @@ msgstr "Tafsilotlaringizni oʻzgartiring"
 msgid "Error summary"
 msgstr "Xato xulosasi"
 
-#: languages/views.py:23
+#: languages/views.py:24
 msgid "UI Translations (reduced)"
 msgstr "UI tarjimalari (qisqartirilgan)"
 
-#: languages/views.py:84
+#: languages/views.py:88
 msgid "Original strings"
 msgstr "Asl iplar"
 
@@ -2767,7 +2791,7 @@ msgstr "Muhim sanalar"
 msgid "Personal Information"
 msgstr "Shaxsiy ma'lumot"
 
-#: people/admin.py:174 stats/admin.py:83 stats/admin.py:267
+#: people/admin.py:174 stats/admin.py:83 stats/admin.py:269
 #: stats/templates/module_edit.html:26
 msgid "Metadata"
 msgstr "Meta ma'lumotlar"
@@ -3584,13 +3608,13 @@ msgstr "umumiy shaxs belgisi"
 msgid "i18n coordination team member"
 msgstr "Nofaol jamoa aʼzolarini koʻrsatish yoki yashirish"
 
-#: people/views.py:64
+#: people/views.py:65
 #, fuzzy
 #| msgid "The file “%s” does not exist"
 msgid "The requested user does not exist."
 msgstr "“%s” fayli mavjud emas"
 
-#: people/views.py:106
+#: people/views.py:107
 #, python-format
 msgid ""
 "You did not register a GitLab account in your profile and are the "
@@ -3603,7 +3627,7 @@ msgstr ""
 "GNOME GitLab platformasida (%s) roʻyxatdan oʻting va Damned Lies "
 "profilingizda foydalanuvchi nomingizni koʻrsating."
 
-#: people/views.py:121
+#: people/views.py:122
 msgid ""
 "You did not fill your real name in your profile. Your work can only be added"
 " to the project in your name if you fill it in."
@@ -3612,7 +3636,7 @@ msgstr ""
 " nomingizdan loyihaga qoʻshilishi mumkin, agar siz uni toʻldirgan "
 "boʻlsangiz."
 
-#: people/views.py:134
+#: people/views.py:135
 #, python-format
 msgid ""
 "The GNOME GitLab username you set in your profile does not exist on %s. "
@@ -3622,20 +3646,20 @@ msgstr ""
 "Iltimos, foydalanuvchi nomingizni tekshiring yoki bu hali bajarilmagan "
 "boʻlsa, hisob yarating."
 
-#: people/views.py:146
+#: people/views.py:147
 msgid ""
 "Someone requested to change the email address of your Damned Lies account"
 msgstr ""
 "Kimdir Damned Lies akkauntingiz elektron pochta manzilini oʻzgartirishni "
 "soʻradi"
 
-#: people/views.py:167
+#: people/views.py:168
 #, fuzzy
 #| msgid "Confirm you new email address on Damned Lies"
 msgid "Confirm your new email address on Damned Lies"
 msgstr "Damned Lies-da yangi elektron pochta manzilingizni tasdiqlang"
 
-#: people/views.py:218
+#: people/views.py:219
 msgid ""
 "You asked to modify the email of your account. You will receive an email to "
 "confirm your identity."
@@ -3643,15 +3667,15 @@ msgstr ""
 "Hisobingiz elektron pochta manzilini oʻzgartirishni soʻragansiz. "
 "Shaxsingizni tasdiqlash uchun sizga elektron pochta xabari keladi."
 
-#: people/views.py:230
+#: people/views.py:231
 msgid "Sorry, the form is not valid."
 msgstr "Kechirasiz, shakl haqiqiy emas."
 
-#: people/views.py:240
+#: people/views.py:241
 msgid "Your Damned Lies account has been deleted"
 msgstr ""
 
-#: people/views.py:270
+#: people/views.py:271
 #, fuzzy, python-format
 #| msgid ""
 #| "%(username)s, your email has been successfully updated to %(new_email)s."
@@ -3660,7 +3684,7 @@ msgid ""
 msgstr ""
 "%(username)s, e-pochtangiz %(new_email)s ga muvaffaqiyatli yangilandi."
 
-#: people/views.py:328
+#: people/views.py:331
 #, fuzzy, python-format
 #| msgid ""
 #| "You have not joined any translation team yet. You can do it from <a "
@@ -3672,17 +3696,17 @@ msgstr ""
 "Siz hali hech qanday tarjimon jamoasiga qoʻshilmagansiz. Buni <a "
 "href=\"%(url)s\">profilingizdan</a> qilishingiz mumkin."
 
-#: people/views.py:337
+#: people/views.py:340
 msgid "Login unsuccessful. Please verify your username and password."
 msgstr ""
 "Kirish amalga oshmadi. Iltimos, foydalanuvchi nomingiz va parolingizni "
 "tasdiqlang."
 
-#: people/views.py:344
+#: people/views.py:347
 msgid "Your link to connect to Damned Lies"
 msgstr "Damned Lies-ga ulanish uchun havolangiz"
 
-#: people/views.py:381
+#: people/views.py:384
 msgid ""
 "We have sent, at the email address you provided, a magic link to connect to "
 "your account. Open this link and you will be automatically connected. "
@@ -3692,35 +3716,35 @@ msgstr ""
 " havola yubordik. Ushbu havolani oching va siz avtomatik ravishda ulanasiz. "
 "Ehtiyot boʻling, u 5 daqiqadan soʻng tugaydi."
 
-#: people/views.py:398
+#: people/views.py:401
 msgid "This magic link has expired. Please request a new one."
 msgstr ""
 
-#: people/views.py:399
+#: people/views.py:402
 msgid "The token you are trying to login with is invalid."
 msgstr "Siz kirishga urinayotgan token yaroqsiz."
 
-#: people/views.py:402
+#: people/views.py:405
 msgid "This magic link belongs to a different account."
 msgstr ""
 
-#: people/views.py:418
+#: people/views.py:421
 msgid "The token you are using to validate your email is invalid."
 msgstr ""
 "Elektron pochtangizni tasdiqlash uchun foydalanayotgan token yaroqsiz."
 
-#: people/views.py:420
+#: people/views.py:423
 msgid "This email update link belongs to a different account."
 msgstr ""
 
-#: people/views.py:425
+#: people/views.py:428
 #, python-format
 msgid ""
 "%(username)s, your email has been successfully updated to %(new_email)s."
 msgstr ""
 "%(username)s, e-pochtangiz %(new_email)s ga muvaffaqiyatli yangilandi."
 
-#: people/views.py:450
+#: people/views.py:453
 msgid ""
 "The authentication link you provided is invalid and cannot be used to login."
 " The authentication token may have expired or never existed."
@@ -3733,13 +3757,13 @@ msgstr ""
 msgid "Advanced"
 msgstr "Kengaytirilgan"
 
-#: stats/admin.py:95 stats/models/modules.py:154
+#: stats/admin.py:95 stats/models/modules.py:164
 #: stats/templates/module_edit.html:35
 msgid "Forge"
 msgstr ""
 
 #: stats/admin.py:101 stats/templates/module_detail.html:91
-#: stats/templates/module_edit.html:43
+#: stats/templates/module_edit.html:44
 msgid "Repository"
 msgstr "Repozitariy"
 
@@ -3759,47 +3783,47 @@ msgstr "Profil"
 msgid "VCS read-only"
 msgstr ""
 
-#: stats/admin.py:171
+#: stats/admin.py:173
 #, fuzzy
 #| msgid "Branches updated"
 msgid "Branches without release"
 msgstr "Filiallar yangilandi"
 
-#: stats/admin.py:273
+#: stats/admin.py:275
 msgid "POT Generation Parameters"
 msgstr "POT yaratish parametrlari"
 
-#: stats/admin.py:286
+#: stats/admin.py:288
 msgid "Domain restriction over branches"
 msgstr "Filiallar uchun domen cheklovi"
 
 # Tili oʻrniga -cha qoʻshimchasini ishlatish kerak
-#: stats/admin.py:311
+#: stats/admin.py:313
 #, fuzzy
 #| msgid "English"
 msgid "English name"
 msgstr "Inglizcha"
 
-#: stats/admin.py:315
+#: stats/admin.py:317
 #, fuzzy
 #| msgid "Translated"
 msgid "Translated name"
 msgstr "Tarjima qilingan"
 
-#: stats/admin.py:353
+#: stats/admin.py:355
 msgid "Please copy only one release at a time"
 msgstr ""
 
-#: stats/admin.py:376
+#: stats/admin.py:378
 #, python-format
 msgid "New release %(name)s created"
 msgstr ""
 
-#: stats/admin.py:379
+#: stats/admin.py:381
 msgid "Copy release (and associated branches)"
 msgstr ""
 
-#: stats/admin.py:402
+#: stats/admin.py:404
 #, python-format
 msgid "Successfully deleted the release."
 msgid_plural "Successfully deleted %(number_of_releases)s releases."
@@ -3808,14 +3832,14 @@ msgstr[1] ""
 "Muvaffaqiyatli ravishda %(number_of_releases)s chiqishlarni o'chirib "
 "tashlandi."
 
-#: stats/admin.py:408
+#: stats/admin.py:410
 #, python-format
 msgid "Furthermore, the branch was deleted."
 msgid_plural "Furthermore, %(number_of_branches)s branches were deleted."
 msgstr[0] "Bundan tashqari, filial o'chirildi."
 msgstr[1] "Bundan tashqari, %(number_of_branches)s filial o'chirildi."
 
-#: stats/admin.py:425
+#: stats/admin.py:427
 msgid "Delete release (and associated branches)"
 msgstr ""
 
@@ -3825,8 +3849,8 @@ msgstr ""
 
 #. Translators: this is a property of a branch. It means the branch cannot
 #. accept translations.
-#: stats/forms.py:87 stats/models/modules.py:485
-#: stats/templates/module_edit.html:63
+#: stats/forms.py:87 stats/models/modules.py:502
+#: stats/templates/module_edit.html:64
 msgid "Locked"
 msgstr ""
 
@@ -3854,17 +3878,17 @@ msgid ""
 "to remove the release link."
 msgstr ""
 
-#: stats/forms.py:381
+#: stats/forms.py:387
 msgid ""
 "Opening a merge or pull request is not supported for the selected forge."
 msgstr ""
 
-#: stats/forms.py:409
+#: stats/forms.py:415
 #, python-format
 msgid "Cannot clone repository for module: %s"
 msgstr ""
 
-#: stats/forms.py:437
+#: stats/forms.py:443
 msgid "Content of the DOAP file of your module."
 msgstr ""
 
@@ -3934,7 +3958,7 @@ msgstr ""
 msgid "One worktree per branch"
 msgstr ""
 
-#: stats/models/modules.py:124 stats/models/modules.py:444
+#: stats/models/modules.py:124 stats/models/modules.py:461
 #: stats/templates/doap_check.html:65
 msgid "Homepage"
 msgstr "Bosh sahifa"
@@ -3947,8 +3971,8 @@ msgstr ""
 "Agar modulda .doap fayli boʻlsa, bosh sahifa URL manzili avtomatik ravishda "
 "yangilanadi."
 
-#: stats/models/modules.py:129 stats/models/modules.py:732
-#: stats/models/modules.py:1268 teams/models.py:70
+#: stats/models/modules.py:129 stats/models/modules.py:749
+#: stats/models/modules.py:1285 teams/models.py:70
 #: vertimus/templates/vertimus/activity_summary.html:38
 msgid "Description"
 msgstr "Ta'rif"
@@ -3987,30 +4011,45 @@ msgid ""
 "message."
 msgstr ""
 
+#: stats/models/modules.py:154
+#, fuzzy
+#| msgid "PO files layout"
+msgid "POT file header"
+msgstr "PO fayllari tartibi"
+
 #: stats/models/modules.py:157
+msgid ""
+"A Django template for the comment header of generated POT and PO files, "
+"replacing the default “copyright/license” boilerplate. Useful for SPDX tags "
+"or custom licensing. Available variables: {{ module }}, {{ language }} (PO "
+"files only), {{ year }}. Each line is automatically prefixed with “# ”. "
+"Leave empty to use the default header."
+msgstr ""
+
+#: stats/models/modules.py:167
 #, fuzzy
 #| msgid "The URL to the module’s bug tracker."
 msgid "The forge hosting this module’s repository."
 msgstr "Modul xato kuzatuvchisining URL manzili."
 
-#: stats/models/modules.py:160
+#: stats/models/modules.py:170
 #, fuzzy
 #| msgid "Presentation"
 msgid "Push action"
 msgstr "Taqdimot"
 
-#: stats/models/modules.py:164
+#: stats/models/modules.py:174
 msgid ""
 "How changes are published to this module. Direct push is the default; "
 "opening a merge or pull request is only supported on GitLab, GitHub and "
 "Forgejo."
 msgstr ""
 
-#: stats/models/modules.py:169
+#: stats/models/modules.py:179
 msgid "Checkout type"
 msgstr ""
 
-#: stats/models/modules.py:173
+#: stats/models/modules.py:183
 msgid ""
 "How the module’s branches are checked out on disk. A single shared checkout "
 "is the default; one worktree per branch allows concurrent checkouts of the "
@@ -4018,19 +4057,19 @@ msgid ""
 "objects and checking out from one branch to another takes a very long time."
 msgstr ""
 
-#: stats/models/modules.py:182
+#: stats/models/modules.py:192
 msgid "Issue tracker URL"
 msgstr "Muammo kuzatuvchisi URL manzili"
 
-#: stats/models/modules.py:182
+#: stats/models/modules.py:192
 msgid "The URL to the module’s bug tracker."
 msgstr "Modul xato kuzatuvchisining URL manzili."
 
-#: stats/models/modules.py:187 stats/models/modules.py:445
+#: stats/models/modules.py:197 stats/models/modules.py:462
 msgid "Version Control System URL (SSH)"
 msgstr "Versiyani boshqarish tizimining URL manzili (SSH)"
 
-#: stats/models/modules.py:190
+#: stats/models/modules.py:200
 msgid ""
 "The URL to the module’s version control system. In order to commit changes, "
 "it has to be a SSH URL."
@@ -4038,35 +4077,35 @@ msgstr ""
 "Modul versiyasini boshqarish tizimining URL manzili. Oʻzgarishlarni amalga "
 "oshirish uchun u SSH URL manzili boʻlishi kerak."
 
-#: stats/models/modules.py:194 stats/models/modules.py:443
+#: stats/models/modules.py:204 stats/models/modules.py:460
 msgid "Version Control System URL (Web)"
 msgstr "Versiyani boshqarish tizimining URL manzili (veb)"
 
-#: stats/models/modules.py:195
+#: stats/models/modules.py:205
 msgid "The URL to the module’s version control system web interface."
 msgstr "Modul versiyasini boshqarish tizimining veb-interfeysi URL manzili."
 
-#: stats/models/modules.py:198
+#: stats/models/modules.py:208
 msgid "External platform"
 msgstr "Tashqi platforma"
 
-#: stats/models/modules.py:201
+#: stats/models/modules.py:211
 msgid ""
 "URL to external translation platform, if any. It has to be an unsupported "
 "platform, without Git access, the only supported protocol."
 msgstr ""
 
 #. Translators: this refers to a module
-#: stats/models/modules.py:207
+#: stats/models/modules.py:217
 msgid "Archived"
 msgstr "Arxivlangan"
 
-#: stats/models/modules.py:209
+#: stats/models/modules.py:219
 msgid ""
 "If checked, the module is considered as archived and will not be updated."
 msgstr "Belgilansa, modul arxivlangan deb hisoblanadi va yangilanmaydi."
 
-#: stats/models/modules.py:218
+#: stats/models/modules.py:228
 msgid ""
 "The list of maintainers is automatically updated if the module contains a "
 ".doap file."
@@ -4074,58 +4113,58 @@ msgstr ""
 "Modulda .doap fayli boʻlsa, texnik xizmat koʻrsatuvchilar roʻyxati avtomatik"
 " ravishda yangilanadi."
 
-#: stats/models/modules.py:223
+#: stats/models/modules.py:233
 msgid "Link check date"
 msgstr ""
 
-#: stats/models/modules.py:227
+#: stats/models/modules.py:237
 msgid "The date and time when the module’s links were last checked."
 msgstr ""
 
-#: stats/models/modules.py:230
+#: stats/models/modules.py:240
 #, fuzzy
 #| msgid "Quality check results"
 msgid "Link check result"
 msgstr "Sifatni tekshirish natijalari"
 
-#: stats/models/modules.py:234
+#: stats/models/modules.py:244
 msgid "The result of the last link check, as a JSON object."
 msgstr ""
 
-#: stats/models/modules.py:237
+#: stats/models/modules.py:247
 msgid "DOAP check date"
 msgstr ""
 
-#: stats/models/modules.py:241
+#: stats/models/modules.py:251
 msgid "The date and time when the module’s .doap file was last loaded."
 msgstr ""
 
-#: stats/models/modules.py:244
+#: stats/models/modules.py:254
 #, fuzzy
 #| msgid "Quality check results"
 msgid "DOAP check result"
 msgstr "Sifatni tekshirish natijalari"
 
-#: stats/models/modules.py:248
+#: stats/models/modules.py:258
 msgid "The problems found the last time the module’s .doap file was loaded."
 msgstr ""
 
-#: stats/models/modules.py:261
+#: stats/models/modules.py:271
 msgid "This name generates a slug that is already in use."
 msgstr ""
 
-#: stats/models/modules.py:265
+#: stats/models/modules.py:275
 msgid ""
 "Opening a merge or pull request is only supported on GitLab, GitHub and "
 "Forgejo. Set the forge, or switch the push action to direct push."
 msgstr ""
 
-#: stats/models/modules.py:274
+#: stats/models/modules.py:284 stats/models/modules.py:291
 #, python-format
 msgid "Invalid template syntax: %(error)s"
 msgstr ""
 
-#: stats/models/modules.py:333
+#: stats/models/modules.py:350
 #, python-format
 msgid ""
 "Translations for this module are externally hosted. Please go to the <a "
@@ -4136,15 +4175,15 @@ msgstr ""
 "qanday topshirishingiz mumkinligini bilish uchun <a href=\"%(link)s\">tashqi"
 " platformaga</a> oʻting."
 
-#: stats/models/modules.py:467
+#: stats/models/modules.py:484
 msgid "The name of the branch, such as “master” or “gnome-3-10”."
 msgstr "Filialning nomi, masalan, \"master\" yoki \"gnome-3-10\"."
 
-#: stats/models/modules.py:470
+#: stats/models/modules.py:487
 msgid "VCS sub path"
 msgstr "VCS pastki yoʻli"
 
-#: stats/models/modules.py:471
+#: stats/models/modules.py:488
 msgid ""
 "Version Control System subpath. Where the .git is located for a Git managed "
 "project."
@@ -4152,32 +4191,32 @@ msgstr ""
 "Versiyani boshqarish tizimining pastki yoʻli. Git tomonidan boshqariladigan "
 "loyiha uchun .git qaerda joylashgan."
 
-#: stats/models/modules.py:477 stats/models/modules.py:1284
+#: stats/models/modules.py:494 stats/models/modules.py:1301
 msgid "Weight"
 msgstr "Ogʻirlik"
 
-#: stats/models/modules.py:479
+#: stats/models/modules.py:496
 msgid ""
 "Weight is used to order branches. The smaller weights are displayed first."
 msgstr ""
 "Ogʻirlik filiallarni buyurtma qilish uchun ishlatiladi. Avval kichikroq "
 "ogʻirliklar koʻrsatiladi."
 
-#: stats/models/modules.py:482
+#: stats/models/modules.py:499
 msgid "File Hashes"
 msgstr "Fayl xeshlari"
 
-#: stats/models/modules.py:487
+#: stats/models/modules.py:504
 msgid ""
 "Indicates whether the branch is locked. Locked branches cannot receive "
 "translations."
 msgstr ""
 
-#: stats/models/modules.py:588 stats/tests/tests.py:375
+#: stats/models/modules.py:605 stats/tests/tests.py:375
 msgid "This branch is not linked from any release."
 msgstr "Ushbu filial hech qanday reliz bilan bogʻlanmagan."
 
-#: stats/models/modules.py:704
+#: stats/models/modules.py:721
 #, python-format
 msgid ""
 "This branch name is ‘%(branch_name)s’ while there already exists a branch "
@@ -4186,7 +4225,7 @@ msgstr ""
 "Bu filial nomi “%(branch_name)s” boʻlib, HEAD ga ishora qiluvchi filial "
 "allaqachon mavjud (%(branch_head_names)s deb ataladi)."
 
-#: stats/models/modules.py:712
+#: stats/models/modules.py:729
 msgid ""
 "There are too many main branches for this module. Please report this issue "
 "to the coordination team, some cleanup is needed."
@@ -4194,11 +4233,11 @@ msgstr ""
 "Ushbu modul uchun juda koʻp asosiy filiallar mavjud. Iltimos, bu muammoni "
 "muvofiqlashtiruvchi guruhga xabar bering, biroz tozalash kerak."
 
-#: stats/models/modules.py:729
+#: stats/models/modules.py:746
 msgid "The name of the domain (ie. “po”, “help”…)"
 msgstr "Domen nomi (masalan, “po”, “help”…)"
 
-#: stats/models/modules.py:735
+#: stats/models/modules.py:752
 #, fuzzy, python-brace-format
 #| msgid ""
 #| "A description of the domain. “%(ui)s” and “%(doc)s” are common descriptions "
@@ -4208,11 +4247,11 @@ msgid ""
 "modules."
 msgstr "Domen tavsifi. “%(ui)s” va “%(doc)s” modullar uchun umumiy tavsifdir."
 
-#: stats/models/modules.py:742
+#: stats/models/modules.py:759
 msgid "Domain type"
 msgstr "Domen turi"
 
-#: stats/models/modules.py:747
+#: stats/models/modules.py:764
 #, fuzzy, python-brace-format
 #| msgid ""
 #| "Whether the Domain is a for a user interface (%(ui)s) or a documentation "
@@ -4224,11 +4263,11 @@ msgstr ""
 "Domen foydalanuvchi interfeysi (%(ui)s) yoki dokumentatsiya (%(doc)s) "
 "uchunmi."
 
-#: stats/models/modules.py:756
+#: stats/models/modules.py:773
 msgid "PO files layout"
 msgstr "PO fayllari tartibi"
 
-#: stats/models/modules.py:760
+#: stats/models/modules.py:777
 #, fuzzy, python-brace-format
 #| msgid ""
 #| "The standard for the user interface is “%(po_layout_for_ui)s”. For the "
@@ -4240,29 +4279,29 @@ msgstr ""
 "Foydalanuvchi interfeysi uchun standart “%(po_layout_for_ui)s”. "
 "Dokumentatsiya uchun bu “%(po_layout_for_help)s”."
 
-#: stats/models/modules.py:768
+#: stats/models/modules.py:785
 msgid "POT generation method"
 msgstr "POT ishlab chiqarish usuli"
 
-#: stats/models/modules.py:772
+#: stats/models/modules.py:789
 msgid "The method to generate the POT file."
 msgstr "POT faylini yaratish usuli."
 
-#: stats/models/modules.py:775
+#: stats/models/modules.py:792
 msgid "POT generation parameters"
 msgstr "POT ishlab chiqarish parametrlari"
 
-#: stats/models/modules.py:779
+#: stats/models/modules.py:796
 msgid ""
 "pot_method='url': URL, pot_method='shell': shell command, "
 "pot_method='gettext': optional params"
 msgstr ""
 
-#: stats/models/modules.py:784
+#: stats/models/modules.py:801
 msgid "Extra ITS directories"
 msgstr "Qoʻshimcha ITS kataloglari"
 
-#: stats/models/modules.py:787
+#: stats/models/modules.py:804
 #, fuzzy
 #| msgid ""
 #| "Colon-separated directories containing extra .its/.loc files for gettext"
@@ -4273,11 +4312,11 @@ msgstr ""
 "Gettext uchun qoʻshimcha .its/.loc fayllarni oʻz ichiga olgan ikki nuqta "
 "bilan ajratilgan kataloglar"
 
-#: stats/models/modules.py:791
+#: stats/models/modules.py:808
 msgid "LINGUAS file location"
 msgstr "LINGUAS fayl joylashuvi"
 
-#: stats/models/modules.py:797
+#: stats/models/modules.py:814
 #, fuzzy, python-brace-format
 #| msgid ""
 #| "Use “%s” for no LINGUAS check, or path/to/file#variable for a non-standard location.\n"
@@ -4289,11 +4328,11 @@ msgstr ""
 "LINGUAS tekshiruvi uchun “%s” yoki nostandart joylashuv uchun path/to/file#variabledan foydalaning.\n"
 "Standart joylashuv uchun boʻsh qoldiring (UI uchun LINGUAS/configure.ac/.in da ALL_LINGUAS va DOC uchun Makefile.am da DOC_LINGUAS). Bu qiymat tilning LINGUAS faylida toʻgʻri koʻrsatilganligini tekshirish uchun ishlatiladi. Koʻpgina hollarda LINGUAS fayllari tarjimasi mavjud boʻlgan barcha tillarni oʻz ichiga olishi kerak."
 
-#: stats/models/modules.py:807
+#: stats/models/modules.py:824
 msgid "Reduced string filter"
 msgstr "Kamaytirilgan simli filtr"
 
-#: stats/models/modules.py:813
+#: stats/models/modules.py:830
 #, fuzzy, python-brace-format
 #| msgid ""
 #| "A “%s” filter to strip po file from unprioritized strings (format: "
@@ -4305,36 +4344,36 @@ msgstr ""
 "Po faylini ustuvor boʻlmagan qatorlardan ajratib olish uchun “%s” filtri "
 "(format: joylashuv|string, filtrsiz uchun “-”)"
 
-#: stats/models/modules.py:827
+#: stats/models/modules.py:844
 msgid "Valid from branch"
 msgstr "Filialdan amal qiladi"
 
-#: stats/models/modules.py:828
+#: stats/models/modules.py:845
 msgid "The domain is valid from the branch given, for all branches otherwise."
 msgstr ""
 "Domen berilgan filialdan amal qiladi, aks holda barcha filiallar uchun."
 
-#: stats/models/modules.py:836
+#: stats/models/modules.py:853
 msgid "Valid to branch"
 msgstr "Filial uchun amal qiladi"
 
-#: stats/models/modules.py:837
+#: stats/models/modules.py:854
 msgid ""
 "If empty, the domain is valid for all branches or until the branch given."
 msgstr ""
 "Agar boʻsh boʻlsa, domen barcha filiallar uchun yoki berilgan filialga qadar"
 " amal qiladi."
 
-#: stats/models/modules.py:946
+#: stats/models/modules.py:963
 #, python-format
 msgid "Unable to determine the PO path for this domain in language “%(lang)s”"
 msgstr "“%(lang)s” tilida bu domen uchun PO yoʻlini aniqlab boʻlmadi"
 
-#: stats/models/modules.py:960
+#: stats/models/modules.py:977
 msgid "This domain is not a documentation domain."
 msgstr "Bu domen dokumentatsiya domeni emas."
 
-#: stats/models/modules.py:1014
+#: stats/models/modules.py:1031
 #, python-format
 msgid ""
 "No check of the LINGUAS file. The “%(linguas_location)s” value is set to "
@@ -4343,7 +4382,7 @@ msgstr ""
 "LINGUAS fayli tekshirilmagan. “%(linguas_location)s” qiymati “%(value)s” ga "
 "oʻrnatiladi."
 
-#: stats/models/modules.py:1032
+#: stats/models/modules.py:1049
 #, python-format
 msgid ""
 "The LINGUAS file is stored at “%(linguas_location)s” but does not exist on "
@@ -4351,7 +4390,7 @@ msgid ""
 "could be found and updated."
 msgstr ""
 
-#: stats/models/modules.py:1054
+#: stats/models/modules.py:1071
 #, python-format
 msgid ""
 "A “%(makefile)s” file was found and lists languages in a variable instead of"
@@ -4359,7 +4398,7 @@ msgid ""
 " yet. "
 msgstr ""
 
-#: stats/models/modules.py:1125
+#: stats/models/modules.py:1142
 #, python-format
 msgid ""
 "Entry for this language is not present in %(var)s variable in %(file)s file."
@@ -4367,12 +4406,12 @@ msgstr ""
 "Bu til uchun yozuv %(file)s faylidagi %(var)s oʻzgaruvchisida mavjud emas."
 
 #. Translators: do not translate dtype, it’s a technical term.
-#: stats/models/modules.py:1138
+#: stats/models/modules.py:1155
 #, python-format
 msgid "Domain dtype should be “%(dtype_ui)s” or “%(dtype_doc)s”."
 msgstr "Domen turi “%(dtype_ui)s” yoki “%(dtype_doc)s” boʻlishi kerak."
 
-#: stats/models/modules.py:1263
+#: stats/models/modules.py:1280
 msgid ""
 "The name of the release. You should use a slug, a unique identifier for this"
 " release, such as “gnome-40”. This information is used in URLs."
@@ -4381,34 +4420,34 @@ msgstr ""
 "boʻlgan slugdan foydalanishingiz kerak. Ushbu ma'lumotlar URL manzillarida "
 "ishlatiladi."
 
-#: stats/models/modules.py:1270
+#: stats/models/modules.py:1287
 msgid "The real name of the release, such as “GIMP 2.8” or “GNOME 40”"
 msgstr "“GIMP 2.8” yoki “GNOME 40” kabi nashrning haqiqiy nomi"
 
-#: stats/models/modules.py:1273
+#: stats/models/modules.py:1290
 msgid "String frozen"
 msgstr "String muzlatilgan"
 
-#: stats/models/modules.py:1275
+#: stats/models/modules.py:1292
 msgid "Whether the strings are frozen for this release."
 msgstr "Ushbu nashr uchun satrlar muzlatilganmi yoki yoʻqmi."
 
-#: stats/models/modules.py:1281
+#: stats/models/modules.py:1298
 msgid "The status of the release: whether it is official or not."
 msgstr "Chiqarish holati: rasmiymi yoki yoʻqmi."
 
-#: stats/models/modules.py:1286
+#: stats/models/modules.py:1303
 msgid ""
 "The weight is used to sort releases, higher on top, below 0 in archives."
 msgstr ""
 "Ogʻirligi arxivda 0 dan pastroq boʻlgan yuqoriroqdagi nashrlarni saralash "
 "uchun ishlatiladi."
 
-#: stats/models/modules.py:1290 stats/templates/module_edit.html:56
+#: stats/models/modules.py:1307 stats/templates/module_edit.html:57
 msgid "Branches"
 msgstr "Filiallar"
 
-#: stats/models/modules.py:1350
+#: stats/models/modules.py:1367
 msgid "Category name"
 msgstr "Turkum nomi"
 
@@ -4526,7 +4565,7 @@ msgid ""
 "were not added to the module."
 msgstr ""
 
-#: stats/services/refresh/pot_file.py:52
+#: stats/services/refresh/pot_file.py:56
 msgid ""
 "Unable to generate template file (POT). The POT generation process itself "
 "did not fail, but the POT file does not exist on disk."
@@ -5043,45 +5082,45 @@ msgstr ""
 msgid "Editing module properties"
 msgstr ""
 
-#: stats/templates/module_edit.html:62
+#: stats/templates/module_edit.html:63
 msgid "Category"
 msgstr "Boʻlim"
 
-#: stats/templates/module_edit.html:64
+#: stats/templates/module_edit.html:65
 #: vertimus/templates/vertimus/vertimus_detail.html:261
 msgid "Actions"
 msgstr "Amallar"
 
-#: stats/templates/module_edit.html:85
+#: stats/templates/module_edit.html:86
 #, fuzzy, python-format
 #| msgid "Error adding the branch '%(branch_name)s': %(error)s"
 msgid "Delete branch %(branch_name)s"
 msgstr "“%(branch_name)s” filialini qoʻshishda xatolik yuz berdi: %(error)s"
 
-#: stats/templates/module_edit.html:86
+#: stats/templates/module_edit.html:87
 #, python-format
 msgid ""
 "Are you sure you want to delete the %(branch_name)s branch? By doing so, you"
 " will also remove the ongoing translation workflows."
 msgstr ""
 
-#: stats/templates/module_edit.html:94
+#: stats/templates/module_edit.html:95
 msgid "New branch name"
 msgstr ""
 
-#: stats/templates/module_edit.html:100
+#: stats/templates/module_edit.html:101
 #, fuzzy
 #| msgid "The new branch %s has been added"
 msgid "Add the new branch to the module."
 msgstr "Yangi filial %s qoʻshildi"
 
-#: stats/templates/module_edit.html:110
+#: stats/templates/module_edit.html:111
 #, fuzzy
 #| msgid "Domain"
 msgid "Domains"
 msgstr "Domen"
 
-#: stats/templates/module_edit.html:123
+#: stats/templates/module_edit.html:124
 #, fuzzy
 #| msgid "Show/hide archived translations"
 msgid "Show/Hide Advanced Options"
@@ -5479,24 +5518,24 @@ msgstr "Hujjat raqamlarini koʻrsatish"
 msgid "Error"
 msgstr "Xatolik"
 
-#: stats/views/modules.py:145
+#: stats/views/modules.py:155
 msgid ""
 "You do not have the rights to edit this module. Module edition is restricted"
 " to people responsible for module maintenance."
 msgstr ""
 
-#: stats/views/modules.py:163
+#: stats/views/modules.py:173
 #, python-format
 msgid ""
 "The branch “%(branch_name)s” was removed from the module “%(module_name)s”. "
 "All translation workflows that were targeting this branch were removed."
 msgstr ""
 
-#: stats/views/modules.py:169
+#: stats/views/modules.py:179
 msgid "Please select an existing branch to delete."
 msgstr ""
 
-#: stats/views/modules.py:183
+#: stats/views/modules.py:193
 msgid ""
 "Module properties have been updated. If you modified branches, domain or "
 "repository for instance, you will have to trigger statistics refresh "
@@ -5531,7 +5570,7 @@ msgstr ""
 msgid "You can only manage your own team membership."
 msgstr "Jamoa aʼzoligini boshqaring"
 
-#: teams/forms.py:142 teams/views.py:310
+#: teams/forms.py:142 teams/views.py:321
 msgid "You are already member of this team."
 msgstr "Siz allaqachon bu jamoa aʼzosisiz."
 
@@ -5826,7 +5865,7 @@ msgstr "Roʻyxatga elektron pochta xabarini yuboring"
 msgid "Subscribe"
 msgstr "Obuna"
 
-#: teams/templates/teams/team_base.html:55 teams/views.py:119
+#: teams/templates/teams/team_base.html:55 teams/views.py:120
 #, fuzzy
 #| msgid "Coordinator"
 msgid "Coordination"
@@ -5910,33 +5949,39 @@ msgstr ""
 "href=\"https://wiki.gnome.org/TranslationProject/StartingATeam\">GTP Wiki-"
 "ga</a> qarang."
 
-#: teams/templates/teams/team_detail.html:129
+#: teams/templates/teams/team_detail.html:119
+#, fuzzy
+#| msgid "Module Translation: %(name)s"
+msgid "Modules translated in this language"
+msgstr "Modul tarjimasi: %(name)s"
+
+#: teams/templates/teams/team_detail.html:138
 msgid "Plural forms:"
 msgstr "Koʻplik shakllari:"
 
-#: teams/templates/teams/team_detail.html:130
+#: teams/templates/teams/team_detail.html:139
 msgid "Current activities"
 msgstr "Joriy faoliyat"
 
-#: teams/templates/teams/team_detail.html:141
+#: teams/templates/teams/team_detail.html:150
 msgid "Show/hide archived translations"
 msgstr "Arxivlangan tarjimalarni koʻrsatish/yashirish"
 
-#: teams/templates/teams/team_detail.html:146
+#: teams/templates/teams/team_detail.html:155
 msgid "Archives"
 msgstr "Arxivlar"
 
-#: teams/templates/teams/team_detail.html:158
+#: teams/templates/teams/team_detail.html:167
 #, fuzzy
 #| msgid "Team membership"
 msgid "Team members"
 msgstr "Jamoa aʼzoligi"
 
-#: teams/templates/teams/team_detail.html:167
+#: teams/templates/teams/team_detail.html:176
 msgid "Show or hide inactive team members"
 msgstr "Nofaol jamoa aʼzolarini koʻrsatish yoki yashirish"
 
-#: teams/templates/teams/team_detail.html:186
+#: teams/templates/teams/team_detail.html:195
 msgid "Apply modifications"
 msgstr "Oʻzgartirishlarni qoʻllash"
 
@@ -5984,58 +6029,58 @@ msgstr "Barcha Jamoalar"
 msgid "There are currently no translation teams in GNOME. :("
 msgstr "Hozirda GNOME-da tarjima guruhlari mavjud emas. :("
 
-#: teams/views.py:122
+#: teams/views.py:123
 #, fuzzy
 #| msgid "No coordinator"
 msgid "No coordinators"
 msgstr "Muvofiqlashtiruvchi yoʻq"
 
 # Hech boʻlmaganda transliteratsiya qilinishi kerak
-#: teams/views.py:126
+#: teams/views.py:127
 msgid "Committers"
 msgstr "Komitterlar"
 
-#: teams/views.py:129
+#: teams/views.py:130
 msgid "No committers"
 msgstr "Kommitterlar yoʻq"
 
-#: teams/views.py:133
+#: teams/views.py:134
 msgid "Reviewers"
 msgstr "Taqrizchilar"
 
-#: teams/views.py:136
+#: teams/views.py:137
 msgid "No reviewers"
 msgstr "Taqrizchilar yoʻq"
 
-#: teams/views.py:140
+#: teams/views.py:141
 msgid "Translators"
 msgstr "Tarjimonlar"
 
-#: teams/views.py:143
+#: teams/views.py:144
 msgid "No translators"
 msgstr "Tarjimonlar yoʻq"
 
-#: teams/views.py:147
+#: teams/views.py:148
 msgid "Inactive members"
 msgstr "Faol boʻlmagan aʼzolar"
 
-#: teams/views.py:150
+#: teams/views.py:151
 msgid "No inactive members"
 msgstr "Faol boʻlmagan aʼzolar yoʻq"
 
-#: teams/views.py:221
+#: teams/views.py:232
 msgid "The role of the user has been changed successfully."
 msgstr "Foydalanuvchining roli muvaffaqiyatli oʻzgartirildi."
 
-#: teams/views.py:225 teams/views.py:264
+#: teams/views.py:236 teams/views.py:275
 msgid "The form contains errors."
 msgstr ""
 
-#: teams/views.py:260
+#: teams/views.py:271
 msgid "The team details have been updated successfully."
 msgstr "Jamoa tafsilotlari muvaffaqiyatli yangilandi."
 
-#: teams/views.py:315
+#: teams/views.py:326
 #, python-format
 msgid ""
 "You have joined the team “%(team)s”. You are now able to contribute and "
@@ -6044,7 +6089,7 @@ msgstr ""
 "Siz “%(team)s” jamoasiga qoʻshildingiz. Endi siz oʻz tilingizda tarjimalar "
 "kiritishingiz va yuborishingiz mumkin."
 
-#: teams/views.py:339
+#: teams/views.py:350
 #, python-format
 msgid ""
 "You have left the team “%(team)s”. All your activity feed has been kept, but"
@@ -6303,10 +6348,6 @@ msgstr "Tarjima qilingan"
 #: templates/about.html:62
 msgid "Quick links"
 msgstr "Tez havolalar"
-
-#: templates/about.html:64
-msgid "Project wiki"
-msgstr "Loyiha wiki"
 
 #: templates/about.html:66
 msgid "Bug tracking page"
@@ -6701,13 +6742,13 @@ msgstr "“%s” fayli mavjud emas"
 msgid "Error running pofilter: %s"
 msgstr "Pofiltrni ishga tushirishda xatolik yuz berdi: %s"
 
-#: vertimus/documentation.py:56
+#: vertimus/documentation.py:57
 #, fuzzy
 #| msgid "This domain is not a documentation domain."
 msgid "Building documentation failed."
 msgstr "Bu domen dokumentatsiya domeni emas."
 
-#: vertimus/documentation.py:81
+#: vertimus/documentation.py:84
 #, python-format
 msgid "Building documentation with %(program)s failed."
 msgstr ""
@@ -6754,12 +6795,12 @@ msgid "Send message to the team mailing list"
 msgstr "Jamoaning pochta roʻyxatiga xabar yuboring"
 
 #. Translators: this is a label for a boolean field in a form
-#: vertimus/forms.py:97
+#: vertimus/forms.py:96
 #, python-format
 msgid "Synchronize the current branch with the branch “%(name)s”."
 msgstr "Joriy filialni “%(name)s” filiali bilan sinxronlashtiring."
 
-#: vertimus/forms.py:101
+#: vertimus/forms.py:100
 #, fuzzy, python-format
 #| msgid ""
 #| "Try to cherry-pick the commit made on this branch, “%(current_branch)s” to "
@@ -6772,14 +6813,14 @@ msgstr ""
 "Ushbu filialda bajarilgan majburiyatni “%(target_branch)s” filialiga "
 "“%(current_branch)s” bilan tanlashga harakat qiling."
 
-#: vertimus/forms.py:112
+#: vertimus/forms.py:111
 #, python-format
 msgid ""
 "The uploaded file is too large (%(size)sMiB). Maximum allowed size is "
 "%(max_size)sMiB."
 msgstr ""
 
-#: vertimus/forms.py:125
+#: vertimus/forms.py:124
 #, fuzzy
 #| msgid ""
 #| "Only files with extension .po, .gz, .bz2, .xz or .png are admitted."
@@ -6787,44 +6828,39 @@ msgid "Only files with extension .po, .gz, .xz or .png are admitted."
 msgstr ""
 "Faqat .po, .gz, .bz2, .xz yoki .png kengaytmali fayllar qabul qilinadi."
 
-#: vertimus/forms.py:137
+#: vertimus/forms.py:136
 #, python-format
 msgid "PO file “%(filename)s” is not UTF-8 encoded."
 msgstr "“%(filename)s” PO fayli UTF-8 bilan kodlanmagan."
 
-#: vertimus/forms.py:151
+#: vertimus/forms.py:150
 msgid "Invalid action. Please, select a valid action."
 msgstr "Yaroqsiz harakat. Yaroqli amalni tanlang."
 
-#: vertimus/forms.py:155
+#: vertimus/forms.py:154
 msgid ""
 "Invalid action. Someone probably posted another action just before you."
 msgstr ""
 "Yaroqsiz harakat. Ehtimol, kimdir sizdan oldin boshqa harakatni e'lon "
 "qilgan."
 
-#: vertimus/forms.py:159
+#: vertimus/forms.py:157
 msgid "Committing a file requires a commit author."
 msgstr "Faylni topshirish uchun muallif boʻlishi kerak."
 
-#: vertimus/forms.py:162
-msgid "Committing a file with token-based authentication is prohibited."
-msgstr ""
-"Tokenga asoslangan autentifikatsiya bilan faylni topshirish taqiqlanadi."
-
-#: vertimus/forms.py:169
+#: vertimus/forms.py:163
 msgid "A comment is needed for this action."
 msgstr "Bu harakat uchun izoh kerak."
 
-#: vertimus/forms.py:172
+#: vertimus/forms.py:166
 msgid "A comment or a file is needed for this action."
 msgstr "Bu amal uchun izoh yoki fayl kerak."
 
-#: vertimus/forms.py:175
+#: vertimus/forms.py:169
 msgid "A file is needed for this action."
 msgstr "Ushbu amal uchun fayl kerak."
 
-#: vertimus/forms.py:178
+#: vertimus/forms.py:172
 msgid "Please, don’t send a file with a “Reserve” action."
 msgstr "Iltimos, “Zaxiralash” amali bilan fayl yubormang."
 
@@ -7104,17 +7140,7 @@ msgid ""
 "%(state)s."
 msgstr "Bu amalni (%(action)s) joriy holatda qoʻllash mumkin emas: %(state)s."
 
-#: vertimus/models.py:1075
-msgid ""
-"The commit has been created with success, but an error occurred while "
-"refreshing the branch statistics. If you have enough rights, you can try to "
-"update the statistics manually, or open an issue."
-msgstr ""
-"Majburiyat muvaffaqiyatli yaratildi, lekin filial statistikasini yangilashda"
-" xatolik yuz berdi. Agar sizda etarlicha huquqlar boʻlsa, statistikani "
-"qoʻlda yangilashga urinib koʻrishingiz yoki muammoni ochishingiz mumkin."
-
-#: vertimus/models.py:1090
+#: vertimus/models.py:1085
 msgid ""
 "There is no action in this workflow with a PO file. It is impossible to "
 "submit anything, please upload a PO file first."
@@ -7122,12 +7148,12 @@ msgstr ""
 "Ushbu ish jarayonida PO fayli bilan hech qanday harakat yoʻq. Hech narsa "
 "yuborish mumkin emas, avval PO faylini yuklang."
 
-#: vertimus/models.py:1173
+#: vertimus/models.py:1168
 #, python-format
 msgid "Creating commits is impossible: %(error)s"
 msgstr "Majburiyat yaratish mumkin emas: %(error)s"
 
-#: vertimus/models.py:1197
+#: vertimus/models.py:1192
 #, python-format
 msgid ""
 "An error occurred while trying to synchronize branch “%(main_branch)s” with "
@@ -7139,7 +7165,7 @@ msgstr ""
 "sinxronlashda xatolik yuz berdi. Asl PO fayli baribir bajarilgan. Iltimos, "
 "xuddi shu PO faylni maqsadli filialga (%(main_branch)s) yuklang."
 
-#: vertimus/models.py:1211
+#: vertimus/models.py:1206
 #, python-format
 msgid ""
 "It is impossible to cherry-pick the commit “%(commit_hash)s” from "
@@ -7805,9 +7831,16 @@ msgstr ""
 #~ msgid "Release sets"
 #~ msgstr "Chiqarish toʻplamlari"
 
+#~ msgid "Project wiki"
+#~ msgstr "Loyiha wiki"
+
 #, fuzzy
 #~ msgid "Third Party Authentication"
 #~ msgstr "Autentifikatsiya tokeni"
+
+#~ msgid "Committing a file with token-based authentication is prohibited."
+#~ msgstr ""
+#~ "Tokenga asoslangan autentifikatsiya bilan faylni topshirish taqiqlanadi."
 
 #~ msgid "Rework needed"
 #~ msgstr "Qayta ishlash kerak"
@@ -7819,6 +7852,15 @@ msgstr ""
 #~ msgstr ""
 #~ "%(module)s — %(branch)s — %(domain)s (%(language)s) da yangi izoh "
 #~ "joylashtirildi."
+
+#~ msgid ""
+#~ "The commit has been created with success, but an error occurred while "
+#~ "refreshing the branch statistics. If you have enough rights, you can try to "
+#~ "update the statistics manually, or open an issue."
+#~ msgstr ""
+#~ "Majburiyat muvaffaqiyatli yaratildi, lekin filial statistikasini yangilashda"
+#~ " xatolik yuz berdi. Agar sizda etarlicha huquqlar boʻlsa, statistikani "
+#~ "qoʻlda yangilashga urinib koʻrishingiz yoki muammoni ochishingiz mumkin."
 
 #, fuzzy
 #~ msgid ""

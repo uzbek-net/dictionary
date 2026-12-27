@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: glib-networking master\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/GNOME/glib-networking/issues\n"
-"POT-Creation-Date: 2026-12-14 17:51+0000\n"
+"POT-Creation-Date: 2026-12-23 11:59+0000\n"
 "PO-Revision-Date: 2025-04-13 09:39+0500\n"
 "Last-Translator: \n"
 "Language-Team: Uzbek (Latin) <uz@li.org>\n"
@@ -122,7 +122,7 @@ msgstr "TLS ulanishini yaratish mumkin emas:"
 
 #: tls/gnutls/gtlsconnection-gnutls.c:244
 #: tls/openssl/gtlsclientconnection-openssl.c:530
-#: tls/openssl/gtlsserverconnection-openssl.c:670
+#: tls/openssl/gtlsserverconnection-openssl.c:656
 #, c-format
 msgid "Could not create TLS connection: %s"
 msgstr "TLS ulanishini yaratish mumkin emas: %s"
@@ -263,25 +263,25 @@ msgid "Failed to populate trust list from %s: %s"
 msgstr "Toʻgʻri roʻyxatni %s dan toʻldirish muvaffaqiyatsiz boʻldi: %s"
 
 #: tls/gnutls/gtlsserverconnection-gnutls.c:131
-#: tls/openssl/gtlsserverconnection-openssl.c:412
+#: tls/openssl/gtlsserverconnection-openssl.c:410
 msgid "Certificate has no private key"
 msgstr "Sertifikatda maxfiy kalit mavjud emas"
 
 #: tls/openssl/gtlsclientconnection-openssl.c:382
-#: tls/openssl/gtlsserverconnection-openssl.c:533
+#: tls/openssl/gtlsserverconnection-openssl.c:531
 #, c-format
 msgid "Could not set TLS cipher list: %s"
 msgstr "TLS shifrlashlar roʻyxatini oʻrnatib boʻlmadi: %s"
 
 #: tls/openssl/gtlsclientconnection-openssl.c:410
-#: tls/openssl/gtlsserverconnection-openssl.c:561
+#: tls/openssl/gtlsserverconnection-openssl.c:559
 #, c-format
 msgid "Could not set MAX protocol to %d: %s"
 msgstr "Maksimal protokolni %d ga oʻrnatib boʻlmadi: %s"
 
 #: tls/openssl/gtlsclientconnection-openssl.c:481
-#: tls/openssl/gtlsserverconnection-openssl.c:624
-#: tls/openssl/gtlsserverconnection-openssl.c:652
+#: tls/openssl/gtlsserverconnection-openssl.c:612
+#: tls/openssl/gtlsserverconnection-openssl.c:640
 #, c-format
 msgid "Could not create TLS context: %s"
 msgstr "TLS kontekstini yaratib boʻlmadi: %s"
@@ -334,7 +334,7 @@ msgstr "TLS ulanishi TLS-Exporter funksiyasini qoʻllab-quvvatlamaydi"
 msgid "Unexpected error while exporting keying data"
 msgstr "Kalit ma’lumotlarini eksport qilishda kutilmagan xatolik"
 
-#: tls/openssl/gtlsconnection-openssl.c:1051
+#: tls/openssl/gtlsconnection-openssl.c:1063
 msgid "Error performing TLS close"
 msgstr "TLS yopish jarayonida xatolik"
 
@@ -358,33 +358,27 @@ msgstr "CA sertifikatlar omborini olishning iloji yoʻq"
 msgid "Could not create CA store"
 msgstr "CA omborini yaratib boʻlmadi"
 
-#: tls/openssl/gtlsserverconnection-openssl.c:426
+#: tls/openssl/gtlsserverconnection-openssl.c:424
 #, c-format
 msgid "There is a problem with the certificate: %s"
 msgstr "Sertifikatda muammo bor: %s"
 
-#: tls/openssl/gtlsserverconnection-openssl.c:435
+#: tls/openssl/gtlsserverconnection-openssl.c:433
 #, c-format
 msgid "There is a problem with the certificate private key: %s"
 msgstr "Sertifikatning maxfiy kaliti bilan muammo bor: %s"
 
-#: tls/openssl/gtlsserverconnection-openssl.c:444
+#: tls/openssl/gtlsserverconnection-openssl.c:442
 #, fuzzy, c-format
 #| msgid "There is a problem with the certificate: %s"
 msgid "There was a problem clearing the chain certificates: %s"
 msgstr "Sertifikatda muammo bor: %s"
 
-#: tls/openssl/gtlsserverconnection-openssl.c:465
+#: tls/openssl/gtlsserverconnection-openssl.c:463
 #, fuzzy, c-format
 #| msgid "There is a problem with the certificate: %s"
 msgid "There was a problem adding the chain certificate: %s"
 msgstr "Sertifikatda muammo bor: %s"
-
-#: tls/openssl/gtlsserverconnection-openssl.c:612
-#, fuzzy, c-format
-#| msgid "Could not create TLS connection: %s"
-msgid "Could not create TLS session: %s"
-msgstr "TLS ulanishini yaratish mumkin emas: %s"
 
 #~ msgid "Peer does not support safe renegotiation"
 #~ msgstr "Qarama-qarshi tomon xavfsiz qayta ulanishni qoʻllab-quvvatlamaydi"

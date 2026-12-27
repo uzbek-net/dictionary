@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: eartag main\n"
 "Report-Msgid-Bugs-To: https://gitlab.gnome.org/World/eartag/-/issues\n"
-"POT-Creation-Date: 2026-08-20 16:14+0000\n"
+"POT-Creation-Date: 2026-12-21 21:30+0000\n"
 "PO-Revision-Date: 2025-10-17 18:12+0500\n"
 "Last-Translator: Baxrom Raxmatov <https://t.me/bahrom04>\n"
 "Language-Team: Uzbek (Latin) <Uzbek>\n"
@@ -715,18 +715,18 @@ msgstr "Sarlavhasiz"
 msgid "Unknown {tag_name}"
 msgstr "Noma’lum {tag_name}"
 
-#: src/rename.py:272
+#: src/rename.py:276
 msgid "Selected folder does not exist"
 msgstr "Tanlangan jild mavjud emas"
 
-#: src/rename.py:277
+#: src/rename.py:281
 msgid "Selected folder is read-only"
 msgstr "Tanlangan jild faqat oʻqish uchun"
 
 #. TRANSLATORS: {renamed} is a placeholder for the number
 #. of tracks the tags were succesfully extracted for.
 #. **Do not translate the text between the curly brackets!**
-#: src/rename.py:364
+#: src/rename.py:368
 #, python-brace-format
 msgid "Renamed 1 file"
 msgid_plural "Renamed {renamed} files"
@@ -797,7 +797,7 @@ msgstr ""
 #. TRANSLATORS: {extracted} is a placeholder for the number
 #. of tracks the tags were succesfully extracted for.
 #. **Do not translate the text between the curly brackets!**
-#: src/extract.py:242
+#: src/extract.py:246
 #, python-brace-format
 msgid "Extracted tags for 1 track"
 msgid_plural "Extracted tags for {extracted} tracks"
@@ -847,14 +847,14 @@ msgstr "MusicBrainz relizini ochish"
 msgid "Other releases"
 msgstr "Boshqa relizlar"
 
-#: src/identify.py:713
+#: src/identify.py:717
 msgid "Unidentified Files"
 msgstr "Aniqlanmagan fayllar"
 
 #. TRANSLATORS: {identified} is a placeholder for the number
 #. of tracks that were succesfully identified.
 #. **Do not translate the text between the curly brackets!**
-#: src/identify.py:986
+#: src/identify.py:990
 #, python-brace-format
 msgid "Identified 1 track"
 msgid_plural "Identified {identified} tracks"
@@ -863,7 +863,7 @@ msgstr[0] "{identified} ta trek aniqlandi"
 #. TRANSLATORS: {n} is a placeholder for the number
 #. of tracks that were succesfully identified.
 #. **Do not translate the text between the curly brackets!**
-#: src/identify.py:1054
+#: src/identify.py:1058
 #, python-brace-format
 msgid "Applied changes to 1 track"
 msgid_plural "Applied changes to {n} tracks"
